@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "batch_id": "BC-IMPORT-0001",
+  "date": "2026-12-01",
+  "mode": "MANUAL_PUBLIC_WEB_EXTRACTION",
+  "counts": {
+    "records_imported": 12,
+    "full_deals": 3,
+    "two_hands": 4,
+    "endings": 5,
+    "structure_pass": 12,
+    "solver_verified": 0,
+    "training_eligible": 0,
+    "publish_eligible": 0,
+    "quarantined": 1
+  },
+  "source_registry": [
+    {
+      "source_id": "wiki-endplay",
+      "title": "Endplay",
+      "url": "https://en.wikipedia.org/w/index.php?title=Endplay&oldid=1284059583",
+      "revision": "1284059583",
+      "attribution": "Wikipedia contributors (linked revision and page history)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "scope": "Public card diagrams and new condensed annotations only; no full article, image or copied third-party book prose.",
+      "rights_status": "OPEN_LICENSE_RESEARCH_EXCERPT",
+      "training_status": "PENDING_DATASET_RIGHTS_AND_STRATEGY_REVIEW",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "source_id": "wiki-safety",
+      "title": "Safety play",
+      "url": "https://en.wikipedia.org/w/index.php?title=Safety_play&oldid=1316059494",
+      "revision": "1316059494",
+      "attribution": "Wikipedia contributors (linked revision and page history)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "scope": "Public card diagrams and new condensed annotations only; no full article, image or copied third-party book prose.",
+      "rights_status": "OPEN_LICENSE_RESEARCH_EXCERPT",
+      "training_status": "PENDING_DATASET_RIGHTS_AND_STRATEGY_REVIEW",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "source_id": "wiki-avoidance",
+      "title": "Avoidance play",
+      "url": "https://en.wikipedia.org/w/index.php?title=Avoidance_play&oldid=1316326424",
+      "revision": "1316326424",
+      "attribution": "Wikipedia contributors (linked revision and page history)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "scope": "Public card diagrams and new condensed annotations only; no full article, image or copied third-party book prose.",
+      "rights_status": "OPEN_LICENSE_RESEARCH_EXCERPT",
+      "training_status": "PENDING_DATASET_RIGHTS_AND_STRATEGY_REVIEW",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "source_id": "wiki-ruff",
+      "title": "Ruff (cards)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Ruff_(cards)&oldid=1344785988",
+      "revision": "1344785988",
+      "attribution": "Wikipedia contributors (linked revision and page history)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "scope": "Public card diagrams and new condensed annotations only; no full article, image or copied third-party book prose.",
+      "rights_status": "OPEN_LICENSE_RESEARCH_EXCERPT",
+      "training_status": "PENDING_DATASET_RIGHTS_AND_STRATEGY_REVIEW",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "source_id": "wiki-hold",
+      "title": "Hold up (bridge)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Hold_up_(bridge)&oldid=1380248043",
+      "revision": "1380248043",
+      "attribution": "Wikipedia contributors (linked revision and page history)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "scope": "Public card diagrams and new condensed annotations only; no full article, image or copied third-party book prose.",
+      "rights_status": "OPEN_LICENSE_RESEARCH_EXCERPT",
+      "training_status": "PENDING_DATASET_RIGHTS_AND_STRATEGY_REVIEW",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "source_id": "wiki-trump",
+      "title": "Trump coup",
+      "url": "https://en.wikipedia.org/w/index.php?title=Trump_coup&oldid=1327062194",
+      "revision": "1327062194",
+      "attribution": "Wikipedia contributors (linked revision and page history)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "scope": "Public card diagrams and new condensed annotations only; no full article, image or copied third-party book prose.",
+      "rights_status": "OPEN_LICENSE_RESEARCH_EXCERPT",
+      "training_status": "PENDING_DATASET_RIGHTS_AND_STRATEGY_REVIEW",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "source_id": "wiki-double",
+      "title": "Double squeeze",
+      "url": "https://en.wikipedia.org/w/index.php?title=Double_squeeze&oldid=1316037204",
+      "revision": "1316037204",
+      "attribution": "Wikipedia contributors (linked revision and page history)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "scope": "Public card diagrams and new condensed annotations only; no full article, image or copied third-party book prose.",
+      "rights_status": "OPEN_LICENSE_RESEARCH_EXCERPT",
+      "training_status": "PENDING_DATASET_RIGHTS_AND_STRATEGY_REVIEW",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "source_id": "wiki-strip",
+      "title": "Strip squeeze",
+      "url": "https://en.wikipedia.org/w/index.php?title=Strip_squeeze&oldid=1327187076",
+      "revision": "1327187076",
+      "attribution": "Wikipedia contributors (linked revision and page history)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "scope": "Public card diagrams and new condensed annotations only; no full article, image or copied third-party book prose.",
+      "rights_status": "OPEN_LICENSE_RESEARCH_EXCERPT",
+      "training_status": "PENDING_DATASET_RIGHTS_AND_STRATEGY_REVIEW",
+      "retrieved_on": "2026-12-01"
+    },
+    {
+      "source_id": "wiki-morton",
+      "title": "Morton's fork coup",
+      "url": "https://en.wikipedia.org/w/index.php?title=Morton%27s_fork_coup&oldid=1327687391",
+      "revision": "1327687391",
+      "attribution": "Wikipedia contributors (linked revision and page history)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "terms_url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+      "scope": "Public card diagrams and new condensed annotations only; no full article, image or copied third-party book prose.",
+      "rights_status": "OPEN_LICENSE_RESEARCH_EXCERPT",
+      "training_status": "PENDING_DATASET_RIGHTS_AND_STRATEGY_REVIEW",
+      "retrieved_on": "2026-12-01"
+    }
+  ],
+  "reference_sources": [
+    {
+      "source_id": "bbo-bridge-master",
+      "url": "https://news.bridgebase.com/bridge-master/",
+      "terms": "https://news.bridgebase.com/terms/",
+      "status": "BENCHMARK_ONLY",
+      "imported": 0,
+      "notes": "Official five levels, no confirmed bulk training permission."
+    },
+    {
+      "source_id": "pavlicek-advanced",
+      "url": "https://www.rpbridge.net/rppl.htm",
+      "terms": "https://rpbridge.net/rp4w.htm",
+      "status": "REFERENCE_ONLY",
+      "imported": 0,
+      "discovered_topics": [
+        "Card Combinations",
+        "Going with the Odds",
+        "Notrump Play Technique",
+        "Suit Play Technique",
+        "Important Suit Tactics",
+        "Trump Control",
+        "Trick One Tips",
+        "Suit Establishment",
+        "Combining Your Chances",
+        "Endplays",
+        "Entries & Communication",
+        "Timing the Play",
+        "Counting by Declarer",
+        "Matchpoint Strategy",
+        "Squeeze Plays",
+        "Squeeze Plays II",
+        "Throw-In Plays",
+        "Trump Endings",
+        "Miscellany"
+      ],
+      "notes": "19 categories listed by index, not individual problems; bulk rights unconfirmed."
+    },
+    {
+      "source_id": "acbl-bridge-bites",
+      "url": "https://www.acbl.org/learn/",
+      "status": "RIGHTS_PENDING",
+      "imported": 0
+    },
+    {
+      "source_id": "wbf-championship-books",
+      "url": "https://www.worldbridge.org/championship-books/",
+      "status": "RIGHTS_PENDING",
+      "imported": 0
+    },
+    {
+      "source_id": "bridge-world",
+      "url": "https://www.bridgeworld.store/",
+      "status": "RIGHTS_PENDING",
+      "imported": 0
+    },
+    {
+      "source_id": "bridge-winners",
+      "url": "https://bridgewinners.com/",
+      "status": "RIGHTS_PENDING",
+      "imported": 0
+    },
+    {
+      "source_id": "ben-training-data",
+      "url": "https://github.com/lorserker/ben/releases/tag/training-data",
+      "status": "RIGHTS_PENDING",
+      "imported": 0
+    }
+  ],
+  "quarantine": [
+    {
+      "source_id": "wiki-trump",
+      "source_locator": "Grand coup",
+      "status": "QUARANTINED_NOT_IMPORTED",
+      "reason": "Duplicate H4 in East and South in published diagram; H9 missing. Do not silently repair.",
+      "actual_check_error": "Error: invalid/duplicate GRAND-COUP-QUARANTINE H4"
+    }
+  ],
+  "validation": {
+    "method": "Executed JS structural checks: suit/rank grammar, uniqueness, hand counts, supplied full-deal opening lead ownership and partial-deal lead exclusion.",
+    "records": [
+      {
+        "id": "WIKI-001",
+        "unique_cards": 52,
+        "seat_card_counts": {
+          "N": 13,
+          "E": 13,
+          "S": 13,
+          "W": 13
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-002",
+        "unique_cards": 52,
+        "seat_card_counts": {
+          "N": 13,
+          "E": 13,
+          "S": 13,
+          "W": 13
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-003",
+        "unique_cards": 52,
+        "seat_card_counts": {
+          "N": 13,
+          "E": 13,
+          "S": 13,
+          "W": 13
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-004",
+        "unique_cards": 26,
+        "seat_card_counts": {
+          "N": 13,
+          "S": 13
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-005",
+        "unique_cards": 26,
+        "seat_card_counts": {
+          "N": 13,
+          "S": 13
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-006",
+        "unique_cards": 26,
+        "seat_card_counts": {
+          "N": 13,
+          "S": 13
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-007",
+        "unique_cards": 26,
+        "seat_card_counts": {
+          "W": 13,
+          "E": 13
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-008",
+        "unique_cards": 12,
+        "seat_card_counts": {
+          "N": 3,
+          "E": 3,
+          "S": 3,
+          "W": 3
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-009",
+        "unique_cards": 8,
+        "seat_card_counts": {
+          "N": 2,
+          "E": 2,
+          "S": 2,
+          "W": 2
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-010",
+        "unique_cards": 12,
+        "seat_card_counts": {
+          "N": 3,
+          "E": 3,
+          "S": 3,
+          "W": 3
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-011",
+        "unique_cards": 16,
+        "seat_card_counts": {
+          "N": 4,
+          "E": 4,
+          "S": 4,
+          "W": 4
+        },
+        "result": "PASS"
+      },
+      {
+        "id": "WIKI-012",
+        "unique_cards": 16,
+        "seat_card_counts": {
+          "N": 4,
+          "E": 4,
+          "S": 4,
+          "W": 4
+        },
+        "result": "PASS"
+      }
+    ],
+    "limits": "Not Core replay, DDS, single-dummy solver, rights approval for model weights, benchmark calibration or automated crawler."
+  }
+}

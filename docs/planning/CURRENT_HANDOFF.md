@@ -148,3 +148,11 @@
 ?? apps/bridge_academy_flutter/test_driver/bidding_test_actions.dart
 ?? packages/bridge_core/test/auction_choices_test.dart
 ```
+
+
+## 2026-12-01 BridgeCoach BC-IMPORT-0001
+
+- Owner 要求先做主打題匯入。基底 master 92112f30960c911393598cc2a59ea541f0588869；quota UNKNOWN（本宿主無 get_usage_limits）。本次直接 master、非 force，僅研究資料與既有文件。
+- 實際匯入 12 條公開教材結構化記錄至 services/bridge_coach/corpus/；manifest 記 9 個固定來源 revision（含 1 拒絕）、12/12 結構檢查、Grand Coup 重複 H4 已隔離。不是自動 crawler 或已訓練題庫。
+- NOT RUN：Core replay、DDS、Single Dummy、CI、裝置 QA、訓練；可正式發布/訓練 0。下一步 BC-WP01 權利閘門及可重現匯入 CLI，BC-WP03 真實求解；不要先用未驗證題出題。
+- 回退：git revert 本批 commit；保留 QA HOLD、Production NO-GO。

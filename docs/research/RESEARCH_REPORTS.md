@@ -236,3 +236,8 @@ BidBox移植直接叫品、最低合法階4階窗口／高階展開、所有Call
 依 Reuse First，使用 lockfile 中的 `playing_cards 0.4.1+11` `PlayingCardView` 呈現完整牌面，`BridgeCardFace` 只轉換已授權 Core card；FlatCardFan 繼續處理手牌排列。本次把標準桌與專注桌的明手流程統一為四欄花色總覽 → 單一花色完整牌列 → 返回總覽，玩家扇形手牌也共用。
 
 這是元件與互動整合，不是程式碼逐行移植 Nickel，也不宣稱與 BBO／新睿畫面相同。套件 Apache-2.0 授權只說明套件程式碼；其內附 Wikimedia 圖像的個別授權仍需釋出盤點。本次定向互動測試 28/28 PASS；analyzer、Web/Chrome、遠端 CI 與 owner-held 裝置 QA 未執行。
+
+
+## 2026-12-01 BridgeCoach 教材匯入首批（BC-IMPORT-0001）
+
+[研究資料集](../../services/bridge_coach/corpus/README.md) 實際手工結構化匯入 12 條公開教育牌例（3 完整、4 雙手、5 殘局），9 個 Wikipedia 固定 revision、CC BY-SA 4.0 歸屬與條款記錄（含 1 個拒絕來源）。JS 結構檢查 12/12 PASS；Grand Coup 原文重複 H4 被拒絕，未補牌。Core replay／DDS／single dummy／難度／訓練及 CI 均 NOT RUN，訓練與發布可用數 0；BBO Bridge Master 僅基準，Pavlicek 19 類主打索引僅參考，未大量下載受限制內容。資料為公開教材例子，不涉及活動私牌；不可打包到正式客戶端。QA HOLD/Release NO-GO 保留。
