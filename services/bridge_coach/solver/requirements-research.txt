@@ -1,0 +1,2 @@
+# Offline research only; do not distribute native wheel.
+endplay==0.5.12
