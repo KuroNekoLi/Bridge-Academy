@@ -211,3 +211,10 @@
 - 基底 master 33552e285d48e27200403d39a3193528e6c7eaab。B03新增100（專題40/綜合60），累計200；140專題全部完成語意研讀，800 interpretations、2253 evidence links、200 generation hypotheses。未使用本機LLM。新增10份私人part notes及增量binder，B01/B02重新綁定及hash檢查通過。
 - 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 的 b03_part01..10_notes.private.json、b03_cumulative_reviews.private.jsonl、b03_cumulative_index.csv、b03_report.json。累計JSONL SHA256 a7b398d184df83affcb6e12c683ba87739509b1bbb27ebe94c4207abe64c81b1；原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 不變。54/54 tests PASS、200 unique id/family、deterministic rebuild PASS。兩新來源疑義待查；證據完整性不等於解讀與策略正確性。
 - B04目標累計457，剩257 Q1（13其他教學、149綜合、95附解說競技），之後232 Q2；需擴充binder上限及歷史牌例role gate，保留歷史行為非最佳打法的狀態。0 DDS/SD/專家認證/已驗證反例/難度校準，CI NOT RUN，training/publish=false。權利未清不公開逐題資料、不訓練。維持QA HOLD/NO-GO；回退git revert，私人notes與原始資料不覆寫。
+
+
+## 2026-12-01 C04-B B04 — 261/457 checkpoint (IN PROGRESS)
+
+- 基底 master f1bb2a5e0da57d32472ae080d8e09cbd25bf12f4；quota UNKNOWN。B04本次新增61（40綜合、13教學、8競技），累計261/689，尚未達457。另4競技資料缺主打證據，triage不計入完成。140專題與Baker100 Deals全數研究。未使用本機LLM。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/：b04_part01..06_notes.private.json、b04_triage01.private.json、b04_cumulative_reviews.private.jsonl、b04_cumulative_index.csv、b04_report.json。累計JSONL SHA256 2284ce8e6e0b711c021fbab862260659dc4bcbefd4f28899f75c8f60151b2450；原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 不變。61/61 tests PASS、deterministic rebuild PASS、B01–B03重綁定通過。增量binder支援競技評論與triage證據驗證，歷史出牌不等於最優策略。
+- 下一批接續B04剩196 Q1（109綜合、68精英、19競技參考，含4 triage需補主打證據）；Q2 232尚未開始。不得把缺證據案例當已研究主打解答。後續來源不足者可保留triage並重新評估原457目標，不虛增數字。0 DDS/SD/專家認證/已驗證反例/難度校準，CI NOT RUN，training/publish=false。權利未清不公開逐題資料、不訓練；QA HOLD/NO-GO保留；回退git revert，私人原始資料不覆寫。
