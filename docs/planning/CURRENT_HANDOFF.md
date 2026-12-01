@@ -171,3 +171,8 @@
 - 基底 master 2ce3a3c169424ea21dc6d8e26ff1d891226b7548；新增競賽匯入器、8 項重播/負面測試、固定來源索引與稽核報告。既有 13 項 + 新 8 項 = 21/21 PASS，本機離線重建 SHA256 一致；quota UNKNOWN。
 - 本機 ~/Downloads/BridgeCoach-Corpus/corpus_1000.jsonl（1008 筆）、elite_competition.jsonl（395 新增）、elite_report.json。1000 累計研究量達標；不等於 1000 道國手級題。31 新滿貫、12 完整 13 墩；其餘為部分重播紀錄，不能補造未記錄出牌。4 份行內註解 PBN 待修解析。保留 12 Wiki 獨立資料，不重複計數。
 - 下一步：以既有 Core/DDS 真實驗證、專家解說/單明手策略與難度審核從競技牌譜建立可用題；教材權利需確認。正式訓練/發布 0、Core replay/DDS/CI/裝置 QA NOT RUN；原始資料留本機，不公開提交。回退 git revert 本次 commit，禁止 force push。
+
+
+## 2026-12-01 BC-IMPORT-0005 — 5,000 unique local research records
+
+基底 1,008，新增 3,992；總數 5,000。固定來源 ContractBridge/pbn-files revision baa1b3df9b54d071c155670a85cbb45727c5916c，官方 repository ZIP SHA256 7011b26be4c3c8f1744d4a5b9431471a37fbdf29e410578c70bcba1806e12e95。1,394 PBN，排除不明比較/單張/未選年代 63 檔，4 檔解析問題，1,327 檔成功解析、44,470 記錄，25,062 拒絕、884 基底重複、10,021 候選重複；8,503 唯一候選選 3,992。新增 73 具主打相關註解候選（heuristic）、474 完整 13 磴、3,518 部分合法重播、346 滿貫，57 賽事資料夾。不能稱 5,000 道已證明國手級主打題。23/23 Python 3.15.2 unit tests PASS；離線重跑兩次同 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f。本機 ~/Downloads/BridgeCoach-Corpus/corpus_5000.jsonl（12,605,415 bytes）、batch5_report.json。原始及整理資料留本機，公開 repo 只保存程式/測試/統計。研究用途；訓練、發布權利尚未清權；Core、DDS、single dummy、難度校準、CI NOT RUN。Bridge Training CC0 但禁止未授權批量擷取，未爬取。原 QA HOLD/NO-GO 不變。下一步優先驗證有教學解說的材料、取得授權資料及訓練權利，不再以競技牌譜數量冒充教練品質。

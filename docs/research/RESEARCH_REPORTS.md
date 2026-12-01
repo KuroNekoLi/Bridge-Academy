@@ -251,3 +251,8 @@ BidBox移植直接叫品、最低合法階4階窗口／高階展開、所有Call
 ## 2026-12-01 BridgeCoach BC-IMPORT-0004 — 高水平競技研究資料累計 1008 筆
 
 以 BC-IMPORT-0002 的 613 筆作為固定 baseline（不含另存的 Wiki 12 筆），從 ContractBridge/pbn-files 固定 SHA baa1b3df9b54d071c155670a85cbb45727c5916c 選擇成局/滿貫、有明確合約與莊家、合法首攻和至少四完整墩的競賽牌例（有專家註解的案例至少一墩）。新增 395 筆：歐洲青年團體錦標賽 162、百慕達盃 76、威尼斯盃 88、世界團體奧林匹克 66、Cap Gemini 世界頂級賽註解 3。31 滿貫，12 有完整 13 墩紀錄；395 已通過 Python PBN seat-column 重播、跟牌、勝墩與已記錄結果範圍檢查；不是 Core replay。48 份來源中 44 解析完成、4 因不支援行內註解後內容而隔離；821 筆紀錄拒絕、338 筆牌型重複。累計 1008 唯一 rotation families；21/21 本機單元測試 PASS、離線重建 SHA256 2e3617c417e03f131c9ea99e4e1faa4b92274ecf7de39b4562af1f87e1616f6c 一致。新增競技實戰非已認證高難度題，392 無專家解說，未校準難度；DDS、Single Dummy、CI、訓練及正式發布 NOT RUN。公開 archive 無已確認資料授權，僅本機研究，training/publish=false。原始 PBN/JSONL 不提交；repo 僅保存程式、索引與無原文報告。QA HOLD/Release NO-GO 保留。
+
+
+## 2026-12-01 BC-IMPORT-0005 — 5,000 unique local research records
+
+基底 1,008，新增 3,992；總數 5,000。固定來源 ContractBridge/pbn-files revision baa1b3df9b54d071c155670a85cbb45727c5916c，官方 repository ZIP SHA256 7011b26be4c3c8f1744d4a5b9431471a37fbdf29e410578c70bcba1806e12e95。1,394 PBN，排除不明比較/單張/未選年代 63 檔，4 檔解析問題，1,327 檔成功解析、44,470 記錄，25,062 拒絕、884 基底重複、10,021 候選重複；8,503 唯一候選選 3,992。新增 73 具主打相關註解候選（heuristic）、474 完整 13 磴、3,518 部分合法重播、346 滿貫，57 賽事資料夾。不能稱 5,000 道已證明國手級主打題。23/23 Python 3.15.2 unit tests PASS；離線重跑兩次同 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f。本機 ~/Downloads/BridgeCoach-Corpus/corpus_5000.jsonl（12,605,415 bytes）、batch5_report.json。原始及整理資料留本機，公開 repo 只保存程式/測試/統計。研究用途；訓練、發布權利尚未清權；Core、DDS、single dummy、難度校準、CI NOT RUN。Bridge Training CC0 但禁止未授權批量擷取，未爬取。原 QA HOLD/NO-GO 不變。下一步優先驗證有教學解說的材料、取得授權資料及訓練權利，不再以競技牌譜數量冒充教練品質。
