@@ -138,3 +138,6 @@ A3.5 玩家體驗、全 Web 發行安全與實機長期儲存測試。**Android 
 ## BridgeCoach AI — 完整主打教練交付軌（2026-12-01）
 
 已從獨立研究轉為整合產品開發。單一入口：[BridgeCoach v2](../../services/bridge_coach/specs/README.md)。現有Dart/Core solver、私人5000 corpus/458語意+36補查是研究基礎。BC-I00基線/CI→I01策略/證據→I02原創生成→I03 session→I04診斷提示→I05 Flutter→I06品質/難度/benchmark→I07自我改進及交付。先3策略9題可重現，再全13墩縱切；最終100合格原創、100獨立benchmark、五級及進度，缺額如實。B05剩195與B06不阻塞，只按缺口補研究。未排名、固定與adaptive明示、權利與PlayerView隔離；QA HOLD/Production NO-GO不變。
+
+### BridgeCoach v2.1 選配自訓研發軌
+主線仍BC-I00–I07，以可玩主打教練為產品交付。Agent先讀[開源/論文搜尋SOP](../../services/bridge_coach/specs/04_SOLVER_AND_GENERATION.md)，在具體blocker做小實驗。家用常開主機可走[BC-T00–T05](../../services/bridge_coach/specs/06_IMPLEMENTATION_AND_ACCEPTANCE.md)（硬體probe→原創teacher labels→小模型→search distillation/self-play→runner→獨立評估/候選報告），不阻塞主線；實際常駐、資源預算及模型promotion另驗收，不視為已訓練、已部署或已核准發行。

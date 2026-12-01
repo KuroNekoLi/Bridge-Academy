@@ -77,3 +77,15 @@ dart run tool/coach.dart benchmark --manifest <holdout> --seed 42
 
 ## 7. Agent交付與終止
 每切片：核對master/並行diff、bridge-orchestrator及必要specialist、失敗測試→實作→回歸→提交。任何services行為source改動同commit更新FEATURES/ENGINEERING_NOTES（新功能依AGENTS分配不衝突的Mx-Fxx與BC ID，研究標offline）、RESEARCH_REPORTS、CURRENT_HANDOFF（SHA/scope/命令/CI/quota/缺陷/next/rollback）。按AGENTS額度政策；direct master expected SHA/non-force；HEAD前進先檢查衝突；git revert回退。禁止自spawn或假裝背景。QA HOLD/Production NO-GO、原生/素材權利、正常對弈回歸、目標VPS及人機驗收不變。此文不取代實作與實測。
+
+## 8. BC-T00–T05｜選配家用訓練軌（與 I00–I07 並行，不阻塞）
+Owner 提供常開家用主機的可能性；硬體/OS/可用資源尚未確認。先完成可重現的本機訓練工具和小規模smoke，再由owner確認目標主機、資源限額與自動啟動。不得將訓練或GPU視為產品交付前置，不得自動發布模型。
+| ID / 依賴 | 交付 | 最小驗收 |
+| --- | --- | --- |
+| BC-T00 / I00 | inventory、硬體probe、版本與安全配置；Reuse First研究入口見04 §5 | 實際CPU/RAM/OS/GPU/磁碟可用性、CPU與可用accelerator smoke、資源預算/停止策略，未確認標BLOCKED |
+| BC-T01 / I01 | 原創position生成及teacher標註、權利manifest、family split | Core replay、公開feature與legal mask；相同觀察換暗牌feature不變；DDS-only與共同策略label分離、unknown不冒充最優；train/dev/holdout零題族重疊 |
+| BC-T02 / T01 | 小型policy/value supervised baseline（PyTorch） | 原創小批資料可重跑，legal mask、多解soft target、loss/校準、固定dev、checkpoint/resume與OOM/損壞測試；目標1萬→10萬positions，非硬性假數 |
+| BC-T03 / T02 | search-guided distillation、belief head（按需）；合法固定牌型self-play/對手池 | 同budget/seed paired比較Core solver/BEN可用基線；主打資訊隔離、同等解、對手不共享私牌；DDS全知與正常self-play分離；先有實測改善再擴RL |
+| BC-T04 / T02 | bounded runner、registry、local monitor、原子checkpoint、pause/stop/restart | 中斷/崩潰/磁碟不足/OOM/重複作業/壞checkpoint/rollback；不暴露端口、不自啟，直到owner確認OS與預算 |
+| BC-T05 / T03+T04 | 持續生成、訓練、dev評估及候選模型報告；promotion gate | 合法/私牌/證據零容忍；paired CI、不劣化容差及主指標預先固定；sealed holdout獨立評估，未提升不換champion。正式使用需owner與原有release gates |
+訓練軌工具待建（名稱可調整，但同等功能與CLI測試必須落地）：`python -m bridge_coach_training probe`、`generate --seed 42 --max-positions 1000`、`train --config PATH --max-steps N`、`evaluate --manifest DEV --candidate ID`、`run --config PATH --max-hours H`、`status/pause/resume/stop`。每次job有硬上限，預設dry-run/no autostart；輸出可機讀報告，單instance lock、非零exit、復原與資源防護；權重/私牌/資料/完整log留家用主機。訓練、部署、排程不是本文件已完成事項。依05 §6。主線next action仍I00；T軌有自己的next欄位，不能把T當I完成。

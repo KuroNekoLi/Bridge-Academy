@@ -356,3 +356,9 @@ untouched.
 - quota UNKNOWN（工具缺失）；本次僅修改既有開發指引與基線補登，未寫產品code、未動5000/458/36或研究hash。Git rollback revert本次docs commit，不回退求解器與並行研究。
 - 唯一下一步 BC-I00：核對最新SHA，執行Core/solver native與non-native/corpus/feature gate，新增scoped coach CI，檢查並行實作；再 I01 reusable proof/witness+3 StrategySpecs。依[06](../../services/bridge_coach/specs/06_IMPLEMENTATION_AND_ACCEPTANCE.md)連續I02–I07；先可玩的選題→13墩→復盤，不等B05或無限solver研究。
 - B05 37/232，剩195暫停；494/689已處置（458語意+36歷史），0 corpus certification。WP03-E/F併入I01/I02按阻塞做；重用Dart solver與Flutter桌面，不造Python solver。私料不公開/外部API/runtime。QA HOLD/Production NO-GO；不增根docs，每次功能commit同步兩份implemented docs、真實驗收與handoff，direct master non-force。
+
+## 2026-12-01 BridgeCoach v2.1 — OSS research and optional home training (docs-only)
+- 基準 master 9a80deb09e2b99a0b0a54eb940b4b7bb8674e91e；上一輪整合提交的 [Feature Learning Gate](https://github.com/KuroNekoLi/Bridge-Academy/actions/runs/46587201676) 查核為 SUCCESS，僅文件gate，非solver或產品CI。quota UNKNOWN（工具缺失）。
+- Owner要求公開GitHub、論文及搜尋網站指引，提供24hr常開家用主機可能性。已補04 §5（DDS/endplay/BEN/OpenSpiel/bridge_learning/ACE/PyTorch/Aleexm及論文、搜尋SOP）、05 §6（模型/教師/資料/常駐）、06 §8（BC-T00–T05），同步AGENTS/規格/ROADMAP/DECISIONS。公開入口/README/摘要核對，沒有clone/install/license全審或復現論文；bridge_learning未確認license，reference-only；BEN/ACE GPL-3.0需相容性審查。
+- 唯一產品next action仍BC-I00，再I01→I07。訓練next可選T00（在實際目標主機經owner確認後inventory/budget），I01後T01；不等訓練，不啟動未驗收常駐。既有5000/458/36權利不變，未寫訓練code、未安裝/運行模型、未碰主機或部署；QA HOLD/NO-GO。
+- 依AGENTS每個功能切片同步canonical docs；本批docs-only，未重新跑本機tests。Git rollback只revert本批，保留原始成果與並行提交。

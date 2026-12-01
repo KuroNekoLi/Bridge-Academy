@@ -41,3 +41,6 @@ Dedup：內容 hash + 公開資訊 canonical hash + 旋轉座位/同構牌例群
 
 ## 4. v2 收斂：Knowledge-to-Executable Strategy
 固定基準5000 curated、689 evidence index、458來源語意（421 Q1、37 Q2）+36獨立歷史補查；B05剩195。非verified puzzle、訓練資料或牌力。B05/B06批量研究暫停；保留原始SHA/overlay，不覆寫。只有具體策略/benchmark缺口、反例或授權需求才開短小研究。歸一化technique ID，萃取原創StrategySpec（06 §3），先3族、最終30種；正反例、權利lineage、可執行predicates/constraints與驗證優先，不再以筆數作KPI。Q2叫牌推導及建議首攻非歷史；RealBridge全量漏牌序風險待補，不阻塞原創題。未許可私料不公開、不外部LLM API、不訓練；原創不得是未許可題目的可辨識翻版。holdout按題族隔離，不流入生成或調參。
+
+## 5. 自訓資料權利與標籤分流（BC-T）
+優先從Core合法隨機deal及原創StrategySpec產生大量positions，原創可重現seed+family+objective+teacher provenance；現有5000私人語料/458語意/36歷史均不因owner提供主機而變成training_allowed。原始來源、程式、weights、dataset、衍生授權分開；來源無許可只作合法參考。訓練manifest必含rights、split、teacher/engine/model revision、每個action的proof/estimated/unknown、公開觀察hash、legal mask與family。DDS全知值單列upper bound/auxiliary；共同資訊策略才作單明手teacher，不能從歷史輸贏產生硬標籤。按整副牌與策略family分割，避免同牌不同trick/座位旋轉/近變體洩漏；sealed holdout不進每輪training或調參。撤回權利必停止使用、隔離dataset/checkpoint lineage，評估重訓或退役。詳05 §6、06 §8。

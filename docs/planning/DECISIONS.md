@@ -60,3 +60,6 @@ Owner 明確決定不區分一般桌與專注桌，並要求刪除一般桌。�
 
 ## 2026-12-01：BridgeCoach 研究收斂與完整主打教練
 Owner 本輪明確要求整合最近提交、修訂 Agent 指引，以完整主打教練為最終目標。工程取捨：以現有Dart/Core solver為主（Python僅DDS worker/離線corpus），暫停批次B05/B06，改由可執行策略、原創生成、求解驗證、session、診斷與Flutter縱切交付，避免重複造輪與無上限研究。3策略9題、100原創、30策略、100 benchmark及效能預算是工程目標，非既有成果或設備/雲端支出授權。排程以[06](../../services/bridge_coach/specs/06_IMPLEMENTATION_AND_ACCEPTANCE.md)為準。保留歷史證據與權利；不訓練或公開未授權語料、正常牌局不受全知教學影響。Device/human QA HOLD、Production NO-GO、7份docs、非force master不變。
+
+## 2026-12-01：BridgeCoach 開源研究入口及選配家用自訓節點
+Owner 明確要求指引包含公開GitHub、論文/網站搜尋方式，並表示家中有24hr常開主機可用於持續訓練自有模型。決定保留Reuse First及license/provenance gates，採獨立BC-T00–T05（非I00–I07前置）小型policy/value模型、Core/solver教師、原創或權利明確資料、資訊隔離、候選/冠軍比較、可停止/恢復的本機runner。此為開發設計授權，不表示已確認主機OS/硬體/資源或已核准無人值守自啟；需目標主機實測及owner確認啟動配置。未授權5000語料不訓練；不擅自購買/部署/對外開port，不自動升格正式模型。詳細見[04 §5](../../services/bridge_coach/specs/04_SOLVER_AND_GENERATION.md)、[05 §6](../../services/bridge_coach/specs/05_DIFFICULTY_AND_COACHING.md)、[06 §8](../../services/bridge_coach/specs/06_IMPLEMENTATION_AND_ACCEPTANCE.md)。

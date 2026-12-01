@@ -16,3 +16,6 @@
 
 ## Agent 啟動
 讀根 AGENTS.md、現行 docs/README.md 與其全部既有文件、上述六份規格；核對最新 master、source/CI 與並行改動，選最早未完成依賴。每一切片先契約測試→實作→真實驗收→交接；直到完整工程交付或實際阻塞/額度門檻才停，不只寫空殼/文件。不得以模型名稱保證牌力，不以假資料湊數，不承諾背景執行。每次功能 commit 同步 FEATURES、ENGINEERING_NOTES、CURRENT_HANDOFF，研究證據寫 RESEARCH_REPORTS，不新增根 docs。direct master non-force；配額工具缺失標 UNKNOWN。QA HOLD / Production NO-GO 不變。
+
+## v2.1：開源研究與家用主機自訓
+Agent 遇到具體搜尋/生成/訓練阻塞，先看 [04 §5 開源、論文及搜尋 SOP](04_SOLVER_AND_GENERATION.md)，以 pin、授權、最小PoC及benchmark選擇重用，不重新漫無目的研究。[05 §6 家用訓練節點](05_DIFFICULTY_AND_COACHING.md) 與 [06 §8 BC-T00–T05](06_IMPLEMENTATION_AND_ACCEPTANCE.md) 定義可選持續自訓軌；專用小模型、合法原創資料、teacher與student資訊隔離、checkpoint/資源限制、candidate/champion評估。Owner提供24hr主機不代表已確認硬體或啟動常駐；I00–I07仍是產品主線，T軌不阻塞。
