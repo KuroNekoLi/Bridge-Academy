@@ -3,48 +3,52 @@
   "b04_by_role": {
     "ANNOTATED_ELITE_COMPETITION": 8,
     "DECLARER_LESSON": 13,
-    "GENERAL_PRACTICE_WITH_PLAY": 40
+    "GENERAL_PRACTICE_WITH_PLAY": 79
   },
   "b04_complete": false,
-  "b04_new": 61,
-  "b04_remaining": 196,
+  "b04_new": 100,
+  "b04_remaining": 157,
   "batch": "B04",
-  "claim_count": 1044,
-  "evidence_links": 2771,
+  "claim_count": 1200,
+  "evidence_links": 3186,
   "evidence_sha256": "59dc1a42307719279681c8e6d709cbea0dc008e2e9d9494651158f951ddb3d1e",
   "expert_certified": 0,
-  "generation_hypotheses": 261,
+  "generation_hypotheses": 300,
   "input_sha256": "1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9",
   "limits": "Individual source interpretations only. Historical play is not proof of optimality. Evidence integrity does not establish strategy correctness, difficulty, independent counterexamples, or rights. Private research.",
   "needs_play_evidence_not_reviewed": 4,
   "objective_scope": {
-    "CONDITIONAL_SOURCE_CLAIM": 207,
-    "PROBABILITY_SOURCE_CLAIM": 46,
-    "SOURCE_INCONSISTENCY": 8
+    "CONDITIONAL_SOURCE_CLAIM": 233,
+    "PROBABILITY_SOURCE_CLAIM": 56,
+    "SOURCE_INCONSISTENCY": 11
   },
-  "output_sha256": "2284ce8e6e0b711c021fbab862260659dc4bcbefd4f28899f75c8f60151b2450",
+  "output_sha256": "4dcccad5309a12da62de61b31f5a2f447f53b45ce73119365538bdeb0f345023",
   "part_hashes": {
     "b04_part01_notes.private.json": "6090ce3965a700b5ef4365a7f7b94e1b7a46b1484257eb72829d4d41b3c3d021",
     "b04_part02_notes.private.json": "ca07324c99474d6027c8674164d744da91dadd01031429d2059b9eaf152e7ed7",
     "b04_part03_notes.private.json": "b2816c814e6a256699193642a38f77f0313f62af65dede0a497d07d15b3a56f1",
     "b04_part04_notes.private.json": "5e78847b2106d1acfce88e941d0abfeb244b2ae99347bede41d8cb4545fa8ab3",
     "b04_part05_notes.private.json": "7de6c92b4b0a3477fcc6ef22b53dbe254a25150366e147db6a823da2195f3713",
-    "b04_part06_notes.private.json": "ae3283947f3af68d339c10c9e53bbc9fcb9accf917087ab3fefc4260fd0b9f22"
+    "b04_part06_notes.private.json": "ae3283947f3af68d339c10c9e53bbc9fcb9accf917087ab3fefc4260fd0b9f22",
+    "b04_part07_notes.private.json": "02edafd96f2b80e3acf69a19dd8a613dfecbf272b93019e93994ff12a5e54531",
+    "b04_part08_notes.private.json": "ce5f75846b955379504d38a7d5b598c846031f75126b5b9cd246950ae54de907",
+    "b04_part09_notes.private.json": "1eeab8f22b2a05c36c312f01c79c3b28bb1bf0d25474d4f784de0429a6ff32ee",
+    "b04_part10_notes.private.json": "fa83e7d20bbd336f6a803291bf78b734f4388e1d407428b0c8ede1d052ea3be2"
   },
-  "pending_total": 428,
+  "pending_total": 389,
   "phase": "C04-B",
   "publish_eligible": 0,
-  "q1_pending": 196,
+  "q1_pending": 157,
   "q1_pending_by_role": {
     "ANNOTATED_COMPETITION_REFERENCE": 19,
     "ANNOTATED_ELITE_COMPETITION": 68,
-    "GENERAL_PRACTICE_WITH_PLAY": 109
+    "GENERAL_PRACTICE_WITH_PLAY": 70
   },
   "q2_pending": 232,
   "scope": 689,
   "single_dummy_verified": 0,
   "solver_verified": 0,
-  "source_reviewed": 261,
+  "source_reviewed": 300,
   "target_cumulative": 457,
   "training_eligible": 0,
   "triage_hashes": {
