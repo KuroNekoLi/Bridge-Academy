@@ -283,3 +283,10 @@ specified assumptions.
 full-board search, independent replay/witness, pinned DDS3, benchmark,
 CI/integration. No corpus certification, training, device QA or release.
 QA HOLD/Production NO-GO unchanged. Rollback revert this commit only.
+
+
+## 2026-12-01 C04-B B05 — 37/232 checkpoint (IN PROGRESS)
+
+- 基底master b8e901cc9b10603e9bcc56eb24129dab34315851（保留並行WP03 suit-combination solver）；quota UNKNOWN。新增Boot Camp April 2023 Q2全部21筆，B05累計37、148解讀、343 claim links、37 hypotheses；累計458來源語意+36歷史補查=494/689。Q2剩195，未使用本機LLM。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 新增 b05_part02_notes.private.json，更新 b05_reviews.private.jsonl、b05_summary.json；review SHA256 4dd5f659ccba7225af17a01ce414a021582d00cfacd1b2e51861ba7b6d158c8f；前16 SHA256 41bc9f3fb775e3d85ab3cd7e952fecaa6e6afb1df507b74a1da3dc341a30b366；context SHA256 37caadaeaf1ba363d49f79f63259cd31d55efa64975fc6c4fd3446be3334e30a 不變；原始5000/B04 421與36 overlay不變。79/79 tests PASS、deterministic rebuild PASS、37唯一ID/family。4來源疑義待查。
+- 下一批September Boot Camp 24，其後May 2024 24、Slam Zone 5。沿用 review_b05.py，作者建議首攻查持牌，非歷史牌序；原始PBN無Play/Result，未完成叫牌+不猜。若來源只有叫牌或不具單一主打情境，應先設獨立triage，不灌充。WP03新solver尚未用於本批，DDS/SD/專家認證/難度/CI未驗，training/publish=false；私人筆記留本機；QA HOLD/NO-GO，git revert回退。

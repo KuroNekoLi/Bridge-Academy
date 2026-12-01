@@ -334,3 +334,8 @@ COACH_DDS_REAL=1: 38/38 PASS (15 genuine DDS 2.9.0, 23 non-DDS).
 Default 64-world cap and node/frontier/memo/time limits; no calibrated
 likelihood, full-board proof or full suit catalogue. No corpus modification,
 model training, CI/device QA or release approval.
+
+
+## 2026-12-01 C04-B B05 — 37/232 checkpoint
+
+完成Q2範圍Boot Camp April 2023全部21筆（新增84解讀、235原文claim links），B05累計37唯一ID/family、148解讀、343證據連結、37出題假說；30條件式、3機率式、4來源疑義（新增2）。累計458來源語意+36 B04歷史補查=494/689已處置。研究重點：Bath Coup及假牌誘導回攻（非最佳防守保證）、主動選擇危險家、不同失磴方向的對照題、墊失張解除花色阻塞、兩次明手進手及點數保留、5–0安全打法、先收集完整旁門分布再選飛牌方向。新增來源疑義均待核對；原始PBN無歷史牌序/結果，作者首攻僅教學情境。79/79 tests、deterministic rebuild、前16及固定context/B04/5000不變。剩195 Q2，下一批September 24、May 2024 24、Slam Zone 5。保留並行WP03 bounded exact suit-combination solver提交，未對本批執行求解；DDS/SD/專家/難度/CI未驗，training/publish=false。
