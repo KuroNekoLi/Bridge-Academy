@@ -18,6 +18,10 @@
 4. [Research / actual CI evidence](docs/research/RESEARCH_REPORTS.md).
 5. [Current handoff](docs/planning/CURRENT_HANDOFF.md), then current GitHub `master` and source/tests.
 
+## Current owner priority — Declarer Coach (2026-12-01)
+
+For any BridgeCoach/declarer task, use [BridgeCoach v2](services/bridge_coach/specs/README.md) and [06 integration delivery](services/bridge_coach/specs/06_IMPLEMENTATION_AND_ACCEPTANCE.md) as the single execution schedule. Reconcile current master, then BC-I00→I07 vertical slices. Freeze bulk B05/B06 semantic review; only research a concrete implementation/benchmark gap. Reuse existing Dart/Core solver and Flutter table; no second Python solver. Historical handoff "next B05 batch" or WP03 research queue is superseded for this track. Keep previous data, rights, safety, QA HOLD and release NO-GO. All behavior source under services (including research solver/corpus tools) must update the two canonical implementation docs in the same commit; scope evidence explicitly. No model-name guarantees, fictitious CI or background work.
+
 ## Absolute rules
 
 - **Reuse First（owner approved 2026-10-26）**：每次新增 UI，先查既有套件／開源橋牌專案、授權及適配性；優先整合現成牌面、手牌排列、拖放與動畫，只有無合適方案才自行實作，並在既有研究文件記理由。優先研究 Nickel Bridge、card_game、playing_cards／FlatCardFan 及官方 card template。Owner 已明確表示取得 Nickel Bridge 完整修改授權；移植時仍記來源、釘選版本、檔案及 notices，不讓外部規則／AI／比賽計分取代 Bridge Core。新 PoC 不載入未授權四家暗牌；裝置 QA hold 不因參考流程自動解除。

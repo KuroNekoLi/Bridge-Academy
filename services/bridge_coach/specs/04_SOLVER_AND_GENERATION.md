@@ -1,5 +1,5 @@
 # 04｜主打求解、自適應防守、生成與驗證
-狀態：待實作；研究依據 https://arxiv.org/abs/1911.07960 、https://arxiv.org/abs/2101.12639 、https://github.com/dds-bridge/dds 、https://endplay.readthedocs.io/ 、https://github.com/lorserker/ben 、https://github.com/hanyuu11/bridge_learning 。先重用，核對授權/pin/可執行性/Apple Silicon 或 Linux、Windows CI；沒有實測不得稱已整合。BEN 現有 pin/模型不可被新上游隨意覆蓋。
+狀態：已有WP03 A–D scoped solver；WP04生成與runtime防守待實作；研究依據 https://arxiv.org/abs/1911.07960 、https://arxiv.org/abs/2101.12639 、https://github.com/dds-bridge/dds 、https://endplay.readthedocs.io/ 、https://github.com/lorserker/ben 、https://github.com/hanyuu11/bridge_learning 。先重用，核對授權/pin/可執行性/Apple Silicon 或 Linux、Windows CI；沒有實測不得稱已整合。BEN 現有 pin/模型不可被新上游隨意覆蓋。
 
 ## 1. 求解層
 DDSAdapter.solve(full_world, history, contract) -> 各合法牌可得墩數/最優後續結果，明示全知假設；記錄 DDS 回傳代表未來墩數或總墩數的轉換，必測雙方 turn/trump/partial trick。DDS 僅 offline/已授權教學或完局，不對一般 live 對局公開。
@@ -17,3 +17,6 @@ Bridge Master 參考官方 https://news.bridgebase.com/bridge-master/ 。實作�
 Template constraints 來自 TechniqueRecord（交通、失墩、威脅牌、必要首攻、迷惑路線、反例條件）；先用 endplay 條件發牌/預置牌，再評估 OR-Tools 是否必要；不要重寫 dealer/DDS。兩條路：a) 從合法專家技術抽象成原創模板，b) 隨機/對抗式搜尋找策略分岔；不能將未許可原題同構翻版當原創。
 生成→合法性→合約/首攻→DDS 快速排除→單明手共同策略→錯誤反例→替代解法→技術分類→難度→重複與權利檢查→review/publish。設 seed、attempt/time budget、拒絕原因 taxonomy、去重/相似度、題源與 template/version provenance；每題一個可重現命令。優先建立保證成約類（受限世界顯式）；單明手證明不成立則不得發布該類。抽樣估計題單獨標、預設不混入嚴格保證題。
 禁止靠出題者私牌決定玩家下一步；正式發布需至少一個可執行的有效策略及至少一個有教育意義的錯誤路線（若無，列為示範而非正式挑戰）；同等正確解皆接受。
+
+## 4. v2 現有實作重用與收斂
+先讀 ../solver/README.md。Dart solver已有conditional belief、weighted PIMC、shared search bounds、isolated suit solver；64 unique worlds、maxPlies 1..52、資源限制UNKNOWN、root DDS upper tightening；尚無完整13墩非平凡3NT共同策略證明、production witness replay、校準模型或holdout。保留測試；獨立驗證器/反例/scoped certificate是I01，sound scalability僅服務I02實際題目阻塞。禁止無限擴張solver卻無題可玩。生成沿用Dart/Core及現有發牌工具，不要求新Python服務或OR-Tools。Adaptive用prevalidated scope/policy，fixed/adaptive均需13墩E2E。完整證明不足只可明示scope或估計研究；嚴格發布與action bounds依06。

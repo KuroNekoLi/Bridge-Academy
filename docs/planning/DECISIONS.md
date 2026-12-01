@@ -57,3 +57,6 @@ Owner先將本次門檻改為任一剩餘≤7%，最新指示再改為 **≤10%�
 ### M2-F72 單一活動牌桌決策（2026-10-30）
 
 Owner 明確決定不區分一般桌與專注桌，並要求刪除一般桌。活動 Local／Gateway 牌局現在以 `BridgeFocusTable` 為唯一桌面；設定、歷史、恢復、重試、練習與結算操作保留在桌面周邊，不再渲染重複的手牌／叫牌／墩牌介面。未活動與歷史狀態繼續使用其既有頁面。這是呈現路由決策，不改 Bridge Core、PlayerView 權限、session 動作或 Gateway schema。
+
+## 2026-12-01：BridgeCoach 研究收斂與完整主打教練
+Owner 本輪明確要求整合最近提交、修訂 Agent 指引，以完整主打教練為最終目標。工程取捨：以現有Dart/Core solver為主（Python僅DDS worker/離線corpus），暫停批次B05/B06，改由可執行策略、原創生成、求解驗證、session、診斷與Flutter縱切交付，避免重複造輪與無上限研究。3策略9題、100原創、30策略、100 benchmark及效能預算是工程目標，非既有成果或設備/雲端支出授權。排程以[06](../../services/bridge_coach/specs/06_IMPLEMENTATION_AND_ACCEPTANCE.md)為準。保留歷史證據與權利；不訓練或公開未授權語料、正常牌局不受全知教學影響。Device/human QA HOLD、Production NO-GO、7份docs、非force master不變。

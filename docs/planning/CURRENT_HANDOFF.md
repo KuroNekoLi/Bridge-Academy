@@ -350,3 +350,9 @@ certificate; WP03-F reusable independent policy replay and counterexample
 witness. Calibration, pinned DDS3, integration and release still pending.
 QA HOLD / Production NO-GO. Revert this commit only; private venv and corpus
 untouched.
+
+## 2026-12-01 最新 owner steering — BridgeCoach v2 integration (ACTIVE; supersedes earlier B05/WP03 next actions)
+基準 14fcade4de058aa3e6d1b915536f79a8e547fe70（14fcade WP03-D、f6d9357 WP03-C、b8e901c suit、e57c158 native DDS、8a99299 B05 37）。查核 tree、solver README/public classes、Flutter/Core/Gateway位置及CI。歷史本機 solver61/61（19 native、42 non-native；Dart3.14/Python3.13.5/endplay0.5.12/DDS2.9.0），corpus79/79；458語意+36歷史，均非本次重跑。基準 [Feature Learning Gate](https://github.com/KuroNekoLi/Bridge-Academy/actions/runs/46584251236) FAIL：兩份implemented docs未更新；gate unit 7 PASS。本次補列已存在研究功能及限制，不追溯改變舊CI，不宣稱新CI通過。完整13墩非平凡3NT共同策略證明、校準、generator/session/coach app E2E/發行均未驗收。
+- quota UNKNOWN（工具缺失）；本次僅修改既有開發指引與基線補登，未寫產品code、未動5000/458/36或研究hash。Git rollback revert本次docs commit，不回退求解器與並行研究。
+- 唯一下一步 BC-I00：核對最新SHA，執行Core/solver native與non-native/corpus/feature gate，新增scoped coach CI，檢查並行實作；再 I01 reusable proof/witness+3 StrategySpecs。依[06](../../services/bridge_coach/specs/06_IMPLEMENTATION_AND_ACCEPTANCE.md)連續I02–I07；先可玩的選題→13墩→復盤，不等B05或無限solver研究。
+- B05 37/232，剩195暫停；494/689已處置（458語意+36歷史），0 corpus certification。WP03-E/F併入I01/I02按阻塞做；重用Dart solver與Flutter桌面，不造Python solver。私料不公開/外部API/runtime。QA HOLD/Production NO-GO；不增根docs，每次功能commit同步兩份implemented docs、真實驗收與handoff，direct master non-force。

@@ -1,30 +1,79 @@
-# 06｜開發工作包、驗收與 Agent 交接
-狀態：NOT STARTED（規格完成不等於功能完成）。所有命令是待建置的可重現入口，不是已執行記錄。以 owner 目前授權、AGENTS.md、現行 docs 優先。先讀基準並重新確認 CI；本機/CI 需實測環境與版本，不用歷史結果冒充最新。
-| WP | 實作重點 | 必須提供的驗收證據 |
-| --- | --- | --- |
-| BC-WP00 | 原始碼/依賴稽核；查 Just Declare、Core、DDS、BEN、Gateway、學習/歷史、UI；重用決策，Python/DDS ABI PoC，權利與資源預算 | 明確檔案+SHA、原始測試基線、1 個已知 DDS fixture 真求解，開源 pin/license/相容性；不建空服務 |
-| BC-WP01 | Source registry、discover/rights/manifest、PBN/HTML adapter、合法本機匯入 | 授權正例/禁止反例；重跑 idempotent、斷點、429/403、malformed/duplicate tests；列出全部候選來源及覆蓋缺口 |
-| BC-WP02 | 知識 taxonomy、教材 schema、結構化 benchmark、train/dev/test group split | 先 20 道可用基準題，再目標 100；逐題合法/來源/解答審查；缺額如實，合成題另類別；不從被禁止來源抓取 |
-| BC-WP03 | endplay/DDS、Core oracle、Belief、PIMC baseline、exact finite-world verifier | 真引擎 10+ diverse fixtures（NT/將牌/殘局/不完整墩/不同座位）；strategy fusion 反例、同資訊一致、timeout UNKNOWN；不冒充 full-world proof |
-| BC-WP04 | 原創 generator/validator/solution policy | 先 3 個 template：交通/安全/多重機會，至少各 3 道合格原創完整題；正確/錯誤路線、另解、重複、反例與 seed 可重現；後續 100 道為目標 |
-| BC-WP05 | Adaptive PuzzleSession、fixed mode、Core replay、private API | 13 墩逐張可玩，非法不 mutation，至少 1 個合法反例分支；每步世界集合單調縮減、同一 action id 重試安全、權限/暗牌 leakage 0 |
-| BC-WP06 | 多標籤、五級 difficulty、診斷/分級提示/解說 | benchmark 盲評/holdout、相同策略接受、好決策宕約不判錯、第一錯誤與反例重播、未驗證明示；資料不足則估計等級 |
-| BC-WP07 | Flutter Just Declare/Gateway/Coach integration、歷史與變化題 | 不重做牌桌；zh-TW/en、合法 actions、暗牌隔離、undo/retry/timeout/恢復；Web/Core/Flutter 回歸，QA HOLD |
-| BC-WP08 | 自我改進閉環、專家回饋、個人化、版本治理 | 可重現一次 generation→reject→regression→revision→held-out 比較；首批 100 原創題（不足如實）；模型訓練為額外研究，不宣稱世界級 |
-依賴：00→01→02；00→03；02+03→04→05；03+04→06；05+06→07→08。可在 WP03 做一個合法合成 smoke fixture；不須等整個網路匯入才開始做求解器。每個 WP 先做最小垂直切片再擴充。
+# 06｜BridgeCoach v2 整合交付手冊（唯一 Agent 排程）
+2026-12-01，基準 14fcade4de058aa3e6d1b915536f79a8e547fe70。下列新入口、schema、數量與效能是**待驗收契約**，不是已存在的功能。AGENTS、安全、權利及原有發行關卡優先。
 
-## 測試契約
-使用既有 CI 路徑與 skill；真引擎測試與 mock 分開；pytest unit/integration、Core dart test、Flutter test/analyze/Web permitted CI、必要 replay tool。設置新 CI path filter 只針對 coach，heavy benchmark 手動/明確 budget，不引入所有 PR 的大量下載。計畫 CLI：python -m bridge_coach verify --puzzle ID --seed 42；python -m bridge_coach generate --technique ID --count 3 --seed 42 --budget-seconds 60；python -m bridge_coach benchmark --manifest PATH --seed 42。新 CLI 必須含 --help/error code、fixture、實際結果與 timeout；不可空殼回 PASS。
-Mandatory goldens:
-- 52 unique / 13 each；跟牌、勝墩、將牌、不同莊家、首攻明手揭露。
-- DDS remaining tricks vs total、方向/座位、已打部分墩、illegal input。
-- 不完全資訊陷阱：兩個 world 分別可成但沒有共同第一策略，拒絕保證成約。
-- 兩條同等正確策略均接受；沒有正確策略拒絕發佈；錯誤路線有合法見證。
-- 同一 public history 下 policy 一致；adaptive W 不增、跟牌/缺門/歷史一致；任何 defense branch 能 Core replay。
-- 固定牌局不能調整暗牌；正常對弈/排名不調用 coach omniscient API。
-- 伺服器回應/日志/錯誤/Flutter snapshot 無未授權暗牌及解答；越權/猜 ID/stale CAS/duplicate action/timeout；資料權利撤回後下架。
-- 來源無權→拒絕 fetch/train/publish；來源版本變化→重審；group split 無洩漏；LLM 錯誤標籤不自動發佈。
-- 錯誤診斷 first regret、同等解、不可補救/可補救、概率失敗≠錯；提示 tier 不洩漏。
-Benchmark 分開報 exact proof coverage / sampled estimates、合法率、有效原創率、false acceptance/rejection、反例 replay、解題率、難度校準、p50/p95 latency、RSS/CPU、source coverage；測試集版本固定、先 baseline 再候選；未校準的閾值不能稱正式牌力。正式題 gate：完整合法、權利可用、驗證狀態匹配目標、證據可重現、無近重複、難度版本/置信、所有未驗證區域標明；零容忍 illegal replay、未授權資料洩漏或偽造證據。
-## 交接/發行
-在既有 CURRENT_HANDOFF 記 WP/feature ID、branch/SHA、quota（UNKNOWN if unavailable）、changed files、命令、環境、結果、缺陷、rollback、下一小切片；已實現功能同時更新 FEATURES/ENGINEERING_NOTES（遵守 lesson gate），研究寫 RESEARCH_REPORTS，產品計畫寫 ROADMAP，不新增分散根 docs。遵守 direct master non-force、不得覆蓋工作。未核准的裝置/真人 QA 不跑；正式服務 NO-GO 直至原有各門檻 + coach privacy/licensing/performance/rollback 實際通過。禁止只以 model 名稱、文檔、mock 或單個 fixture 宣稱完美實作。
+## 0. 現況與停止線
+| 舊工作包 | 已有的 scoped 歷史證據 | 本版處置 |
+| --- | --- | --- |
+| WP00–02 | 5000 私人語料、689 annotated evidence index、458 source reviews（421 Q1 +37 Q2）、36 replay supplements（32 candidates/4 limited）；B05剩195 | 凍結批量語意研究。保留重跑、rights、hash；只補具體策略/benchmark缺口。不讓 B05/B06、全量抓取、模型訓練阻塞V1 |
+| WP03 A–D | Dart bridge_coach_solver，真DDS2.9.0/endplay0.5.12、有限世界、isolated suit solver、weighted belief、shared-policy bounds；歷史61 tests（19 native DDS） | 重用；WP03-E/F證書、反例與sound scalability按 I01/I02需求整合；不無限追求所有牌型全域最優 |
+| WP04–08 | 規格存在；基準 tree 未見 coach generator/session/API/app完整交付 | I02–I07實作；其他未提交工作樹不視為存在 |
+| Core/Flutter/Gateway | Just Declare、BridgeFocusTable、PlayerView、歷史、server-owned session基礎 | 重用，隔離教學；不重造牌桌或規則 |
+
+基準 [Feature Learning Gate](https://github.com/KuroNekoLi/Bridge-Academy/actions/runs/46584251236) FAILED：solver source changed without兩份implemented docs；gate unit 7 PASS。不是 solver CI PASS。I00先重新驗證；本次docs補登不能追溯改變舊CI。配額 UNKNOWN（工具缺失）。
+
+## 1. 完成定義與產品邊界
+V1 必須是未排名、實際可操作的完整主打訓練。學院選題→13墩→提示/診斷/另解/反例→重打/變化題→保存/恢復/進度；固定與adaptive明示。五級/技術/混合、有無將、雙語；混合題不露解。自動生成、驗證、撤題與改善閉環。優先少量真正可玩的題；最終工程目標100道合格原創完整題（五級均有題，建議每級至少10、L4/L5合計至少40；未校準只稱候選），100獨立benchmark；數量不足明示PARTIAL。防守引擎必要，不做獨立防守/叫牌教練、排名/多人。初版不含X/XX（Just Declare限制）。正式產品發行另需既有安全/授權/效能/人機QA關卡；不得解除HOLD。
+
+## 2. 執行工作包與驗收
+| ID / 依賴 | 交付與所有權 | 最小 Gate |
+| --- | --- | --- |
+| BC-I00 / 無 | Orchestrator：sync master、pin baseline、確認並行成果、既有 docs/CI缺口；scoped coach CI | solver native與non-native分開、corpus/Core/feature gate；真命令/版本/結果，缺native標BLOCKED；禁止held device |
+| BC-I01 / I00 | Solver/Knowledge：現有Dart結果包裝私有versioned Evaluation/Certificate；獨立證書 replay及反例；首3 StrategySpecs | 原創合法 fixtures；同資訊策略一致、fusion反例、贏輸/相等/界重疊/timeout、證書篡改拒絕；sampled exact不升格全域保證 |
+| BC-I02 / I01 | Generator：策略規格→原創deal→Core合法→DDS排除→共同策略→反例→去重/權利→candidate/validated/published；deterministic manifest | 交通/安全/多重機會各3道合格完整原創；至少1 NT、1有將；同等解接受、每題有教育性失誤見證、seed重現、無解/近重複/未驗證拒發；有限scope或經驗估計明示 |
+| BC-I03 / I02 | Session：私有catalog、fixed/adaptive PuzzleSession、權威事件；Gateway獨立coach route、loopback auth/CAS/idempotency/持久化 | 固定及adaptive各至少一題全13墩、4座位回歸；W非空且單調縮減、fixed deal不變；非法/重試/stale/越權/timeout無錯誤mutation；reveal前公開投影/log無暗牌與解 |
+| BC-I04 / I03 | Diagnosis/Hint：同資訊action bounds、first proven regret、等價解、反例/可補救性、四級提示、雙語facts-based explanation | 正確打法遇壞分布不判錯；bounds重疊/缺因果回UNKNOWN；合法反例重播；提示不洩漏答案、完成後完整復盤 |
+| BC-I05 / I03+I04 | Flutter：學院入口、題目篩選、BridgeFocusTable重用、提示/復盤/重打/變化/保存恢復 | 真選題→13墩→復盤 Web/Flutter測試；Core/Gateway回歸、明手揭露/合法owner/timeout與恢復；zh-TW/en、320/375/768/1280、語意/鍵盤；不跑held QA |
+| BC-I06 / I05 | Quality：30種可執行策略規格、100合格原創題、100獨立benchmark、難度、學習進度與推薦 | 題族隔離、原創provenance、跨五級、每題可重現；無/有knowledge與solver消融、真指標/樣本/unknown/資源；未盲審與人類資料只標estimated |
+| BC-I07 / I06 | Product：生成→拒題→修改→回歸→heldout比較；manifest/撤回/版本/遷移備份恢復、完整E2E | 自動生成非人工抄牌；版本rollback與回歸；可獨立進行上線審核（不部署）；原有全部release gate仍需簽核 |
+
+I01–02先只三策略；I03–05不等剩195或全牌型精確求解。WP03-E/F按實際阻塞融入I01/I02。I06以benchmark錯誤優先補knowledge/solver。資源耗盡返回UNKNOWN、保存最小重現及阻塞，轉不依賴事項；不得灌充門檻。每個工作包更新唯一next action，舊handoff僅歷史。
+
+## 3. 可執行知識
+versioned StrategySpec：id/revision、雙語術語、objective、public predicates/preconditions（entries/loss budget/threat/assumptions）、generator constraints、candidate action/policy IDs、failure predicates、diagnosis code、verification method、positive/negative fixture、lineage/rights。candidate→verified_within_scope→published 分離；純文字不算可執行。每策略至少一正例、一只改關鍵條件的反例。從公開觀察辨識，不用暗牌標籤定解。用規則/solver驗證而非LLM自評。
+首批 entry-preservation、safety/loss-direction、combining-chances（免費機會先於失磴機會）。後續30種含計數、飛牌、長門、忍讓、危險家、解阻塞、拔將、將吃、交叉將吃、將控制、投入、擠牌等；不是只改名字。私有研究依權利用於內部分析，不把未許可原文/題目/改作送Git、runtime或外部模型。holdout使用獨立原創或授權題，不能流入規則修正。
+
+## 4. 證據契約與防守
+- DDS固定完整世界最佳總莊方磴數，只用離線教學bounds/反例初篩，不當單明手提示真值。
+- 明確分完整support、題面向玩家明示的有限scope、抽樣worlds；sampled exactWithinScope只為樣本內結果。PIMC是perfect-information指標，不是可執行policy或人口機率上界。權重假設、seed、coverage/ESS、model revision記錄；估計策略另用獨立樣本實際policy replay。
+- Guarantee需覆蓋明確公開完整scope及防守假設、共同策略所有分支、獨立Core replay。缺世界、timeout/未證明不得稱保證。達成目標即停止的證書仍須合法完成剩餘牌墩；無超磴目標不虛構後續regret。
+- 每張合法牌比較同scope/objective的lower/upper；best lower > chosen upper（有版本化容差）才判嚴格次優。有保證及合法反證才能判first loss of guarantee。界重疊、樣本不穩或無足夠證據INCONCLUSIVE；等價解接受。
+- 反例分特定policy的完整world+合法防守線（可Core replay）與反證某首選擇不存在共同保證策略的資訊集合adversarial certificate；不能拿一副固定世界或一路任意差打法代替後者。失去保證不等於必宕。
+- adaptive W'只能從原W保留相容公開歷史的子集，非空，不注入/調牌；固定牌型不改。已驗證policy未覆蓋分支合法繼續但UNKNOWN，不造罰分。對抗防守非實戰最可能；明示。禁止normal game/ranking調教學全知路徑。
+
+## 5. 工具入口及測試
+既有命令（本次未重跑）：
+```sh
+cd services/bridge_coach/solver
+dart pub get
+dart analyze
+dart test --reporter expanded
+# 按 solver/README.md 釘選原生環境
+COACH_PYTHON=/tmp/bridge-coach-dds/bin/python COACH_DDS_REAL=1 dart test --reporter expanded
+```
+```sh
+# repo root
+python3 -m unittest discover -s services/bridge_coach/corpus -p 'test_*.py'
+python3 -m unittest discover -s scripts -p 'test_check_feature_lessons.py'
+python3 scripts/check_feature_lessons.py --base <base> --head <head>
+# packages/bridge_core: dart pub get && dart test
+# services/bridge_gateway: dart pub get && dart analyze && dart test
+# apps/bridge_academy_flutter: flutter pub get && flutter analyze && flutter test && flutter build web
+```
+I01–02待建CLI（solver/tool/coach.dart或等效Dart入口；目前不存在）：
+```sh
+dart run tool/coach.dart verify --puzzle <id> --seed 42 --budget-seconds 60
+dart run tool/coach.dart generate --technique <id> --count 3 --seed 42 --budget-seconds 60
+dart run tool/coach.dart benchmark --manifest <holdout> --seed 42
+```
+--help、JSON結果、failed/invalid非零exit、UNKNOWN不算pass；engine/hash、seed、scope/coverage、budget、policy/witness digest、reject taxonomy。CI只合成/授權fixture，私料不作依賴；native缺失標BLOCKED/skip，與mock分開。heavy benchmark有界手動、不得無授權支出/部署/設備。
+
+## 6. Benchmark 與完成 Gate
+必測52唯一/13每手/四座位/NT將牌/部分墩/明手揭露、Core replay、非法/越權/重試/stale/timeout、同資訊一致及暗牌置換不影響公開建議、strategy fusion、等價解、合法反例、UNKNOWN、權利撤回、混合題不露解、fixed/adaptive隔離、normal game不調全知API；安全/合法性零容忍。
+- 按技術/難度/合約報正確策略、first error、false accusation、unknown、等價解、反例replay（已發布題100%）、可證明範圍及估計置信。不能以實戰輸贏或DDS單世界當真值。
+- 生成attempts、reject、有效率、去重、五級coverage；candidate/validated/published分開。題族隔離100 holdout；未滿明示。
+- A deterministic baseline、B+strategy registry、C+solver、D+兩者；同觀察/seed/budget/目標，盲評教學文字；不需未授權LLM API。比較策略正確率、誤診、解釋、有效出題率與耗時。知識無改善則修規格，不增加更多文字。
+- 難度盲審與首次無提示成功率/耗時/失誤/樣本數，無人類校準標estimated；首次與重打分離。
+- p50/p95、RSS、CPU、timeout、設備；初始工程目標（待實測）預驗證回牌/提示loopback p95≤1s、離線生成搜尋≤60s/題有界，runtime不無界等搜尋。未達標如實報，不降低正確性。
+
+## 7. Agent交付與終止
+每切片：核對master/並行diff、bridge-orchestrator及必要specialist、失敗測試→實作→回歸→提交。任何services行為source改動同commit更新FEATURES/ENGINEERING_NOTES（新功能依AGENTS分配不衝突的Mx-Fxx與BC ID，研究標offline）、RESEARCH_REPORTS、CURRENT_HANDOFF（SHA/scope/命令/CI/quota/缺陷/next/rollback）。按AGENTS額度政策；direct master expected SHA/non-force；HEAD前進先檢查衝突；git revert回退。禁止自spawn或假裝背景。QA HOLD/Production NO-GO、原生/素材權利、正常對弈回歸、目標VPS及人機驗收不變。此文不取代實作與實測。

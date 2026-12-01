@@ -231,3 +231,6 @@ Local 與 Gateway 在牌局開始後直接進入 `BridgeFocusTable`，刪除「�
 ## M2-F75｜牌桌填滿主畫面並移除扇形牌外框
 
 活動牌桌沿用根層「橋牌學院」AppBar 與底部導覽，其餘可用高度／寬度交給綠色牌桌；合約、牌號、墩數、發牌者、局況、模式提示與錯誤狀態收進桌面上緣，避免桌外資訊列壓縮牌桌。扇形手牌保留 `playing_cards` 牌面與出牌互動，但隱藏 action button 外框及合法性角標，讓牌面直接呈現乾淨扇形。
+
+## BC-WP01–03｜主打教練離線研究工程基線（非可玩產品）
+截至 14fcade4de058aa3e6d1b915536f79a8e547fe70，已有 [corpus](../../services/bridge_coach/corpus/README.md) 私人5000整理、689 annotated index、458來源語意及36歷史補查；非正式題庫、未訓練/發行。[Dart solver](../../services/bridge_coach/solver/README.md) 含 TeachingPosition/Core replay、真DDS2.9.0、有限世界共同策略、isolated suit combination、條件式belief與加權shared-policy上下界。僅授權離線scope，未接normal live或Flutter教練。歷史 scoped tests solver61/61（19 native DDS）、corpus79/79；本次未重跑。基準Feature Learning Gate FAIL（缺兩份implemented docs）；新CI NOT RUN。未達完整13墩非平凡3NT proof、generator/adaptive session/coach UI、診斷/難度/benchmark/發行。詳[工程導讀](ENGINEERING_NOTES.md)及[整合手冊](../../services/bridge_coach/specs/06_IMPLEMENTATION_AND_ACCEPTANCE.md)。不聲稱新增使用者功能或新的 ENGINEERING_PASS。

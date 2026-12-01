@@ -1,5 +1,5 @@
 # 02｜全球主打教材取得、結構化與知識學習
-狀態：待實作；來源初步核對 2026-12-01。全面指可發現來源的可稽核覆蓋率，不宣稱能抓遍整個網路。抓取所有合法可用題目；權利不明/不許可的來源保留 metadata/link，申請權利或人工研究；不繞過登入、驗證、付費、robots 或流量限制。
+狀態：已有5000筆私人語料與結構化研究；v2凍結大批研究，來源初步核對 2026-12-01。全面指可發現來源的可稽核覆蓋率，不宣稱能抓遍整個網路。抓取所有合法可用題目；權利不明/不許可的來源保留 metadata/link，申請權利或人工研究；不繞過登入、驗證、付費、robots 或流量限制。
 
 ## 1. Source registry（初始清單）
 | 來源 | 入口 | 初始處置 |
@@ -38,3 +38,6 @@ Dedup：內容 hash + 公開資訊 canonical hash + 旋轉座位/同構牌例群
 擠牌：單擠/雙擠、Vienna Coup、guard/strip/trump/progressive/compound/entry-shifting 等（先核對定義再增）。
 讀牌：叫牌/首攻/跟牌/缺門/HCP、discovery play、falsecard。
 每個 TechniqueRecord 必備 stable id、zh-TW/en、定義、前置條件、辨識特徵、策略、破壞條件、反例、錯誤分類、生成 constraints、驗證器版本、來源/審核。用原創描述與授權例子。未經驗證的 LLM 標籤只做候選。每題可多標籤，不要求初期完整涵蓋所有罕見打法；按基準資料統計覆蓋與缺口。
+
+## 4. v2 收斂：Knowledge-to-Executable Strategy
+固定基準5000 curated、689 evidence index、458來源語意（421 Q1、37 Q2）+36獨立歷史補查；B05剩195。非verified puzzle、訓練資料或牌力。B05/B06批量研究暫停；保留原始SHA/overlay，不覆寫。只有具體策略/benchmark缺口、反例或授權需求才開短小研究。歸一化technique ID，萃取原創StrategySpec（06 §3），先3族、最終30種；正反例、權利lineage、可執行predicates/constraints與驗證優先，不再以筆數作KPI。Q2叫牌推導及建議首攻非歷史；RealBridge全量漏牌序風險待補，不阻塞原創題。未許可私料不公開、不外部LLM API、不訓練；原創不得是未許可題目的可辨識翻版。holdout按題族隔離，不流入生成或調參。
