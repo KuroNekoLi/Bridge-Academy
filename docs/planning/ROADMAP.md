@@ -131,3 +131,8 @@ A3.5 玩家體驗、全 Web 發行安全與實機長期儲存測試。**Android 
 ### 2026-10-30 單一活動牌桌 UI
 
 使用者要求移除一般桌、不要區分一般桌與專注桌。活動 Local 與 Gateway session 改為直接顯示同一 `BridgeFocusTable`；移除 focus 跳轉按鈕與重複牌局操作區。開局設定、歷史、session 重試／刷新、練習和已完成牌局操作仍保留。這不等於已通過真人或裝置驗收；owner-held Android/iOS QA HOLD。實作與驗證詳見 M2-F72。
+
+
+## BridgeCoach AI — 主打教練獨立研究軌（2026-12-01）
+
+使用者要求優先聚焦主打教練、各級/打法分類、自動匯入合法可用的網路教材、自主出題、錯誤診斷及實作導向開發指引。規格入口：[BridgeCoach AI implementation specs](../../services/bridge_coach/specs/README.md)。此為待實作的獨立模組規格，非已完成產品功能；未更動既有 U3/U4/正式 release gates、裝置 QA HOLD、七份根 docs 管理。教材權利未明僅索引；自適應教學模式與正常固定牌局隔離。第一個工作包 BC-WP00，後續依規格的實際證據驗收。
