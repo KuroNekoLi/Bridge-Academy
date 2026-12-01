@@ -306,6 +306,35 @@ Owner 選擇 ChatGPT-driven semantic review，不使用本機小模型作知識�
 
 New offline solver at services/bridge_coach/solver. Endplay 0.5.12 installed privately with Python 3.13.5 on arm64 Mac; high-level import timed out, documented native DDS legacy ABI single-thread works (actual DDS 2.9.0, dylib hash 7f9d5e6f82b2d3f9fb442cc0b5bc00d5056414247b734fcc479b0b88deba1ddf). Existing pinned DDS3 postgame adapter not changed; no native binary committed. References https://pypi.org/project/endplay/0.5.12/ and https://github.com/dds-bridge/dds/blob/develop/doc/dll-description.md ; endplay MIT and upstream DDS Apache-2.0; full redistribution audit pending. Core validates fixture replay/legal moves; worker normalizes total declarer tricks and expands equivalent cards. 28/28 solver tests (15 real, 13 non-engine), analyze/py_compile PASS; Core 58/58, old adapter 6/6 contracts, 1 native DDS3 skipped. Synthetic 1H: 20 legal worlds, two selected worlds CK=100% perfect-info target fraction, common 7-trick policy refuted (376 nodes), common 6-trick policy 47 decision nodes. Bounded <=4 tricks, max64 worlds, explicit UNKNOWN/truncation, no likelihood model or global proof. Full 3NT, pinned DDS3 position backend, independent replay/witness, suit combo, CI/performance/device QA NOT RUN. No corpus used/modified or rights change.
 
+
+## 2026-12-01 C04-B B04 Evidence Recovery — 原始PBN證據補強
+
+36待補證據案例全部從本機固定來源PBN重新定位，校驗來源SHA256、牌型/family、board、評論、叫牌、合約與莊家。10筆RealBridge原始PBN出牌被原匯入器省略，全部補回私人overlay（尚未改動原匯入器或全量5000）。4完整13墩與結果相符、32合法prefix與結果上下界相容；234完整墩、16未完整墩牌張、478莊方出牌。獨立重播檢查持牌、座位、跟牌、勝者與磴數。ChatGPT逐筆寫36份歷史觀察及研究假說，158實際牌張證據錨點，32具歷史決策研究候選、4決策證據有限；修正先前把明手CA動作視為座位不符的誤判，保留舊triage與hash。421語意研究不升格、不灌充457；36補查為獨立研究層，4僅適用局面/損失控制研究。71/71測試、deterministic rebuild、原始5000與前421雜湊不變。下一階段B05處理Q2 232，優先採來源PBN補查，再做逐題語意/歷史決策區分。本批未執行DDS/SD/專家/難度/CI，training/publish=false；QA HOLD/NO-GO維持。保留並承接其他開發者WP03求解器提交。
+
+
+## 2026-12-01 C04-B B05 — Q2來源全量稽核、首批16筆研究
+
+Q2 232筆（85專題、5綜合、142競技參考），皆RealBridge 13份本機PBN，逐一核對hash/ordinal/board/牌型family/評論/叫牌。原始PBN皆無Play/Result，32有明確合約莊家，184筆由合法叫牌還原（含32中的有效叫牌），45無叫牌，3含未完成的+占位符不推測。新增獨立context overlay，保留原始空欄、叫牌推導、作者教學情境及建議首攻（查持牌，不當歷史）。首批完成Set1及Set2各8題，16筆、64解讀、108證據連結，2來源疑義；累計437語意+36獨立歷史補查。研究重點：先計所需額外贏磴、雙重進手、短手解阻塞、首攻改變拔將/長門時序、交叉將吃、高將吃、將吃飛牌、無將投入與多重機會。79/79測試、重跑一致、原始5000/B04不變。B05剩216，先接續boot-camp-april系列，其他競技教材按實際來源證據分類，不虛增。DDS/SD/專家/難度/CI未驗，training/publish=false。
+
+## 2026-12-01 BC-WP03-B — bounded exact isolated suit combination research
+
+Added SuitProblem/SuitCombinationSolver under solver/lib/src/suit_combination.dart.
+Core Rank/Seat vocabulary; no new full-game rule authority. Abstract suit
+rounds, target/loss budget, forbidden defender winner, entries and conditional
+vacancies; no ruff/side-suit defense. Weight C(e+w-m,e-k), exchangeable other
+cards. Exact Pareto success-world sets, common public policy, adversarial
+defender moves, branch intersection; budget exhaustion UNKNOWN, no partial
+proof. All tied positive first actions; selected partial success certificate.
+10 new tests, independent exhaustive subset AND/OR and fixed-world policy
+replay on 18 seeded cases. AQ/32 missing KJ zero losses South lead no entries:
+13/13 slots 52%; 2/2 slots perfect-info 5/6 vs common 4/6; 1/1 guaranteed.
+J82/AT6 missing K75 target 2 zero losses 1 entry each 13/13 slots A 26%,
+T/6 zero; target 1 guaranteed. Executed dart format/analyze and full suite
+COACH_DDS_REAL=1: 38/38 PASS (15 genuine DDS 2.9.0, 23 non-DDS).
+Default 64-world cap and node/frontier/memo/time limits; no calibrated
+likelihood, full-board proof or full suit catalogue. No corpus modification,
+model training, CI/device QA or release approval.
+
 ## 2026-12-01 BC-WP04 — original candidate generation and real DDS screening
 
 Independent branch on WP03 checkpoint e57c158. Reuse existing Core sampler and replay (no new dealer, no parallel rules engine); structural hypotheses ENTRY_MANAGEMENT, SAFETY_PLAY, COMBINING_CHANCES. Candidate generation v1 seeded rejection search, finite budgets, pinned Core/SDK/generator, exact family and coarse shape-honor screening. 102 unique structural candidates (34 each), 5000 source rows screened privately, 102 identical rebuild. WP03 real DDS 2.9.0 after specified lead screened all 102: 79 feasible / 23 below target / 0 unknown; 9 bounded SD observations with 8 worlds each, all incomplete and UNKNOWN. 9 low-card contrastive pairs (18 DDS evaluations), zero changed max tricks/makeability, evidence against naive mutation acceptance. Initial broken pipe after async Dart stdin EOF: 34 UNKNOWN; fixed local line protocol and reran, no WP03 source changes. 23/23 generator/native tests, Core 58/58, both Dart tool analyses PASS. 0/9 formal puzzle acceptance, 0 publishable; no trained model, CI, difficulty calibration, full-game common policy or independent per-puzzle counterexample proof. See module README and aggregate JSON. Native endplay/DDS rights audit remains WP03 release gate. Corpus and private candidates never committed.

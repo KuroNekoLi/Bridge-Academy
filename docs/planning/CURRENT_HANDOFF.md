@@ -247,6 +247,43 @@
 - dart pub get, format, analyze PASS; COACH_PYTHON=<venv>/bin/python COACH_DDS_REAL=1 dart test --reporter expanded 28/28 PASS (15 real engine, 13 non-engine), py_compile PASS. Core 58/58 PASS; existing DDS adapter 6 contract PASS, 1 pinned DDS3 native skipped. 12 true DDS position cross-checks vs exhaustive Core (all partial lengths, five strains, four seats), 2 full synthetic known outcomes, 1 native PIMC regression. Synthetic 1H: 20 compatible worlds, selected two worlds CK perfect-info fraction 1.0 yet common 7-trick policy refuted (376 nodes), 6-trick policy 47 public decisions.
 - Belief deterministic enumeration, max64 worlds, no auction likelihood; PIMC equal-weight upper bound; finite-world proof <=4 remaining tricks, node/time UNKNOWN, private world set SHA256. WP03 PARTIAL: pinned DDS3 position backend, representative sampling/weighted beliefs, full 3NT proof, independent replay/counterexample witness, suit combo, performance/CI pending. No training/corpus certification, no device QA. QA HOLD/Production NO-GO. Revert only this commit; local venv disposable, corpus untouched.
 
+
+## 2026-12-01 C04-B B04 Evidence Recovery — complete (separate replay supplement)
+
+- 基底 master e57c15823a54ea217062f649a6706b4f7333d7a3（保留並行WP03提交）；quota UNKNOWN。36 triage全部原始PBN/auction驗證成功，10 RealBridge補回省略牌序，4完整/32部分；234墩、16部分牌張、478莊方出牌。新增36筆ChatGPT歷史觀察（32決策候選、4決策證據有限）、158錨點。不是新增36筆來源策略解說，421/457 semantic target仍不足36；Q1 457已全數處置、證據補查完成。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/：b04_replay_audit.private.jsonl、b04_recovered_plays.private.jsonl、b04_recovery_notes.private.json、b04_recovery_reviews.private.jsonl、b04_replay_audit_summary.json、b04_recovery_summary.json。overlay SHA256 f1891aa7f2e91a1b7a18e227d0529b8fe390c3ad6451cede47d262b8e76edfe9；recovered play SHA256 cc59a598353a9d64d69c73150a6fd3dd7cb2f1f2270fa039445f4c6d8d29468f。前421 SHA256 fa0f9213bfd6b51651f368db846ec4e6973a115d1a53f1c4cb18ca8dbc6762c0、原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 均不變。舊triage保留歷史；依最新overlay區分歷史決策候選與有限證據，未改既有B04 merge語意計數。
+- 新增 audit_b04_replay.py、bind_b04_recovery.py、test_b04_recovery.py、c04b_b04_recovery_summary.json；71/71 tests PASS、deterministic rebuild PASS。此為36筆範圍修復，尚未全量修正RealBridge匯入器。下一批B05 Q2 232：先檢查來源PBN及出牌完整性，依實際語意或歷史牌序研究分類，不混合計數。優先留意全量RealBridge漏擷取風險，僅增量overlay，不覆寫固定語料。本批未做DDS/SD/專家/難度/CI，training/publish=false，私人材料不公開不訓練，QA HOLD/NO-GO；git revert回退。
+
+
+## 2026-12-01 C04-B B05 — 16/232 semantic checkpoint (IN PROGRESS)
+
+- 基底master bd648b686afc4e9e3027efe5617e09e92eb5774e；quota UNKNOWN。全部232 Q2來源核對完畢（RealBridge 13 PBN、85專題/5綜合/142競技）；0實際Play/Result，184 auction-derived（含既有欄位）、45無叫牌、3帶+未完成。原始明確合約莊家32。獨立overlay不覆寫原始欄位，教學情境非歷史，建議首攻查持牌，非歷史實際首攻。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/：b05_part01_notes.private.json、b05_context_audit.private.jsonl、b05_reviews.private.jsonl、b05_summary.json；context SHA256 37caadaeaf1ba363d49f79f63259cd31d55efa64975fc6c4fd3446be3334e30a，review SHA256 41bc9f3fb775e3d85ab3cd7e952fecaa6e6afb1df507b74a1da3dc341a30b366。首批Set1/Set2共16逐題，64解讀、108 claim evidence links（不含情境refs），2來源疑義；累計437語意+36 B04歷史補查=473已處置，B05剩216。
+- 新增 review_b05.py、test_b05.py、c04b_b05_summary.json；79/79 tests PASS、deterministic rebuild PASS、16唯一ID/family。原始5000、B04 421與36 overlay雜湊不變。下一批從boot-camp-april-2023-v2開始，逐題依已還原叫牌及來源教學首攻寫notes，必要時留null首攻；無單一合約或缺主打證據先triage，勿強行填補。全量232稽核不等於已語意研究。無本機LLM、DDS/SD/專家認證/難度/CI未驗，training/publish=false；私料留本機，QA HOLD/NO-GO；git revert回退。
+
+## 2026-12-01 BC-WP03-B — bounded suit combination solver checkpoint
+
+- Base master ceae1c4baac943b04dc120b27d1218bd522138f7; quota UNKNOWN.
+Parallel B04–B06 corpus untouched. New solver/lib/src/suit_combination.dart
+and test/suit_combination_test.dart, registered part, README/research/handoff
+updated. No UI, Core or existing DDS adapter changes.
+- Exact isolated suit model with explicit entries, target/loss budget,
+forbidden E/W winner, conditional vacancies; Pareto masks for common public
+policy robust mass, all positive tied first moves, selected partial policy.
+UNKNOWN on limits; max64 worlds; no full-deal/ruff/side-suit or behavioral
+likelihood claim.
+- Mac arm64 Dart 3.14.0, existing Python 3.13.5/endplay 0.5.12/DDS 2.9.0 venv.
+dart format lib test, dart analyze PASS, COACH_PYTHON=<venv>/bin/python
+COACH_DDS_REAL=1 dart test --reporter expanded 38/38 PASS (15 real DDS,
+23 non-DDS); 10 new tests include independent oracle and policy replay on
+18 seeded cases. AQ/32 missing KJ: 52% at 13/13 slots; 2/2 slots 5/6
+perfect info vs 4/6 common; J82/AT6 missing K75 A 26%, T/6 zero under
+specified assumptions.
+- Next WP03-C weighted full-board BeliefProvider/sampling, scalable
+full-board search, independent replay/witness, pinned DDS3, benchmark,
+CI/integration. No corpus certification, training, device QA or release.
+QA HOLD/Production NO-GO unchanged. Rollback revert this commit only.
+
 ## 2026-12-01 BC-WP04-A–G — generator + native WP03 screen (PARTIAL ACCEPTANCE)
 
 - Independent branch feature/bc-wp04-generator, tested base e57c15823a54ea217062f649a6706b4f7333d7a3 (WP03 checkpoint). Quota UNKNOWN (no usage-limits tool available). Independent clone ~/Downloads/BridgeAcademy-WP04. No edits to Core, solver, corpus, Gateway or UI. No automatic master merge.
