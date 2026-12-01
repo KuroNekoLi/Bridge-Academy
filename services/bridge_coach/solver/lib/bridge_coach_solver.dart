@@ -4,11 +4,13 @@ library;
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:bridge_core/bridge_core.dart';
 import 'package:crypto/crypto.dart';
 
 part 'src/finite_world.dart';
+part 'src/conditional_belief.dart';
 part 'src/suit_combination.dart';
 
 /// An explicit, independently authorized teaching fixture, replayed by Core.

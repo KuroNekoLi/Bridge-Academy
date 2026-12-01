@@ -290,3 +290,32 @@ QA HOLD/Production NO-GO unchanged. Rollback revert this commit only.
 - 基底master b8e901cc9b10603e9bcc56eb24129dab34315851（保留並行WP03 suit-combination solver）；quota UNKNOWN。新增Boot Camp April 2023 Q2全部21筆，B05累計37、148解讀、343 claim links、37 hypotheses；累計458來源語意+36歷史補查=494/689。Q2剩195，未使用本機LLM。
 - 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 新增 b05_part02_notes.private.json，更新 b05_reviews.private.jsonl、b05_summary.json；review SHA256 4dd5f659ccba7225af17a01ce414a021582d00cfacd1b2e51861ba7b6d158c8f；前16 SHA256 41bc9f3fb775e3d85ab3cd7e952fecaa6e6afb1df507b74a1da3dc341a30b366；context SHA256 37caadaeaf1ba363d49f79f63259cd31d55efa64975fc6c4fd3446be3334e30a 不變；原始5000/B04 421與36 overlay不變。79/79 tests PASS、deterministic rebuild PASS、37唯一ID/family。4來源疑義待查。
 - 下一批September Boot Camp 24，其後May 2024 24、Slam Zone 5。沿用 review_b05.py，作者建議首攻查持牌，非歷史牌序；原始PBN無Play/Result，未完成叫牌+不猜。若來源只有叫牌或不具單一主打情境，應先設獨立triage，不灌充。WP03新solver尚未用於本批，DDS/SD/專家認證/難度/CI未驗，training/publish=false；私人筆記留本機；QA HOLD/NO-GO，git revert回退。
+
+## 2026-12-01 BC-WP03-C — conditional belief research checkpoint
+
+- Base master 8a9929914c22b1bb6ae185fded4d4517dd27b0e3; quota UNKNOWN
+(tool not available). B04–B06 corpus and other agents' generator untouched.
+Added solver/lib/src/conditional_belief.dart and test/conditional_belief_test.dart;
+part/import registered; README/research/handoff updated. No UI/Core/DDS3
+adapter edits.
+- Exact suit-grouped allocation count under public history, voids and
+caller-specified hard HCP/length ranges, iid uniform rank unranking,
+exact small supports or weighted sampling (positive uncalibrated hints),
+multiplicity, ESS, distinct coverage, private input/result hashes.
+UNKNOWN on impossible conditions/resource limits/replay mismatch.
+Only authorized offline fixtures after dummy exposure. Sample digest
+includes candidate deals privately; not a public API/token.
+- Mac arm64 Dart 3.14.0, existing Python 3.13.5/endplay 0.5.12/DDS 2.9.0
+venv. Executed dart format lib test, dart analyze PASS,
+COACH_PYTHON=<venv>/bin/python COACH_DDS_REAL=1 dart test --reporter expanded
+50/50 PASS (17 real DDS, 33 non-DDS). 12 new tests: 3NT support 5,200,300
+and constrained 524,290, shape count 1,701,700, 64 unique draws each,
+20-world exact equivalence, source-hidden invariance, four rotations,
+void, weighted posterior/ESS, 4096-draw convergence regression, zero
+support, limits, weighted DDS exact and sampled full 3NT.
+- Next WP03-D/E scalable common-policy full-board search, independent replay
+and witnesses, calibrated auction/lead/carding model, representative
+evaluation and benchmark, pinned DDS3, CI/integration. Existing WorldSet
+and weighted PIMC max64 distinct worlds; sampled perfect-info estimates
+not population bounds or common-policy proof. No corpus certification,
+training, device QA or release. QA HOLD/Production NO-GO. Revert commit only.

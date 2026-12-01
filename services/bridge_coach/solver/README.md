@@ -71,3 +71,54 @@ full-board proof, CI, device QA or release approval.
 
 Next: WP03-C representative sampling/weighted full-board beliefs, pinned
 DDS3 backend, scalable full-board verification and independent witness replay.
+
+## WP03-C — conditional full-board beliefs (offline research)
+
+ConditionalBeliefProvider.build accepts an authorized teaching position after
+dummy exposure. It uses only the declaring-side initial hands, publicly
+played-card ownership and observed failure to follow suit. No hidden defender
+holding from the source fixture is consulted. A suit-grouped integer DP
+counts feasible original assignments under explicit hard HCP/length ranges
+on either defender; uniform rank unranking gives iid draws with replacement.
+All returned unique worlds must replay via Bridge Core. Default exact support
+limit 64; otherwise sampled (default 64 draws, max 4096). Support count is
+exact conditional on these hard constraints, not an estimate. Distinct
+coverage is unique allocations / support size, NOT posterior mass coverage.
+Repeated draws retain multiplicity. Seed reproducibility is scoped to the
+tested Dart SDK; private assumption/sample digests bind the inputs and output.
+
+BeliefRange requires explicit evidence text; only genuinely trusted hard
+ranges should exclude worlds. BeliefHint multiplies positive integer
+likelihood factors (1..100, up to 8 hints) according to initial HCP/shape
+ranges; these are caller assumptions, NOT learned auction, lead or carding
+likelihoods. Small support: exact normalized conditional weights. Larger
+support: self-normalized importance estimates, multiplicities and ESS
+(sum weights)^2 / sum squared per-draw weights. ESS is null for exact
+enumeration. No model calibration or confidence interval implied.
+Impossible conditions, time/node limits and Core replay mismatch yield
+UNKNOWN with no worlds; no silent fallback to unconstrained samples.
+Full support not required for samples, and sample coverage does not
+prove a strategy globally. asWorldSet retains existing 64-world cap.
+
+WeightedPimcEstimate runs genuine DDS on each distinct weighted world
+(up to 64), aggregates candidate target fractions, fails closed on any
+engine failure or aggregate time-budget check. Time check is cooperative
+between subprocess calls, each worker retains its own timeout. A sampled
+PIMC fraction is not a population confidence upper bound or a single-dummy
+success probability. No behavior-based restricted-choice model yet.
+
+Actual 50/50 suite tests on Mac arm64 Dart 3.14.0 with original DDS 2.9.0
+research worker (17 real DDS, 33 non-DDS); 12 new tests. Opening 3NT
+fixture: 5,200,300 compatible allocations, 64 distinct iid draws with seed 7,
+18,876 counted nodes; hard ranges W HCP 8..12, W diamonds 5, E HCP 6..12,
+E spades 2..4: 524,290 allocations, 64 distinct draws, 10,672 nodes.
+Independent shape count 70*24310 = 1,701,700; exact 20-world late support
+matches prior Core enumeration, source-hidden assignment invariance, four
+rotations, explicit void, 4096 draws vs exact weighted posterior, zero support,
+resource limits. Genuine DDS weighted 8-draw 3NT fixture: D2/D4 both
+0.8333333333333333 under illustrative hint and seed 56, not a calibrated
+contract probability. Exact weighted late-world DDS aggregation also checked.
+Next: WP03-D/E scalable shared-policy search, model calibration from
+authorized evidence, independent full-board replay/witnesses, benchmark,
+pinned DDS3 backend, CI and integration. No corpus validation, training,
+production or device QA.
