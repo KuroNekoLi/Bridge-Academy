@@ -225,3 +225,10 @@
 - 基底 master 6b36b22644c010afd7e2f1250a8e0c1458131d23；quota UNKNOWN。本次新增39筆Baker 100NT（001–040，014不在固定語料），B04階段累計新增100，C04-B總計300/689。1200 interpretations、3186 evidence links、300 generation hypotheses，無本機LLM。
 - 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 新增 b04_part07..10_notes.private.json，更新 b04_cumulative_reviews.private.jsonl、b04_cumulative_index.csv、b04_report.json。累計JSONL SHA256 4dcccad5309a12da62de61b31f5a2f447f53b45ce73119365538bdeb0f345023；前261筆重建 SHA256 2284ce8e6e0b711c021fbab862260659dc4bcbefd4f28899f75c8f60151b2450 不變；原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 不變。61/61 tests PASS、deterministic rebuild PASS、300唯一ID/family。累計11來源疑義，非已驗證修正。證據完整性非策略證明。
 - 接續B04剩157 Q1：Baker100NT 041–100共60、RealBridge綜合10、精英競技68、競技參考19（含既有4待補證據）。Q2 232未開始。不得以缺證據資料灌充。0 DDS/SD/專家認證/已驗證反例/難度校準，CI NOT RUN，training/publish=false。私人材料不公開、不訓練。維持QA HOLD/NO-GO；回退git revert，私人notes及原始資料保留。
+
+
+## 2026-12-01 C04-B B04 — 360/457 checkpoint (IN PROGRESS)
+
+- 基底 master 03269cd1bd7c0cc6caf4ae3460d16e0855b62cfa；quota UNKNOWN。新增60筆Baker100NT 041–100，固定系列99/99；B04累計新增160，C04-B總計360/689。1440 interpretations、3907 evidence links、360 generation hypotheses，未使用本機LLM。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 新增 b04_part11..16_notes.private.json；更新 b04_cumulative_reviews.private.jsonl、b04_cumulative_index.csv、b04_report.json。累計JSONL SHA256 aded0ca56dbfd01ce68ec09eb7f0c0a17f0b09e1ba48326123dbb621da68587f；前300筆重建 SHA256 4dcccad5309a12da62de61b31f5a2f447f53b45ce73119365538bdeb0f345023 不變；原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 不變。61/61 tests PASS、deterministic rebuild PASS、360唯一ID/family。16來源疑義待查，證據完整性不等於策略正確性。
+- 下一批B04剩97 Q1：RealBridge綜合10、精英競技68、競技參考19（含既有4待補證據）。Q2 232未開始。先完成10綜合，再按主打證據逐題處理競技牌例，無足夠證據則triage不計完成；不強求457以灌充。0 DDS/SD/專家認證/已驗證反例/難度校準，CI NOT RUN，training/publish=false。私人資料不公開不訓練；QA HOLD/NO-GO；git revert回退，私人notes及原始資料保留。
