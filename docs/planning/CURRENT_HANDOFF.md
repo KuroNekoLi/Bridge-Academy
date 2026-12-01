@@ -319,3 +319,34 @@ evaluation and benchmark, pinned DDS3, CI/integration. Existing WorldSet
 and weighted PIMC max64 distinct worlds; sampled perfect-info estimates
 not population bounds or common-policy proof. No corpus certification,
 training, device QA or release. QA HOLD/Production NO-GO. Revert commit only.
+
+## 2026-12-01 BC-WP03-D — advanced weighted single-dummy checkpoint
+
+- Base master f6d9357b4f2cc94ee05465037406145d31cd5634; quota UNKNOWN
+(tool unavailable). Independent Mac clone ~/Downloads/BridgeCoach-WP03/repo.
+New solver/lib/src/advanced_single_dummy.dart and test/advanced_single_dummy_test.dart,
+part registration; conditional_belief.dart now exact BigInt likelihood factors
+with existing double probability/ESS, private sample digest encoding changes.
+README/research/handoff updated. No Core, corpus/B04–B06, generator, UI or
+existing DDS3 adapter edits.
+- Weighted Pareto shared-policy lower/upper bounds, per-root comparison,
+local transpositions, explicit horizon, target cutoffs, positive optimal
+cards only when certified, scoped digests and UNKNOWN resource gates.
+Root genuine DDS upper tightening only; not full published alpha-mu,
+not a global proof on samples. Lower certificates stop at target.
+- Mac arm64 Dart 3.14.0, Python 3.13.5/endplay 0.5.12/DDS 2.9.0.
+dart format lib test, dart analyze PASS,
+COACH_PYTHON=<venv>/bin/python COACH_DDS_REAL=1 dart test --reporter expanded
+61/61 PASS (19 real DDS, 42 non-DDS); 11 new tests. Four-world subset oracle
+and 20-world independent certificate replay; fusion CK 3/4 weighted vs
+DDS 1, 386 nodes/55 hits; 20-world C5/C9/CK 14/20, 1710 nodes/239 hits.
+Five remaining tricks synthetic 3C target 9 already won 8: exact in
+four plies; full 3NT sample eight worlds with synthetic hint and horizon
+one: D2/D4 0..5/6, no executable winning policy. Full 13-trick proof
+NOT ACHIEVED. No CI, device QA, benchmark or corpus certification.
+- Next WP03-E: genuine DDS leaf bounds, stronger sound pruning, iterative
+deepening, memory/time benchmarking, nontrivial full 3NT finite-world
+certificate; WP03-F reusable independent policy replay and counterexample
+witness. Calibration, pinned DDS3, integration and release still pending.
+QA HOLD / Production NO-GO. Revert this commit only; private venv and corpus
+untouched.

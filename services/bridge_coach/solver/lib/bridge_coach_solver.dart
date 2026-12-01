@@ -10,6 +10,7 @@ import 'package:bridge_core/bridge_core.dart';
 import 'package:crypto/crypto.dart';
 
 part 'src/finite_world.dart';
+part 'src/advanced_single_dummy.dart';
 part 'src/conditional_belief.dart';
 part 'src/suit_combination.dart';
 

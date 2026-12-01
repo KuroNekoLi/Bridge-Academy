@@ -365,3 +365,26 @@ performance benchmark, CI/device QA or release approval. Sample fractions
 are not population bounds; existing WorldSet and weighted PIMC max64
 distinct worlds; aggregate DDS budget is cooperative between calls.
 No corpus or generator changes or model training.
+
+## 2026-12-01 BC-WP03-D — weighted achievable-set single-dummy search
+
+Original implementation inspired by alpha-mu/achievable sets:
+https://arxiv.org/abs/1911.07960 and https://arxiv.org/abs/2101.12639.
+AdvancedSingleDummySolver uses Bridge Core transitions, Pareto success
+masks under shared observations and omniscient defense, BigInt weights,
+local transposition cache, exact target cutoff, horizon lower/upper
+fronts. No fixed four-trick cap; max 52 plies and 64 worlds, bounded
+resources fail closed. Root-only DDS upper tightening, no DDS leaf policy
+or claim of published alpha-mu reproduction. WP03-C integer likelihoods
+retained exactly, sample digest representation changes (private research).
+Tests: 61/61 PASS (19 genuine DDS 2.9.0, 42 non-DDS), 11 new, analyze PASS.
+Four-world exhaustive subset oracle 15 subsets x 3 targets; fixed-world
+adversarial replay for 20-world certificates; CK in fusion pair weight
+1:3 robust 3/4 (DDS 1), 386 nodes/55 hits; 20 worlds C5/C9/CK 14/20,
+1710 nodes/239 hits. Synthetic 3C five remaining tricks, already won eight,
+target 9 exact in four plies, five legal leads. Full 3NT after lead with
+eight sampled worlds synthetic hint: D2/D4 0..5/6, horizon one, no policy.
+Scope only; no full 3NT proof, performance/holdout benchmark, complete
+alpha-mu leaf/pruning implementation, production replay/witness, calibrated
+likelihood, pinned DDS3, CI/device QA or release. No corpus or generator
+modification, model training or publication approval.

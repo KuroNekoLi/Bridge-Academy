@@ -122,3 +122,58 @@ Next: WP03-D/E scalable shared-policy search, model calibration from
 authorized evidence, independent full-board replay/witnesses, benchmark,
 pinned DDS3 backend, CI and integration. No corpus validation, training,
 production or device QA.
+
+## WP03-D — advanced weighted single-dummy research
+
+AdvancedSingleDummySolver.solve evaluates every declarer root card on a
+private WorldSet (up to 64 distinct worlds). Inspired by achievable sets
+and alpha-mu (https://arxiv.org/abs/1911.07960 and
+https://arxiv.org/abs/2101.12639); original implementation, not a full
+reproduction of the published alpha-mu heuristic and pruning optimizations.
+Core owns all play. Defenders are omniscient adversaries; declarer sees
+only common public history. Pareto fronts of achievable success masks:
+declarer unions alternatives, defense intersects successful allocations
+for every observable legal card, preserving unaffected worlds. Positive
+BigInt weights support exact mass comparisons and ties.
+
+No four-trick horizon cap: maxPlies 1..52 (including root), stop early when
+target is attained or mathematically impossible. At the search horizon
+unresolved worlds have pessimistic zero and optimistic all-active bounds;
+only lower-front policies are executable certificates (stop at target,
+may be partial on losing worlds). EXACT_WITHIN_SCOPE means per-card
+integer lower/upper masses match; BOUNDED_WITHIN_SCOPE means a gap remains.
+optimalCards returns positive certified optimal actions, not speculative
+ties. Node/time/frontier/memo limits return UNKNOWN and no actions.
+Local transposition cache keys include active world indices, remaining hands,
+partial trick, turn, score, depth; only per-invocation target and weights.
+Private objective hash binds world/weight identity and search configuration.
+
+solveBelief consumes exact BigInt likelihood factors and multiplicities
+from WP03-C (the private sample digest format now records likelihood as
+an integer string; probabilities/ESS still floating point). Existing
+WorldSet 64 cap applies, caller retains exact/sampled belief provenance.
+An exact result over a sample is NOT a global probability or guarantee.
+Unknown belief or >64 unique worlds is rejected by asWorldSet.
+
+solveWithDdsBounds optionally tightens each root upper mass using genuine
+DDS 2.9.0; DDS never supplies an executable lower policy. This is root
+bounding, not the full alpha-mu leaf evaluator. Fail closed on DDS failure,
+changed binary, certificate conflict or cooperative aggregate time limit.
+Hash binds private root DDS scores and binary; worker timeout still applies.
+
+Actual 61/61 solver tests (19 real DDS, 42 non-DDS) on Mac arm64, Dart 3.14.0,
+Python 3.13.5/endplay 0.5.12/DDS 2.9.0. 11 new tests: four-world subset oracle
+over 15 nonempty subsets and three targets; independent fixed-world
+adversarial replay of every positive root certificate on 20 worlds;
+monotone depth bounds, positive ties, exact masses, scope digest, budget
+limits and real DDS integration. Existing 1H fusion pair: weights 1:3,
+CK robust mass 3/4 despite DDS upper 1; 386 nodes, 55 cache hits. 20-world
+fixture: C5/C9/CK each 14/20, 1710 nodes, 239 cache hits. Synthetic suit-
+per-seat 3C after eight won tricks: five remain, exact target 9 with
+4-ply horizon, all five legal leads independently replayed. Opening 3NT
+with eight sampled worlds and synthetic hint, horizon one: both D2/D4
+bounds 0..5/6 after genuine DDS tightening; no executable winning policy.
+No full 3NT common-policy proof, full published alpha-mu, benchmark or
+holdout evaluation, production replay/witness service, calibrated models,
+CI/device QA/release gate. Next WP03-E scalability and full-deal proof,
+WP03-F independent reusable policy replay and counterexample evidence.

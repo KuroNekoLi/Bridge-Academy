@@ -55,12 +55,14 @@ final class WeightedWorld {
   const WeightedWorld._(
     this.position,
     this.multiplicity,
-    this.likelihood,
+    this.exactLikelihood,
     this.probability,
   );
   final TeachingPosition position;
   final int multiplicity;
-  final double likelihood, probability;
+  final BigInt exactLikelihood;
+  double get likelihood => exactLikelihood.toDouble();
+  final double probability;
 }
 
 /// Research-only result. Coverage is fraction of distinct feasible allocations
@@ -102,7 +104,7 @@ final class ConditionalBelief {
                 {
                   'deal': w.position._state.deal.toPbn(),
                   'count': w.multiplicity,
-                  'likelihood': w.likelihood,
+                  'likelihood': w.exactLikelihood.toString(),
                   'probability': w.probability,
                 },
             ],
@@ -318,7 +320,7 @@ final class ConditionalBeliefProvider {
         final rank = exact ? i : rng.nextInt(total);
         repeats[rank] = (repeats[rank] ?? 0) + 1;
       }
-      final raw = <(TeachingPosition, int, double)>[];
+      final raw = <(TeachingPosition, int, BigInt)>[];
       for (final entry in repeats.entries) {
         var rank = entry.key, n = 0, h = 0;
         final selected = <Card>{};
@@ -355,18 +357,23 @@ final class ConditionalBeliefProvider {
           contract: c,
           history: history,
         );
-        var likelihood = 1.0;
+        var likelihood = BigInt.one;
         for (final hint in hints) {
           final r = hint.range;
-          likelihood *= r._matches(_feature(deal.hands[r.seat]!, r.suit))
-              ? hint.inside
-              : hint.outside;
+          likelihood *= BigInt.from(
+            r._matches(_feature(deal.hands[r.seat]!, r.suit))
+                ? hint.inside
+                : hint.outside,
+          );
         }
         raw.add((position, entry.value, likelihood));
       }
       tick();
-      final sum = raw.fold<double>(0, (v, w) => v + w.$2 * w.$3);
-      final squares = raw.fold<double>(0, (v, w) => v + w.$2 * w.$3 * w.$3);
+      final sum = raw.fold<double>(0, (v, w) => v + w.$2 * w.$3.toDouble());
+      final squares = raw.fold<double>(
+        0,
+        (v, w) => v + w.$2 * w.$3.toDouble() * w.$3.toDouble(),
+      );
       return ConditionalBelief._(
         exact ? ConditionalBeliefStatus.exact : ConditionalBeliefStatus.sampled,
         null,
@@ -377,7 +384,7 @@ final class ConditionalBeliefProvider {
         assumptions,
         [
           for (final w in raw)
-            WeightedWorld._(w.$1, w.$2, w.$3, w.$2 * w.$3 / sum),
+            WeightedWorld._(w.$1, w.$2, w.$3, w.$2 * w.$3.toDouble() / sum),
         ],
         exact ? null : sum * sum / squares,
       );
