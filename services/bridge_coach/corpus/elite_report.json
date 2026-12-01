@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "source": "https://github.com/ContractBridge/pbn-files/tree/baa1b3df9b54d071c155670a85cbb45727c5916c",
+  "rights": {
+    "research_download": true,
+    "training": false,
+    "publish": false,
+    "note": "Public archive of historical match facts; no explicit dataset license confirmed. Local research only; do not publish source material or use for weight training until reviewed."
+  },
+  "baseline_count": 613,
+  "baseline_sha256": "ca8ee4319c2541fe923e93b7820bf1d0035e4afa25ca51e208b6c9c4b7379b5d",
+  "new_count": 395,
+  "cumulative_count": 1008,
+  "target": 1000,
+  "target_met": true,
+  "unique_rotation_families": 1008,
+  "new_by_event": {
+    "1998-12th_Cap_Gemini_World_Top_Tournament-ANNOTATED": 3,
+    "2000-17th_European_Youth_Team_Championships": 162,
+    "2000-Orbis_Bermuda_Bowl": 76,
+    "2000-Orbis_Venice_Cup": 88,
+    "2000-11th_World_Bridge_Team_Olympiad": 66
+  },
+  "new_by_role": {
+    "ANNOTATED_ELITE_COMPETITION": 3,
+    "ELITE_COMPETITION_REPLAY": 392
+  },
+  "new_slams": 31,
+  "recorded_full_13_tricks": 12,
+  "recorded_prefix_checked": 395,
+  "solver_verified": 0,
+  "training_eligible": 0,
+  "publish_eligible": 0,
+  "blocked": false,
+  "files": [
+    {
+      "path": "1998-12th_Cap_Gemini_World_Top_Tournament-ANNOTATED/Cap98bu1.pbn",
+      "status": "PROCESSED",
+      "sha256": "bc0754ecf5fae908dde78d7b5f5d9dca86ea6624e8cf6a7050cc97d97f4d9d72",
+      "parsed": 10,
+      "imported": 3,
+      "rejected": 7,
+      "reasons": {
+        "invalid trick columns": 5,
+        "not game or slam": 2
+      }
+    },
+    {
+      "path": "1998-12th_Cap_Gemini_World_Top_Tournament-ANNOTATED/Cap98bu2.pbn",
+      "status": "PARSE_ERROR",
+      "reason": "unsupported content after inline comment"
+    },
+    {
+      "path": "1998-12th_Cap_Gemini_World_Top_Tournament-ANNOTATED/Cap98bu3.pbn",
+      "status": "PARSE_ERROR",
+      "reason": "unsupported content after inline comment"
+    },
+    {
+      "path": "1998-12th_Cap_Gemini_World_Top_Tournament-ANNOTATED/Cap98bu4.pbn",
+      "status": "PARSE_ERROR",
+      "reason": "unsupported content after inline comment"
+    },
+    {
+      "path": "1998-12th_Cap_Gemini_World_Top_Tournament-ANNOTATED/Cap98bu5.pbn",
+      "status": "PARSE_ERROR",
+      "reason": "unsupported content after inline comment"
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A10101.PBN",
+      "status": "PROCESSED",
+      "sha256": "5a47d33aec9556733e834775402a7a264feeeda405f25d7e8dd63bba70c6a84b",
+      "parsed": 40,
+      "imported": 16,
+      "rejected": 16,
+      "duplicate": 8,
+      "reasons": {
+        "not game or slam": 13,
+        "insufficient recorded play": 2,
+        "invalid trick columns": 1
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/52B1USNO.PBN",
+      "status": "PROCESSED",
+      "sha256": "734b14a0b1a82d4e42964e10f468a97f2865de4dfc7cef2b3e74a4b2d3fade65",
+      "parsed": 32,
+      "imported": 11,
+      "duplicate": 7,
+      "rejected": 14,
+      "reasons": {
+        "not game or slam": 13,
+        "insufficient recorded play": 1
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F10DENUS.PBN",
+      "status": "PROCESSED",
+      "sha256": "2c8bd399f66947f635edfee3ae538463bc2d830382224d891ea6e59848ba753b",
+      "parsed": 32,
+      "imported": 15,
+      "duplicate": 10,
+      "rejected": 7,
+      "reasons": {
+        "insufficient recorded play": 5,
+        "not game or slam": 2
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/01FRACZE.PBN",
+      "status": "PROCESSED",
+      "sha256": "46fb2c260bd54d0a421ee46450d03fcb58b55c984f49eac01bc68e68a4794848",
+      "parsed": 40,
+      "imported": 10,
+      "rejected": 30,
+      "reasons": {
+        "insufficient recorded play": 11,
+        "not game or slam": 19
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A10202.PBN",
+      "status": "PROCESSED",
+      "sha256": "9fb5d332130333f3a4dea43db00f0500f45ec04b8ba38e978262ab8d14bbd14a",
+      "parsed": 40,
+      "imported": 13,
+      "duplicate": 8,
+      "rejected": 19,
+      "reasons": {
+        "not game or slam": 18,
+        "insufficient recorded play": 1
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/53B2USNO.PBN",
+      "status": "PROCESSED",
+      "sha256": "364abead5ff91b1468c4be30f533dfb6b26e58d5ce03e429787badc05efa8374",
+      "parsed": 32,
+      "rejected": 16,
+      "imported": 10,
+      "duplicate": 6,
+      "reasons": {
+        "not game or slam": 14,
+        "insufficient recorded play": 2
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F11DENUS.PBN",
+      "status": "PROCESSED",
+      "sha256": "9df16b33b6750fa6b546dacd12645cbe7289d09b9328b777404d2837515ccba6",
+      "parsed": 32,
+      "rejected": 11,
+      "imported": 12,
+      "duplicate": 9,
+      "reasons": {
+        "not game or slam": 9,
+        "insufficient recorded play": 2
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/01ITANOR.PBN",
+      "status": "PROCESSED",
+      "sha256": "aa1e1a72e94d0817c8e193b9c41c4ede813b1f11333c3b7328e1a76e2eaa83b6",
+      "parsed": 40,
+      "duplicate": 11,
+      "rejected": 28,
+      "imported": 1,
+      "reasons": {
+        "insufficient recorded play": 5,
+        "not game or slam": 23
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A10303.PBN",
+      "status": "PROCESSED",
+      "sha256": "3dd48bdcc44965ca95a763196c142b8cdf9925737943559d682a05049ab728a1",
+      "parsed": 40,
+      "imported": 16,
+      "duplicate": 9,
+      "rejected": 15,
+      "reasons": {
+        "not game or slam": 13,
+        "insufficient recorded play": 2
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/54B3NOUS.PBN",
+      "status": "PROCESSED",
+      "sha256": "2a06fa7370d5cafc9cbb8380dfd68a0d7b635db8b18f80c4640af82b12b3713e",
+      "parsed": 32,
+      "imported": 15,
+      "duplicate": 10,
+      "rejected": 7,
+      "reasons": {
+        "not game or slam": 6,
+        "insufficient recorded play": 1
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F12USANE.PBN",
+      "status": "PROCESSED",
+      "sha256": "6ede6dc9e9fc240b62b342baf83e20c9531dc25dfcfeba4335faab3a7674af9f",
+      "parsed": 32,
+      "rejected": 20,
+      "imported": 8,
+      "duplicate": 4,
+      "reasons": {
+        "not game or slam": 13,
+        "insufficient recorded play": 7
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/01NETSCO.PBN",
+      "status": "PROCESSED",
+      "sha256": "216b269b3ebc380ce30fff425dde911b65a9700fe88eee675d6da643a59e064d",
+      "parsed": 40,
+      "duplicate": 5,
+      "rejected": 35,
+      "reasons": {
+        "insufficient recorded play": 12,
+        "not game or slam": 23
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A10404.PBN",
+      "status": "PROCESSED",
+      "sha256": "ae41af090ac7520f6a90b5eebb016eb67ea52bd9ce82cc4ed846a5ed3ae37e73",
+      "parsed": 40,
+      "imported": 16,
+      "duplicate": 11,
+      "rejected": 13,
+      "reasons": {
+        "insufficient recorded play": 4,
+        "not game or slam": 9
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/f0braus1.pbn",
+      "status": "PROCESSED",
+      "sha256": "fe9a1b953f4108c110ef15b496e21021ba64998f9be3ea6ef44936ab960aad61",
+      "parsed": 32,
+      "imported": 13,
+      "duplicate": 6,
+      "rejected": 13,
+      "reasons": {
+        "not game or slam": 11,
+        "insufficient recorded play": 2
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F13NETUS.PBN",
+      "status": "PROCESSED",
+      "sha256": "15b3d7993f2231e0718843d2fb99a0630298c015d5a653d663f459440680997b",
+      "parsed": 32,
+      "rejected": 22,
+      "duplicate": 8,
+      "imported": 2,
+      "reasons": {
+        "insufficient recorded play": 14,
+        "not game or slam": 8
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/02CANDEN.PBN",
+      "status": "PROCESSED",
+      "sha256": "4e39e939d2efb2dc5b08f8394548ccdeb41d423c651b64a3ccc28108c2aa9631",
+      "parsed": 40,
+      "rejected": 34,
+      "imported": 6,
+      "reasons": {
+        "insufficient recorded play": 9,
+        "not game or slam": 25
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A10505.PBN",
+      "status": "PROCESSED",
+      "sha256": "496e4dba26fa88e1046dd9404f0db6cea3cd888a32f6c37d238c3d00e96fb2cd",
+      "parsed": 40,
+      "imported": 16,
+      "duplicate": 12,
+      "rejected": 12,
+      "reasons": {
+        "not game or slam": 8,
+        "insufficient recorded play": 4
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/f1us1bra.pbn",
+      "status": "PROCESSED",
+      "sha256": "a93f24221dc0869cf0c44e06cf2f88ce289ef68cf0f766ef4b5608ecbc6ec593",
+      "parsed": 32,
+      "rejected": 26,
+      "duplicate": 6,
+      "reasons": {
+        "insufficient recorded play": 14,
+        "not game or slam": 12
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F14AUSNE.PBN",
+      "status": "PROCESSED",
+      "sha256": "cb47597162c10b0a996db0318f7cdd7214df96f090a3460952011d90312359c4",
+      "parsed": 32,
+      "rejected": 19,
+      "imported": 2,
+      "duplicate": 11,
+      "reasons": {
+        "not game or slam": 10,
+        "insufficient recorded play": 9
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/03CHIICE.PBN",
+      "status": "PROCESSED",
+      "sha256": "5d87b2dfb1d16033a4389ea358d567577bc5ed0357eebd160f75438c1380c91e",
+      "parsed": 40,
+      "rejected": 29,
+      "imported": 11,
+      "reasons": {
+        "not game or slam": 15,
+        "insufficient recorded play": 14
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A10606.PBN",
+      "status": "PROCESSED",
+      "sha256": "97dfaa150e713d8d62abfa04c7711ebf8cdc629b86bf2e9f4a44ce7c901859c9",
+      "parsed": 40,
+      "imported": 12,
+      "rejected": 20,
+      "duplicate": 8,
+      "reasons": {
+        "not game or slam": 19,
+        "insufficient recorded play": 1
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/f2us1bra.pbn",
+      "status": "PROCESSED",
+      "sha256": "10efd45967c08c150a2ad4bac77ee20e7b77015e4510e8dbde3b430c3ea6069a",
+      "parsed": 32,
+      "duplicate": 10,
+      "rejected": 21,
+      "imported": 1,
+      "reasons": {
+        "not game or slam": 12,
+        "insufficient recorded play": 7,
+        "invalid partial trick": 1,
+        "result missing": 1
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F15USANE.PBN",
+      "status": "PROCESSED",
+      "sha256": "7d08cfe486f49244652acee2b09eb3822385e3664b5cb76c633546f96ac8b189",
+      "parsed": 32,
+      "rejected": 17,
+      "duplicate": 14,
+      "imported": 1,
+      "reasons": {
+        "not game or slam": 7,
+        "insufficient recorded play": 10
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/03NETUSA.PBN",
+      "status": "PROCESSED",
+      "sha256": "ddd91b32af5ea8cd5fa959684e5c9478be91d2f7814da258b1e69bc2df41e605",
+      "parsed": 40,
+      "rejected": 30,
+      "duplicate": 8,
+      "imported": 2,
+      "reasons": {
+        "not game or slam": 18,
+        "insufficient recorded play": 12
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A10707.PBN",
+      "status": "PROCESSED",
+      "sha256": "97e2590905076f4b4664470ef4ccf31b6c25f6022f5af799718718de8d1cd645",
+      "parsed": 40,
+      "imported": 18,
+      "duplicate": 10,
+      "rejected": 12,
+      "reasons": {
+        "not game or slam": 12
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/f3braus1.pbn",
+      "status": "PROCESSED",
+      "sha256": "f1abb4301a3d44f7dfb974be116582caaf35b6f38f27f32647736c4d8b77ba12",
+      "parsed": 32,
+      "duplicate": 21,
+      "rejected": 11,
+      "reasons": {
+        "not game or slam": 9,
+        "insufficient recorded play": 2
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F16NETUS.PBN",
+      "status": "PROCESSED",
+      "sha256": "521dcf35124a6e53fc84cf2c857ed1098d4d2ba620b5775538ae9093c4616698",
+      "parsed": 32,
+      "imported": 12,
+      "rejected": 20,
+      "reasons": {
+        "insufficient recorded play": 14,
+        "not game or slam": 6
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/04NORBUL.PBN",
+      "status": "PROCESSED",
+      "sha256": "9f48939f3c3054ccf2b65c1b8db232369e9ab790a4cb92df8116799fff8477fb",
+      "parsed": 40,
+      "rejected": 30,
+      "imported": 10,
+      "reasons": {
+        "invalid partial trick": 1,
+        "insufficient recorded play": 15,
+        "not game or slam": 14
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A10808.PBN",
+      "status": "PROCESSED",
+      "sha256": "8b184e67eeb5da106b8f10e2526b90b4d7786498e684f3095eb74fe30dedea7f",
+      "parsed": 40,
+      "rejected": 22,
+      "imported": 13,
+      "duplicate": 5,
+      "reasons": {
+        "invalid trick columns": 1,
+        "not game or slam": 16,
+        "insufficient recorded play": 5
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/f4braus1.pbn",
+      "status": "PROCESSED",
+      "sha256": "83b16307bfb74e3a9b6c6f77420d7ae29a13ca84582d9106f9d99b50466f1ae9",
+      "parsed": 32,
+      "rejected": 14,
+      "duplicate": 13,
+      "imported": 5,
+      "reasons": {
+        "not game or slam": 13,
+        "contract missing": 1
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F17USANE.PBN",
+      "status": "PROCESSED",
+      "sha256": "026059f670b9a831d865185dbda030fba1d84495cc6a77cd89b0488ffe76866e",
+      "parsed": 32,
+      "rejected": 12,
+      "imported": 13,
+      "duplicate": 7,
+      "reasons": {
+        "not game or slam": 12
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/07POLBRA.PBN",
+      "status": "PROCESSED",
+      "sha256": "72169114a1f5b16a9735b6a5925394097d3a92dbafa251c091295e36f49ec08f",
+      "parsed": 40,
+      "rejected": 28,
+      "imported": 12,
+      "reasons": {
+        "not game or slam": 11,
+        "insufficient recorded play": 17
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A10909.PBN",
+      "status": "PROCESSED",
+      "sha256": "3a6a5bdad79961bf1d6f106c2ba59dc2eaea8d8994815db7d71476e3dc21e688",
+      "parsed": 40,
+      "rejected": 23,
+      "imported": 12,
+      "duplicate": 5,
+      "reasons": {
+        "not game or slam": 22,
+        "contract missing": 1
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/f5us1bra.pbn",
+      "status": "PROCESSED",
+      "sha256": "a325c358486e0f250c3fdf1ad0a2d929c5907a6b28682ee6860d069e3543ca44",
+      "parsed": 32,
+      "duplicate": 23,
+      "rejected": 6,
+      "imported": 3,
+      "reasons": {
+        "not game or slam": 3,
+        "insufficient recorded play": 3
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F18NETUS.PBN",
+      "status": "PROCESSED",
+      "sha256": "19a6d7a7eecd6ca6df99d74fb92075e50fbfe6c2a227a73136dbeef96cc3359d",
+      "parsed": 32,
+      "rejected": 14,
+      "duplicate": 16,
+      "imported": 2,
+      "reasons": {
+        "not game or slam": 13,
+        "insufficient recorded play": 1
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/08ENGSWE.PBN",
+      "status": "PROCESSED",
+      "sha256": "3a4c37b9a3a34122051350a9fd59fd644c92c4035f51a5d6aa832454868e17ec",
+      "parsed": 40,
+      "imported": 10,
+      "rejected": 30,
+      "reasons": {
+        "insufficient recorded play": 12,
+        "not game or slam": 18
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A11010.PBN",
+      "status": "PROCESSED",
+      "sha256": "a932d9ab1ad7412924394d5102723323c17ac2065d741f8b5e4b45e895a3a4dc",
+      "parsed": 40,
+      "rejected": 11,
+      "imported": 18,
+      "duplicate": 11,
+      "reasons": {
+        "not game or slam": 9,
+        "insufficient recorded play": 2
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/f6us1bra.pbn",
+      "status": "PROCESSED",
+      "sha256": "128929e2a94cf706d5d7b9e64b387632eb52fe5f278a090482a5e629eb47fcb5",
+      "parsed": 32,
+      "rejected": 12,
+      "imported": 13,
+      "duplicate": 7,
+      "reasons": {
+        "insufficient recorded play": 3,
+        "not game or slam": 9
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F19USANE.PBN",
+      "status": "PROCESSED",
+      "sha256": "5752a76fddc7c1d03583732a8664d283cb570a01d5c3547874b431d260a91ec8",
+      "parsed": 32,
+      "rejected": 19,
+      "imported": 11,
+      "duplicate": 2,
+      "reasons": {
+        "not game or slam": 12,
+        "insufficient recorded play": 7
+      }
+    },
+    {
+      "path": "2000-11th_World_Bridge_Team_Olympiad/08LEBNET.PBN",
+      "status": "PROCESSED",
+      "sha256": "99802b6964c1d3d4bac065690e155ef0d81e50688fd34e3541956012f48612c1",
+      "parsed": 40,
+      "duplicate": 9,
+      "rejected": 27,
+      "imported": 4,
+      "reasons": {
+        "insufficient recorded play": 12,
+        "not game or slam": 14,
+        "contract missing": 1
+      }
+    },
+    {
+      "path": "2000-17th_European_Youth_Team_Championships/A1A11111.PBN",
+      "status": "PROCESSED",
+      "sha256": "de3be718090be6da31e9571420d60f848682dd7cabce83f2ab8fc83f5030407b",
+      "parsed": 40,
+      "rejected": 22,
+      "imported": 12,
+      "duplicate": 6,
+      "reasons": {
+        "not game or slam": 18,
+        "invalid trick columns": 1,
+        "insufficient recorded play": 3
+      }
+    },
+    {
+      "path": "2000-Orbis_Bermuda_Bowl/f7braus1.pbn",
+      "status": "PROCESSED",
+      "sha256": "b234a4e48aae66bd4003635e92ab8d1cd7d105baad61ea8fe3da9f9dd262cb14",
+      "parsed": 32,
+      "imported": 5,
+      "rejected": 11,
+      "duplicate": 16,
+      "reasons": {
+        "not game or slam": 9,
+        "insufficient recorded play": 2
+      }
+    },
+    {
+      "path": "2000-Orbis_Venice_Cup/F1NETAUS.PBN",
+      "status": "PROCESSED",
+      "sha256": "8815e2e08657aacbbc409d06c2601a94550aeb3c226757a1ba16632fbf5fe0af",
+      "parsed": 32,
+      "imported": 10,
+      "duplicate": 6,
+      "rejected": 16,
+      "reasons": {
+        "insufficient recorded play": 4,
+        "not game or slam": 12
+      }
+    }
+  ],
+  "limits": "Not 1000 certified high-difficulty puzzles. Match-derived candidates, historical results not optimal strategies. Python replay not Bridge Core. No DDS or single dummy, rights pending.",
+  "new_sha256": "f2147cfe2f68f16253c2fbf322e3a40b355dfa14a87c1b0d18df129acbb84323",
+  "combined_sha256": "2e3617c417e03f131c9ea99e4e1faa4b92274ecf7de39b4562af1f87e1616f6c"
+}

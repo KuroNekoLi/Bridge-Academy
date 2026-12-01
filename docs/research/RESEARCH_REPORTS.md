@@ -246,3 +246,8 @@ BidBox移植直接叫品、最低合法階4階窗口／高階展開、所有Call
 ## 2026-12-01 BridgeCoach BC-IMPORT-0002 — 自動匯入 613 筆研究資料
 
 實作 corpus/importer.py、import_realbridge.py、test_importer.py。Baker Bridge 固定 SHA 37c8c66fda0ac45d0bebe0e7872fc2200b26f6a2 的 50 份 PBN（宣告 1173 副）；排除純叫牌及防守課（修正初次 80 筆防守誤分類）後 339 筆。RealBridge 官方教師資源 16 份 PBN，274 筆。合計 613 筆 rotation-family unique，238 專題主打、214 綜合主打練習、161 附打牌分析的實戰研究；413 有明確合約與莊家，200 尚缺其一，保留 null，不猜測。613 是研究資料數，不等於 613 道已驗證題，分類仍待專家審核。Python 3.15.2 本機 13/13 tests PASS；offline 重跑 SHA256 ca8ee4319c2541fe923e93b7820bf1d0035e4afa25ca51e208b6c9c4b7379b5d 完全相同。原始及結構化資料留本機 Downloads/BridgeCoach-Corpus，不公開提交；repo 僅收錄程式、來源與統計。Baker 上游聲明取得網站作者同意；RealBridge 教材明示可供教學使用；AI 訓練與再散布尚未清權，全部 false。NSW HTTP 403 未繞過；Bridge Training 自動批量擷取受條款限制；BBO/Pavlicek 維持索引。Core/DDS/single dummy/CI/發布/訓練未執行，QA HOLD/Release NO-GO 保留。
+
+
+## 2026-12-01 BridgeCoach BC-IMPORT-0004 — 高水平競技研究資料累計 1008 筆
+
+以 BC-IMPORT-0002 的 613 筆作為固定 baseline（不含另存的 Wiki 12 筆），從 ContractBridge/pbn-files 固定 SHA baa1b3df9b54d071c155670a85cbb45727c5916c 選擇成局/滿貫、有明確合約與莊家、合法首攻和至少四完整墩的競賽牌例（有專家註解的案例至少一墩）。新增 395 筆：歐洲青年團體錦標賽 162、百慕達盃 76、威尼斯盃 88、世界團體奧林匹克 66、Cap Gemini 世界頂級賽註解 3。31 滿貫，12 有完整 13 墩紀錄；395 已通過 Python PBN seat-column 重播、跟牌、勝墩與已記錄結果範圍檢查；不是 Core replay。48 份來源中 44 解析完成、4 因不支援行內註解後內容而隔離；821 筆紀錄拒絕、338 筆牌型重複。累計 1008 唯一 rotation families；21/21 本機單元測試 PASS、離線重建 SHA256 2e3617c417e03f131c9ea99e4e1faa4b92274ecf7de39b4562af1f87e1616f6c 一致。新增競技實戰非已認證高難度題，392 無專家解說，未校準難度；DDS、Single Dummy、CI、訓練及正式發布 NOT RUN。公開 archive 無已確認資料授權，僅本機研究，training/publish=false。原始 PBN/JSONL 不提交；repo 僅保存程式、索引與無原文報告。QA HOLD/Release NO-GO 保留。

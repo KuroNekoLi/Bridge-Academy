@@ -164,3 +164,10 @@
 - 613 筆本機研究牌例，339 Baker、274 RealBridge；238 主打專題 +214 綜合練習 +161 實戰解說。413 明確合約及莊家、200 欄位待補。先前 12 筆 Wiki 不計入 613。80 防守題排除；未將未驗證研究牌例當正式題庫。
 - 本機資料 ~/Downloads/BridgeCoach-Corpus/all_declarer_material.jsonl，combined_report.json；原始與整理後教材不可推公共 repo，rights training/publish=false。公開 repo 保存程式、測試與不含教材內容之統計。執行方式見 corpus/README.md。
 - 下一步：取得訓練權利、專家審核分類、補缺欄位、Core replay / DDS / single dummy / 正確解法與反例；CI 及裝置 QA NOT RUN，正式發布/訓練數 0。不要先拿研究記錄當可玩題。回退 git revert 本次 commit；禁止 force push。
+
+
+## 2026-12-01 BridgeCoach BC-IMPORT-0004
+
+- 基底 master 2ce3a3c169424ea21dc6d8e26ff1d891226b7548；新增競賽匯入器、8 項重播/負面測試、固定來源索引與稽核報告。既有 13 項 + 新 8 項 = 21/21 PASS，本機離線重建 SHA256 一致；quota UNKNOWN。
+- 本機 ~/Downloads/BridgeCoach-Corpus/corpus_1000.jsonl（1008 筆）、elite_competition.jsonl（395 新增）、elite_report.json。1000 累計研究量達標；不等於 1000 道國手級題。31 新滿貫、12 完整 13 墩；其餘為部分重播紀錄，不能補造未記錄出牌。4 份行內註解 PBN 待修解析。保留 12 Wiki 獨立資料，不重複計數。
+- 下一步：以既有 Core/DDS 真實驗證、專家解說/單明手策略與難度審核從競技牌譜建立可用題；教材權利需確認。正式訓練/發布 0、Core replay/DDS/CI/裝置 QA NOT RUN；原始資料留本機，不公開提交。回退 git revert 本次 commit，禁止 force push。
