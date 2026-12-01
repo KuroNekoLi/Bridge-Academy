@@ -197,3 +197,10 @@
 - 基底 master f969e997cc1ae7224e03e0af7a435c3a7c3e8291；quota UNKNOWN。採 Owner 明示選擇之 ChatGPT 語意分析；本機小模型 3 題試驗排除於正式研究進度。B01 20/20 Q1，七種主題、80 interpretations、243 evidence links、20 generation hypotheses。未更改 baseline 5000 或 C04-A 證據檔。
 - 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/b01_review_notes.private.json、b01_semantic_reviews.private.jsonl、b01_review_index.csv、b01_report.json。私有輸出 SHA256 31d19260829d4a7a0d8f8acd009cded3d6248f9b6b4736c33c79c31ac186aff9。44/44 tests PASS，deterministic bind PASS；僅檢查 evidence span integrity，不是專家認證。
 - B01 binder 目前為固定20筆的批次驗收器，後續擴充增量/去重與版本化。C04-B 累計20/689，剩669；Q1 剩437、Q2 232。下一批 B02 累計100。0 DDS/SD/verified counterexample/training/publish/coach calibrated，CI NOT RUN。權利未清，私有研究資料不公開、不進模型訓練。維持 QA HOLD/NO-GO；git revert 回退程式/報告，私有原始資料保留。
+
+
+## 2026-12-01 C04-B B02 — 100/689 ChatGPT 逐題語意研究
+
+- 基底 master 081540412b9ada6fc41cf020ef3dcd126af71356；quota UNKNOWN。B02新增80，累計100；四個20題私人notes，未使用本機LLM。400 interpretations、1305 evidence links、100 generation hypotheses；完整覆蓋投入、交通、擠牌、忍讓，將牌15/20、飛牌2/20、建立花色3/20。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 的 b02_part01..04_notes.private.json、b02_cumulative_reviews.private.jsonl、b02_cumulative_index.csv、b02_report.json。累計JSONL SHA256 9322223a378f0af28c7ea981f05c56b74ed7617d53c1f06a97030800f01f3f40；原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 不變。49/49 tests PASS、deterministic rebuild PASS。新增增量binder驗證B01原始hash及重新綁定、拒絕重複ID/family及非專題。證據完整性不等於語意正確性或策略證明。
+- 下一B03累計200，需擴充binder之B02 cap及適用來源，先完成剩餘40專題，再選60完整情境教材。總待589（Q1 357/Q2 232）。0 DDS/SD/專家認證/已驗證反例/校準難度，CI NOT RUN，training/publish=false。禁止公開原文/逐題私有研究，權利未清勿訓練；QA HOLD/NO-GO保留。回退git revert，私人notes與原始資料不覆寫。

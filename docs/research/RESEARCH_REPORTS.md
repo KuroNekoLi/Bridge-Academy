@@ -271,3 +271,8 @@ BidBox移植直接叫品、最低合法階4階窗口／高階展開、所有Call
 ## 2026-12-01 C04-B B01 — ChatGPT 逐題研究基準
 
 Owner 選擇 ChatGPT-driven semantic review，不使用本機小模型作知識權威。實際讀取 20 筆 Q1 Baker 專題原文及牌型（消去投入、交通、飛牌、忍讓、擠牌、建立花色、將牌管理；來源 advanced 6/intermediate 12/beginner 2）；每題撰寫目標、策略、條件、錯誤與後果四欄，80 項解讀、243 證據連結，20 個獨立原創出題假說。三個概率型、16 個條件式、1 個來源疑義；未把來源斷言升格證明。例：一張缺失大牌與兩張缺失大牌的投入適用性不同，自動/位置擠牌、調整失磴、交通優先的拔將/超吃。Baker Entries-001 原文 CQ 座位疑義待獨立重播。未執行 DDS/SD/專家認證，所有分類/錯誤/反例屬待驗證分析。此前 3 筆本機模型試驗輸出未納入 B01；本次未使用本機模型。新增 bind_semantic_reviews.py、test_semantic_reviews.py、c04b_b01_summary.json；44/44 Python tests PASS，重綁定 JSONL/CSV/report SHA256 一致。資料/解讀僅本機 knowledge_c04b_chatgpt/，權利狀態不變，未提交教材文字或逐題解答。剩餘 669，Q1 437/Q2 232；下一批 B02 擴充至累計 100（須實際逐題研究）。QA HOLD/NO-GO 保留。
+
+
+## 2026-12-01 C04-B B02 — 累計 100 筆逐題語意研究
+
+依使用者選定 ChatGPT-driven 方案，實際閱讀新增80筆 Q1 Baker 專題手牌及解說，四個20題批次，寫入目標/策略/條件/錯誤因果與出題假說，綁定原文段落 ID、offset、SHA256。累計100筆唯一ID及family、400項解讀、1305證據連結、100出題假說。來源專題：投入25/25、交通20/20、擠牌20/20、忍讓15/15、將牌15/20、飛牌2/20、建立花色3/20。來源難度 advanced45/intermediate53/beginner2，非教練難度校準。研究重點：部分消去及目標防家無安全退出、保留敵大將投入、無將投入、Vienna Coup、雙擠、Suicide Squeeze 的兩分支、Bath Coup 依防守行為、首墩取牌與己方交通、以小將點數改變安全打法。來源策略與分析推論仍未獨立求解；累計84條件式、15機率式、1來源疑義（B01）。新增 merge_semantic_reviews.py、test_incremental_reviews.py、c04b_b02_summary.json，49/49 tests PASS，100唯一review及family、兩次重跑hash一致、B01與原始資料不變。原文及逐題分析不提交GitHub；私有研究輸出維持 training/publish=false。DDS/SD、expert certification、反例、難度、CI NOT RUN。B03目標累計200，剩589（357 Q1、232 Q2）；先完成140專題的剩40再研究具完整情境的其他教材，依實際證據，不假設已完成。QA HOLD/NO-GO 不變。
