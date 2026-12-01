@@ -1,0 +1,140 @@
+{
+  "baseline_sha256": "b26ae881542728896d0f444673f92cf9d237f581bb1fe9199fd053157d38f0f3",
+  "core_revision": "7387ad3ce6fc77423d66ad44431b62cbef7177bc8ef6f532405ca93cd80f9b40",
+  "corpus_screen": {
+    "family_fingerprints": 5000,
+    "near_fingerprints": 4998,
+    "records": 5000,
+    "scope": "EXACT_ROTATION_SUIT_AND_COARSE_HONOR_SHAPE_ONLY",
+    "sha256": "1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9"
+  },
+  "formal_wp04_certified": 0,
+  "full_board_certified": 0,
+  "groups": [
+    {
+      "baseline": {
+        "baseline_model_guarantees": 0,
+        "comparisons": 4,
+        "dds_results": {
+          "BELOW_TARGET": 1,
+          "FEASIBLE": 3
+        },
+        "full_board_certified": 0,
+        "model_differences": {
+          "VALUE_AND_FIRST_ACTION_SET_CHANGED": 2,
+          "VALUE_CHANGED": 2
+        },
+        "model_statuses": {
+          "EXACT_WITHIN_MODEL": 8
+        },
+        "publish_eligible": 0,
+        "retained_research_candidates": 3,
+        "variant_model_guarantees": 1
+      },
+      "baseline_input_count": 34,
+      "generation": {
+        "accepted": 12,
+        "attempts_examined": 9258,
+        "deals_sampled": 9472,
+        "elapsed_seconds": 14.672516,
+        "rejections": {
+          "H01_STRUCTURE_MISS": 96,
+          "V1_STRUCTURE_MISS": 9150
+        },
+        "requested": 12,
+        "stop": "TARGET_REACHED",
+        "technique": "ENTRY_MANAGEMENT"
+      },
+      "new": {
+        "baseline_model_guarantees": 0,
+        "comparisons": 12,
+        "dds_results": {
+          "BELOW_TARGET": 5,
+          "FEASIBLE": 7
+        },
+        "full_board_certified": 0,
+        "model_differences": {
+          "NO_MEASURED_DIFFERENCE": 6,
+          "VALUE_AND_FIRST_ACTION_SET_CHANGED": 5,
+          "VALUE_CHANGED": 1
+        },
+        "model_statuses": {
+          "EXACT_WITHIN_MODEL": 24
+        },
+        "publish_eligible": 0,
+        "retained_research_candidates": 3,
+        "variant_model_guarantees": 0
+      },
+      "technique": "ENTRY_MANAGEMENT"
+    },
+    {
+      "baseline": {
+        "baseline_model_guarantees": 0,
+        "comparisons": 4,
+        "dds_results": {
+          "FEASIBLE": 4
+        },
+        "full_board_certified": 0,
+        "model_differences": {
+          "VALUE_AND_FIRST_ACTION_SET_CHANGED": 2,
+          "VALUE_CHANGED": 2
+        },
+        "model_statuses": {
+          "EXACT_WITHIN_MODEL": 8
+        },
+        "publish_eligible": 0,
+        "retained_research_candidates": 4,
+        "variant_model_guarantees": 1
+      },
+      "baseline_input_count": 34,
+      "generation": {
+        "accepted": 12,
+        "attempts_examined": 22772,
+        "deals_sampled": 22784,
+        "elapsed_seconds": 33.237094,
+        "rejections": {
+          "H01_STRUCTURE_MISS": 108,
+          "V1_STRUCTURE_MISS": 22652
+        },
+        "requested": 12,
+        "stop": "TARGET_REACHED",
+        "technique": "SAFETY_PLAY"
+      },
+      "new": {
+        "baseline_model_guarantees": 0,
+        "comparisons": 12,
+        "dds_results": {
+          "BELOW_TARGET": 1,
+          "FEASIBLE": 11
+        },
+        "full_board_certified": 0,
+        "model_differences": {
+          "VALUE_AND_FIRST_ACTION_SET_CHANGED": 9,
+          "VALUE_CHANGED": 3
+        },
+        "model_statuses": {
+          "EXACT_WITHIN_MODEL": 24
+        },
+        "publish_eligible": 0,
+        "retained_research_candidates": 11,
+        "variant_model_guarantees": 10
+      },
+      "technique": "SAFETY_PLAY"
+    }
+  ],
+  "h01_revision": "178e29ddd1cbce6b7af818c444b690d2932336a900539f066c46c76c908376c2",
+  "model_version": "h01-v1",
+  "private_manifest_sha256": "ce003450b4d5e8da98253bf4b8bbddfa33248576a7e27bcf02c3360f48e0d9e9",
+  "publish_eligible": 0,
+  "retained_new_first_action_set_changed": 12,
+  "scope": "ISOLATED_SUIT_MODEL_PLUS_FIXED_WORLD_DDS",
+  "tests": {
+    "ci": "NOT_RUN",
+    "full_benchmark_rebuild": "NOT_RUN",
+    "full_seed_reconstructions": 24,
+    "targeted_dart_analyze": "PASS",
+    "wp04_pass": 29
+  },
+  "upstream_master": "b8e901cc9b10603e9bcc56eb24129dab34315851",
+  "wp03_integration_revision": "528370f72ed7c798cb2ceece09fc914f1bc6c4551c44a3aaee78585f8f121036"
+}
