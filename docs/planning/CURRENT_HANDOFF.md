@@ -156,3 +156,11 @@
 - 實際匯入 12 條公開教材結構化記錄至 services/bridge_coach/corpus/；manifest 記 9 個固定來源 revision（含 1 拒絕）、12/12 結構檢查、Grand Coup 重複 H4 已隔離。不是自動 crawler 或已訓練題庫。
 - NOT RUN：Core replay、DDS、Single Dummy、CI、裝置 QA、訓練；可正式發布/訓練 0。下一步 BC-WP01 權利閘門及可重現匯入 CLI，BC-WP03 真實求解；不要先用未驗證題出題。
 - 回退：git revert 本批 commit；保留 QA HOLD、Production NO-GO。
+
+
+## 2026-12-01 BridgeCoach BC-IMPORT-0002
+
+- 基底 master a1eec32d268af4e5063071fbb77d475490cd5e66。完成 Python 兩來源匯入器及 13 項測試；真實 Mac Python 3.15.2 13/13 PASS，離線重跑一致。quota UNKNOWN。
+- 613 筆本機研究牌例，339 Baker、274 RealBridge；238 主打專題 +214 綜合練習 +161 實戰解說。413 明確合約及莊家、200 欄位待補。先前 12 筆 Wiki 不計入 613。80 防守題排除；未將未驗證研究牌例當正式題庫。
+- 本機資料 ~/Downloads/BridgeCoach-Corpus/all_declarer_material.jsonl，combined_report.json；原始與整理後教材不可推公共 repo，rights training/publish=false。公開 repo 保存程式、測試與不含教材內容之統計。執行方式見 corpus/README.md。
+- 下一步：取得訓練權利、專家審核分類、補缺欄位、Core replay / DDS / single dummy / 正確解法與反例；CI 及裝置 QA NOT RUN，正式發布/訓練數 0。不要先拿研究記錄當可玩題。回退 git revert 本次 commit；禁止 force push。

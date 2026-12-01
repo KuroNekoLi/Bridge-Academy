@@ -241,3 +241,8 @@ BidBox移植直接叫品、最低合法階4階窗口／高階展開、所有Call
 ## 2026-12-01 BridgeCoach 教材匯入首批（BC-IMPORT-0001）
 
 [研究資料集](../../services/bridge_coach/corpus/README.md) 實際手工結構化匯入 12 條公開教育牌例（3 完整、4 雙手、5 殘局），9 個 Wikipedia 固定 revision、CC BY-SA 4.0 歸屬與條款記錄（含 1 個拒絕來源）。JS 結構檢查 12/12 PASS；Grand Coup 原文重複 H4 被拒絕，未補牌。Core replay／DDS／single dummy／難度／訓練及 CI 均 NOT RUN，訓練與發布可用數 0；BBO Bridge Master 僅基準，Pavlicek 19 類主打索引僅參考，未大量下載受限制內容。資料為公開教材例子，不涉及活動私牌；不可打包到正式客戶端。QA HOLD/Release NO-GO 保留。
+
+
+## 2026-12-01 BridgeCoach BC-IMPORT-0002 — 自動匯入 613 筆研究資料
+
+實作 corpus/importer.py、import_realbridge.py、test_importer.py。Baker Bridge 固定 SHA 37c8c66fda0ac45d0bebe0e7872fc2200b26f6a2 的 50 份 PBN（宣告 1173 副）；排除純叫牌及防守課（修正初次 80 筆防守誤分類）後 339 筆。RealBridge 官方教師資源 16 份 PBN，274 筆。合計 613 筆 rotation-family unique，238 專題主打、214 綜合主打練習、161 附打牌分析的實戰研究；413 有明確合約與莊家，200 尚缺其一，保留 null，不猜測。613 是研究資料數，不等於 613 道已驗證題，分類仍待專家審核。Python 3.15.2 本機 13/13 tests PASS；offline 重跑 SHA256 ca8ee4319c2541fe923e93b7820bf1d0035e4afa25ca51e208b6c9c4b7379b5d 完全相同。原始及結構化資料留本機 Downloads/BridgeCoach-Corpus，不公開提交；repo 僅收錄程式、來源與統計。Baker 上游聲明取得網站作者同意；RealBridge 教材明示可供教學使用；AI 訓練與再散布尚未清權，全部 false。NSW HTTP 403 未繞過；Bridge Training 自動批量擷取受條款限制；BBO/Pavlicek 維持索引。Core/DDS/single dummy/CI/發布/訓練未執行，QA HOLD/Release NO-GO 保留。

@@ -1,0 +1,769 @@
+{
+  "schema_version": 1,
+  "target": 500,
+  "imported": 613,
+  "target_met": true,
+  "unique_rotation_families": 613,
+  "structure_checked": 613,
+  "by_source": {
+    "baker-bridge": 339,
+    "realbridge-teacher-resources": 274
+  },
+  "material_roles": {
+    "DECLARER_LESSON": 238,
+    "GENERAL_PRACTICE_WITH_PLAY": 214,
+    "ANNOTATED_COMPETITION_REFERENCE": 161
+  },
+  "explicit_contract_and_declarer": 413,
+  "missing_contract_or_declarer": 200,
+  "solver_verified": 0,
+  "training_eligible": 0,
+  "publish_eligible": 0,
+  "baker": {
+    "schema_version": 1,
+    "source": "https://github.com/bridge-craftwork/Baker-Bridge/tree/37c8c66fda0ac45d0bebe0e7872fc2200b26f6a2",
+    "revision": "37c8c66fda0ac45d0bebe0e7872fc2200b26f6a2",
+    "rights": {
+      "research_download": true,
+      "training": false,
+      "public_redistribution": false,
+      "evidence": [
+        "https://github.com/bridge-craftwork/Baker-Bridge/tree/37c8c66fda0ac45d0bebe0e7872fc2200b26f6a2/README.md",
+        "https://github.com/bridge-craftwork/Baker-Bridge/tree/37c8c66fda0ac45d0bebe0e7872fc2200b26f6a2/LICENSE",
+        "https://bridge-classroom.com/about.html",
+        "https://bridge-classroom.com/lesson-materials.html"
+      ],
+      "note": "Upstream publishes teacher PBN exports and states source-owner permission. Unlicense text concerns software; downstream training and republication of lesson commentary are not independently cleared. Keep raw and normalized records local."
+    },
+    "source_license_sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+    "source_readme_sha256": "93c48808f6246d6728d95efa35451d1d8d41be3f927018f0e7843ae6ddb8b0c5",
+    "source_manifest_sha256": "0305de1e4fbb9bfcf57cee16a1d4c7d720b92faf00248f1162f3c6e78e85f42b",
+    "source_declared_count": 1173,
+    "target": 500,
+    "imported": 339,
+    "target_met": false,
+    "material_roles": {
+      "DECLARER_LESSON": 140,
+      "GENERAL_PRACTICE_WITH_PLAY": 199
+    },
+    "unique_rotation_families": 339,
+    "structure_checked": 339,
+    "solver_verified": 0,
+    "training_eligible": 0,
+    "publish_eligible": 0,
+    "blocked": false,
+    "files": [
+      {
+        "lesson": "Eliminations",
+        "status": "PROCESSED",
+        "sha256": "bdec4909f3f1553fab10b03883ab2c75544600a6e390c22649960471e083c41f",
+        "source_expected": 25,
+        "parsed": 25,
+        "imported": 25,
+        "reasons": {}
+      },
+      {
+        "lesson": "Entries",
+        "status": "PROCESSED",
+        "sha256": "15ce8999f205173b22b9f72fda4de752c594c2fe9bf8771996ee88b5a85e4b2a",
+        "source_expected": 20,
+        "parsed": 20,
+        "imported": 20,
+        "reasons": {}
+      },
+      {
+        "lesson": "Establishment",
+        "status": "PROCESSED",
+        "sha256": "c3ed07dc63792c4f2c03552e507da411678fab2c7549c3e37ab8ea99023e1584",
+        "source_expected": 20,
+        "parsed": 20,
+        "imported": 20,
+        "reasons": {}
+      },
+      {
+        "lesson": "Finesse",
+        "status": "PROCESSED",
+        "sha256": "2c7b633d2389d2dac5dc56c3ae4d043df633d2bc7c96548f1529513881e4d97d",
+        "source_expected": 20,
+        "parsed": 20,
+        "imported": 20,
+        "reasons": {}
+      },
+      {
+        "lesson": "Holdup",
+        "status": "PROCESSED",
+        "sha256": "eee78085dda48c2f46a72cbd13b21a34d1fea3ba317547190aa0697c0f3f7ecf",
+        "source_expected": 15,
+        "parsed": 15,
+        "imported": 15,
+        "reasons": {}
+      },
+      {
+        "lesson": "Squeeze",
+        "status": "PROCESSED",
+        "sha256": "799278836728abbd7ba6f7f9b892002a869b51d699c99cd45b43c9526586cb94",
+        "source_expected": 20,
+        "parsed": 20,
+        "imported": 20,
+        "reasons": {}
+      },
+      {
+        "lesson": "Trumpmgmt",
+        "status": "PROCESSED",
+        "sha256": "d8c64ba0f0e53db654f6c7af34121b90b9f6da3c6f1878cb02ad0bc0ff186228",
+        "source_expected": 20,
+        "parsed": 20,
+        "imported": 20,
+        "reasons": {}
+      },
+      {
+        "lesson": "100Deals",
+        "status": "PROCESSED",
+        "sha256": "feddfcc32512306b734362bb36c09a8b8b4eea7282e6aab526f3baff02d30ce3",
+        "source_expected": 100,
+        "parsed": 100,
+        "imported": 100,
+        "reasons": {}
+      },
+      {
+        "lesson": "100NT",
+        "status": "PROCESSED",
+        "sha256": "91e639d9e5fa5b3962cbf74606022ee6550492c55119dbf79e7f9691d7d39642",
+        "source_expected": 100,
+        "parsed": 100,
+        "imported": 99,
+        "rejected": 1,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 1
+        }
+      },
+      {
+        "lesson": "2Club",
+        "status": "PROCESSED",
+        "sha256": "83d5a0269f1dc247d0a5f047d310adadf42c680ef97791f6395c2bc5845ed0ee",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "2over1",
+        "status": "PROCESSED",
+        "sha256": "718205f918bfb82f36c538273b8c833268f0f46078ce6bb22e8d62b9397b8888",
+        "source_expected": 28,
+        "parsed": 28,
+        "rejected": 28,
+        "reasons": {
+          "source lacks explicit contract/declarer": 28
+        }
+      },
+      {
+        "lesson": "Blackwood",
+        "status": "PROCESSED",
+        "sha256": "400aac04f23b5d4a28a750ac11efab8ba821c9441c9a72b2cf35ef120db67a0f",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "Cue-bid",
+        "status": "PROCESSED",
+        "sha256": "a4cd8c80d2f2b01fb046cf4526277645c9a676ad04a59bae3fc084bca8ba9c0b",
+        "source_expected": 10,
+        "parsed": 10,
+        "rejected": 10,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 10
+        }
+      },
+      {
+        "lesson": "DONT",
+        "status": "PROCESSED",
+        "sha256": "fba7ca1233c17d1eed96a3e2b230574cdd04670b8000c33ee922fc1198d824c0",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "Drury",
+        "status": "PROCESSED",
+        "sha256": "ad6e77ac5a6101f31dff57ff378d6bcf2c2136708cc75025f5d1707d9cff01a5",
+        "source_expected": 8,
+        "parsed": 8,
+        "rejected": 8,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 8
+        }
+      },
+      {
+        "lesson": "FSF",
+        "status": "PROCESSED",
+        "sha256": "ec5aff7cf4260c852598a3f4f58423272ffc4f3004c2eba5644d65eed60cceec",
+        "source_expected": 14,
+        "parsed": 14,
+        "rejected": 14,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 14
+        }
+      },
+      {
+        "lesson": "Help",
+        "status": "PROCESSED",
+        "sha256": "41edf9473e311357e20ab3d5e5bf20952947207d13a6835d3033393da9e8f628",
+        "source_expected": 10,
+        "parsed": 10,
+        "rejected": 10,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 10
+        }
+      },
+      {
+        "lesson": "Jacoby",
+        "status": "PROCESSED",
+        "sha256": "7096d7418ba8be82439d321d32f3f0c5ed0c5f017bcddb4573bdcc1cd5bbd997",
+        "source_expected": 25,
+        "parsed": 25,
+        "rejected": 25,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 25
+        }
+      },
+      {
+        "lesson": "Leben",
+        "status": "PROCESSED",
+        "sha256": "189c475705ed1fa5b94e07ca2b9420b01803d6c13c3c4497d7f0bb84b3985147",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "Major",
+        "status": "PROCESSED",
+        "sha256": "8def239f41dca209b283c1bd59906e72a205c6ee611132108abb5cec66d23235",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "Michaels",
+        "status": "PROCESSED",
+        "sha256": "2dbc0afb3faf124594d2ede0455357ad14a9bfc8daa322bafe633fdf93babe25",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "Minor",
+        "status": "PROCESSED",
+        "sha256": "fb97061f7baee99bfb5fb79bdc4e49775b31e18dbd85ab75cb9c5f7254a0c02e",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "NMF",
+        "status": "PROCESSED",
+        "sha256": "cbabecb2d083672d585b350b06b33f90179793411ff5f78928d24bb0ac80aee9",
+        "source_expected": 14,
+        "parsed": 14,
+        "rejected": 14,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 14
+        }
+      },
+      {
+        "lesson": "Negative",
+        "status": "PROCESSED",
+        "sha256": "6ea5e26583bf551ab381021483fafcbf74b79185317d75647186e8e7d09f35c1",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "Notrump",
+        "status": "PROCESSED",
+        "sha256": "e188f0b6bd9d122bc9bf09501642ee77b2de38ba59d1bbfbf720fe21289e9888",
+        "source_expected": 25,
+        "parsed": 25,
+        "rejected": 25,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 25
+        }
+      },
+      {
+        "lesson": "OLead",
+        "status": "PROCESSED",
+        "sha256": "a0df18dbe28205e0f549c0c2a1c850d49bcd1fddda3d4f80fb2b32949755bcff",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "defense-only lesson excluded": 20
+        }
+      },
+      {
+        "lesson": "Ogust",
+        "status": "PROCESSED",
+        "sha256": "1f2c71230344f1b31baf0432186b4862faf6c06c02dbda7f3ad30559a671070d",
+        "source_expected": 10,
+        "parsed": 10,
+        "rejected": 10,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 10
+        }
+      },
+      {
+        "lesson": "Overcalls",
+        "status": "PROCESSED",
+        "sha256": "2427dcab72536a5e09e351c48e8b386800369bea9892318a7938d24c8d4ebcbd",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "Partnership-AdvancedForcing",
+        "status": "PROCESSED",
+        "sha256": "bf62acf23c369b32e4714911b6b470367d5c7898dfee026bd1eb000c9b1bfc5e",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-BasicBidding",
+        "status": "PROCESSED",
+        "sha256": "d30665f7525a8a42feac9dffcbc3c3ad07052a783503c034c4659d3f7cd71cd0",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-BasicMajor",
+        "status": "PROCESSED",
+        "sha256": "3b8950f78f4d2e0e2a65010bfdb571a75299fb6f4869816be13095ea9660d711",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-BasicNotrump",
+        "status": "PROCESSED",
+        "sha256": "e8dea3f25967c6c99a72251028ea6e2599b7290fee60ff2c0f8e294dced13670",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-Blackwood",
+        "status": "PROCESSED",
+        "sha256": "548b12478a613f096c710c4f19bebb0247bd0bb4cc1ae8f7d48324099faebb7b",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-Jacoby2NT",
+        "status": "PROCESSED",
+        "sha256": "7cc3d2f5ba64bbf287bef0dc06812ce8df6da7808e22468a6ba8abc95d969386",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-NegativeDoubles",
+        "status": "PROCESSED",
+        "sha256": "5df7e5dccf86040668a6c300d5f5282f9fc05283501ebdb48159dc3956d44fe6",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-Overcalls",
+        "status": "PROCESSED",
+        "sha256": "4691fa4a1db09bbcb99737041f63ec8dbab26a3d4f1e7a0d3eedd763a7662a08",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-RomanKeyCard",
+        "status": "PROCESSED",
+        "sha256": "ba44fa0be1d3ab07964e78efe71547c672c238e8820cc952cbd3a3946f90d1df",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-StaymanTransfers",
+        "status": "PROCESSED",
+        "sha256": "ca2d4ec0f81ae90fa055ff242b2d24b295ea392d878224a71b5e1eaca2a39c95",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-TwoClub",
+        "status": "PROCESSED",
+        "sha256": "43210577409a0709296c4dadf543fb41263b4b59ff0be8cbae935173c10667db",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Partnership-WeakTwos",
+        "status": "PROCESSED",
+        "sha256": "3126d786f8f04c7b61e3f9b348245c74059f769e9d818091f4290273319bbed3",
+        "source_expected": 24,
+        "parsed": 24,
+        "rejected": 24,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 24
+        }
+      },
+      {
+        "lesson": "Preempt",
+        "status": "PROCESSED",
+        "sha256": "4312c9b7d95acc212209ea8d3d06170992cd4ca27a4afaef86b2e84f5f1d1091",
+        "source_expected": 12,
+        "parsed": 12,
+        "rejected": 12,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 12
+        }
+      },
+      {
+        "lesson": "Reverse",
+        "status": "PROCESSED",
+        "sha256": "9d45902eb73ebef91f2fa7bbd8750e1c66f3fcc2cdb71f7c85c1b6b6fd45c961",
+        "source_expected": 14,
+        "parsed": 14,
+        "rejected": 14,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 14
+        }
+      },
+      {
+        "lesson": "Roman",
+        "status": "PROCESSED",
+        "sha256": "79ac9402c23c3f7981cf2413f4d40c0c0ab0ed0aa7ef669979a21977d4deec5e",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      },
+      {
+        "lesson": "SecondHand",
+        "status": "PROCESSED",
+        "sha256": "d02d9441233d7236d5d958e132f05c65d455fdacaec80209e1feadf51ee47dd2",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "defense-only lesson excluded": 20
+        }
+      },
+      {
+        "lesson": "Signals",
+        "status": "PROCESSED",
+        "sha256": "4902e63b9c679cb9291b62f8d759b1a83ced8723da3c86435ece7fdfa263a539",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "defense-only lesson excluded": 20
+        }
+      },
+      {
+        "lesson": "Stayman",
+        "status": "PROCESSED",
+        "sha256": "dd737534e0efe16531ea855d8cda936c4f545e8fee745be949ba6f4cf3d5c78f",
+        "source_expected": 25,
+        "parsed": 25,
+        "rejected": 25,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 25
+        }
+      },
+      {
+        "lesson": "Takeout",
+        "status": "PROCESSED",
+        "sha256": "a221c564f02583bf0cbcbe5493cd3cb75407a562615517cc2f6e30b80e5882c6",
+        "source_expected": 25,
+        "parsed": 25,
+        "rejected": 25,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 25
+        }
+      },
+      {
+        "lesson": "ThirdHand",
+        "status": "PROCESSED",
+        "sha256": "ad478b17c8636e11e0a5830daf23569b0f2b12a03923eacf128dd090aeee6c69",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "defense-only lesson excluded": 20
+        }
+      },
+      {
+        "lesson": "Transfers",
+        "status": "PROCESSED",
+        "sha256": "047984bc8f7d93702e92d7af99b5665e9c127605b1bf78d5074a2b8ef583322e",
+        "source_expected": 25,
+        "parsed": 25,
+        "rejected": 25,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 25
+        }
+      },
+      {
+        "lesson": "Weak2",
+        "status": "PROCESSED",
+        "sha256": "c246145cc0d68dcd8737c7923f1d4c649abc8b815e0b84f77bce2336f3e96249",
+        "source_expected": 20,
+        "parsed": 20,
+        "rejected": 20,
+        "reasons": {
+          "no explicit declarer-play teaching commentary": 20
+        }
+      }
+    ],
+    "source_file_count": 50,
+    "limits": "Local research only. No Core replay, DDS or single-dummy verification. Mixed lessons counted separately. No raw or normalized data should be committed publicly.",
+    "jsonl_sha256": "78f58f9ae910bcbefd149fca176c663d97c66872fe4ff2ab0e0839ede1346a9d"
+  },
+  "realbridge": {
+    "rights": {
+      "research_download": true,
+      "training": false,
+      "public_redistribution": false,
+      "evidence_url": "https://realbridge.online/teacher-resources/",
+      "scope": "Official teaching downloads, free for lessons. Local study only; AI training and redistribution not granted by this importer."
+    },
+    "files": [
+      {
+        "file": "Set 1 - Slam MB and B.pbn",
+        "sha256": "cd01175cb94b8409eed154fddbd2533969e53bfbce17ced9190da0ebaf7dc3e7",
+        "status": "PROCESSED",
+        "parsed": 8,
+        "imported": 8,
+        "reasons": {}
+      },
+      {
+        "file": "Set 2 - 8 more slam hands.pbn",
+        "sha256": "830995e44ec63e6bfbc6c6dfce0fa585ed8dddb491941cea0db532279040f480",
+        "status": "PROCESSED",
+        "parsed": 8,
+        "imported": 8,
+        "reasons": {}
+      },
+      {
+        "file": "Eddie Kantar Bridge 13 Deals.pbn",
+        "sha256": "f62034c2d07aaa92e8865a4306439092abcafab22f8c0e3e1efc3bb07ab211b2",
+        "status": "PROCESSED",
+        "parsed": 13,
+        "imported": 13,
+        "reasons": {}
+      },
+      {
+        "file": "boot-camp-april-2023-v2.pbn",
+        "sha256": "c96e5e160d9fedab6dced3eec8888d90fad87684e7f716793bf2ac5a02b90d0b",
+        "status": "PROCESSED",
+        "parsed": 27,
+        "imported": 21,
+        "rejected": 6,
+        "reasons": {
+          "no play-related commentary": 6
+        }
+      },
+      {
+        "file": "sept-boot-camp-modified-final-v2.pbn",
+        "sha256": "573aa8c38b5060766de03567ae0b8cd3ea54ae1375e3d23817a06da0c4bd5280",
+        "status": "PROCESSED",
+        "parsed": 24,
+        "imported": 24,
+        "reasons": {}
+      },
+      {
+        "file": "boot-camp-may-2024.pbn",
+        "sha256": "a1487782d41ef2580e048b540e9f9a3cc200a8b5bd61ced559fbbd36dc0f508d",
+        "status": "PROCESSED",
+        "parsed": 24,
+        "imported": 24,
+        "reasons": {}
+      },
+      {
+        "file": "RealBridge 16 Basic Intermediate v2.pbn",
+        "sha256": "082f588d6afd6339e5b8f092af36cf55baff8d99f14a9793920bbc63a23fc9e1",
+        "status": "PROCESSED",
+        "parsed": 16,
+        "imported": 10,
+        "duplicate": 6,
+        "reasons": {}
+      },
+      {
+        "file": "8-slam-zone.pbn",
+        "sha256": "1284a3994046652c913bfee8fc012a00bf63fba1d597cff5753d50d047515813",
+        "status": "PROCESSED",
+        "parsed": 8,
+        "duplicate": 2,
+        "imported": 5,
+        "rejected": 1,
+        "reasons": {
+          "no play-related commentary": 1
+        }
+      },
+      {
+        "file": "220908124523BAMSA26Boards_fullVersionBaseline.pbn",
+        "sha256": "28c04dd100581be2ae5b8dfa4ec4ed94f46e6f6ea6a2cf3339825796bbd1bb2c",
+        "status": "PROCESSED",
+        "parsed": 26,
+        "imported": 19,
+        "rejected": 7,
+        "reasons": {
+          "no play-related commentary": 7
+        }
+      },
+      {
+        "file": "2022 Lords Vs Commons.pbn",
+        "sha256": "c324bac92f6e47a3485604484fcec518db60765a50fe7766f25bee2ca1dbd982",
+        "status": "PROCESSED",
+        "parsed": 24,
+        "imported": 19,
+        "rejected": 5,
+        "reasons": {
+          "no play-related commentary": 5
+        }
+      },
+      {
+        "file": "2021 Lords v Commons.pbn",
+        "sha256": "28857de508dfca03b6cddb8fc4dbc3a6df08033779c15aae51cf065e3abca685",
+        "status": "PROCESSED",
+        "parsed": 24,
+        "rejected": 2,
+        "imported": 22,
+        "reasons": {
+          "no play-related commentary": 2
+        }
+      },
+      {
+        "file": "english-bridge-union-sims-april-2023.pbn",
+        "sha256": "addcb5889567fe3a9ce5767f522ce907c0791287373ece80530f00aed1b54060",
+        "status": "PROCESSED",
+        "parsed": 28,
+        "rejected": 14,
+        "imported": 14,
+        "reasons": {
+          "no play-related commentary": 14
+        }
+      },
+      {
+        "file": "20230727-deal.pbn",
+        "sha256": "59b7280380edc2f6ff0430f0c65fe7d2079a30d20855fb04b476887cdd31570b",
+        "status": "PROCESSED",
+        "parsed": 28,
+        "imported": 26,
+        "rejected": 2,
+        "reasons": {
+          "no play-related commentary": 2
+        }
+      },
+      {
+        "file": "230509 Educational Foundation Fundraiser.pbn",
+        "sha256": "1b340e2108f8c6b7220a4a6cc42f90dd42994c0043c4f40edf4fd532024d2dbf",
+        "status": "PROCESSED",
+        "parsed": 70,
+        "imported": 24,
+        "rejected": 46,
+        "reasons": {
+          "no play-related commentary": 46
+        }
+      },
+      {
+        "file": "Educational Foundation Fundraiser -spark!-2024.pbn",
+        "sha256": "3d0b819faaeee9fd1536f70ae63a1ba536342106f574f31f3045f82dd1c78fe3",
+        "status": "PROCESSED",
+        "parsed": 20,
+        "imported": 19,
+        "rejected": 1,
+        "reasons": {
+          "no play-related commentary": 1
+        }
+      },
+      {
+        "file": "ACBL-Educational Foundation Fundraiser-250721-hands-and-commentary.pbn",
+        "sha256": "c5175608ab266407f086e26879c33eb8a72f6f68599eaecaccf8cd8fa8149ca7",
+        "status": "PROCESSED",
+        "parsed": 20,
+        "imported": 18,
+        "rejected": 2,
+        "reasons": {
+          "no play-related commentary": 2
+        }
+      }
+    ]
+  },
+  "limits": "Local research records, including annotated competition references. Play relevance is a heuristic, not expert certification; no inferred contract; no solver replay or AI training.",
+  "jsonl_sha256": "ca8ee4319c2541fe923e93b7820bf1d0035e4afa25ca51e208b6c9c4b7379b5d"
+}
