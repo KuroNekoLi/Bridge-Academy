@@ -276,3 +276,8 @@ Owner 選擇 ChatGPT-driven semantic review，不使用本機小模型作知識�
 ## 2026-12-01 C04-B B02 — 累計 100 筆逐題語意研究
 
 依使用者選定 ChatGPT-driven 方案，實際閱讀新增80筆 Q1 Baker 專題手牌及解說，四個20題批次，寫入目標/策略/條件/錯誤因果與出題假說，綁定原文段落 ID、offset、SHA256。累計100筆唯一ID及family、400項解讀、1305證據連結、100出題假說。來源專題：投入25/25、交通20/20、擠牌20/20、忍讓15/15、將牌15/20、飛牌2/20、建立花色3/20。來源難度 advanced45/intermediate53/beginner2，非教練難度校準。研究重點：部分消去及目標防家無安全退出、保留敵大將投入、無將投入、Vienna Coup、雙擠、Suicide Squeeze 的兩分支、Bath Coup 依防守行為、首墩取牌與己方交通、以小將點數改變安全打法。來源策略與分析推論仍未獨立求解；累計84條件式、15機率式、1來源疑義（B01）。新增 merge_semantic_reviews.py、test_incremental_reviews.py、c04b_b02_summary.json，49/49 tests PASS，100唯一review及family、兩次重跑hash一致、B01與原始資料不變。原文及逐題分析不提交GitHub；私有研究輸出維持 training/publish=false。DDS/SD、expert certification、反例、難度、CI NOT RUN。B03目標累計200，剩589（357 Q1、232 Q2）；先完成140專題的剩40再研究具完整情境的其他教材，依實際證據，不假設已完成。QA HOLD/NO-GO 不變。
+
+
+## 2026-12-01 C04-B B03 — 累計200筆逐題語意研究
+
+新增100筆 Q1 Baker 教材（40剩餘專題、60綜合主打），逐題讀手牌與來源解說後寫入目標/策略/條件/錯誤因果及出題假說。累計200唯一ID與family、800項解讀、2253證據連結、200出題假說，140專題全覆蓋（投入25、擠牌20、交通20、忍讓15、將牌20、飛牌20、建立花色20），綜合60。來源難度45 advanced/75 intermediate/20 beginner/60 mixed，非教練校準。研究要點：必要失磴與進手成本、缺J與JT之4–0將牌安全處理、限制選擇須考慮防家選牌政策、反向飛牌、免費與非免費多重機會、快慢失磴與防家既有贏磴、長門交通及安全失磴方向、無法成約時的損失控制。新標記兩個來源疑義（牌張文字、座位旋轉文字），累計162條件式、35機率式、3來源疑義，皆待獨立確認。新增 merge_b03_reviews.py、test_b03_reviews.py、c04b_b03_summary.json；54/54 tests PASS，重跑JSONL/CSV/report hash一致，B01/B02與原始5000不變。全部私人研究內容留本機，僅公開程式及非敏感統計。DDS/SD、專家認證、反例、難度、CI NOT RUN；training/publish=false。B04累計457，剩257 Q1（13其他教學、149綜合、95附解說競技牌例），需區分來源作者教學與歷史實戰，不能視為最佳策略。QA HOLD/NO-GO維持。

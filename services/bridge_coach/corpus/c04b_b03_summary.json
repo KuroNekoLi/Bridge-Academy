@@ -1,0 +1,58 @@
+{
+  "b02_output_sha256": "9322223a378f0af28c7ea981f05c56b74ed7617d53c1f06a97030800f01f3f40",
+  "b03_by_role": {
+    "DECLARER_LESSON": 40,
+    "GENERAL_PRACTICE_WITH_PLAY": 60
+  },
+  "b03_complete": true,
+  "b03_new": 100,
+  "b03_remaining": 0,
+  "batch": "B03",
+  "claim_count": 800,
+  "cumulative_by_source_skill": {
+    "declarer_play/elimination_plays": 25,
+    "declarer_play/entry_management": 20,
+    "declarer_play/finessing": 20,
+    "declarer_play/holdup_plays": 15,
+    "declarer_play/squeeze_plays": 20,
+    "declarer_play/suit_establishment": 20,
+    "declarer_play/trump_management": 20,
+    "practice_deals/100_miscellaneous": 60
+  },
+  "cumulative_source_difficulty": {
+    "advanced": 45,
+    "beginner": 20,
+    "intermediate": 75,
+    "mixed": 60
+  },
+  "evidence_links": 2253,
+  "evidence_sha256": "59dc1a42307719279681c8e6d709cbea0dc008e2e9d9494651158f951ddb3d1e",
+  "expert_certified": 0,
+  "generation_hypotheses": 200,
+  "input_sha256": "1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9",
+  "limits": "Case-by-case ChatGPT source interpretations. Evidence reference integrity only; not semantic truth, best-play proof, independent counterexample, difficulty or rights certification. Private research only.",
+  "output_sha256": "a7b398d184df83affcb6e12c683ba87739509b1bbb27ebe94c4207abe64c81b1",
+  "part_hashes": {
+    "b03_part01_notes.private.json": "7f544fba5ae86cbdc72d9fc3145b1b909fff4ca3c2a92f89fd9f924b8e810b00",
+    "b03_part02_notes.private.json": "544378907132bd30c16baff2d1d001697790b85eba744b8207fe7cbec5f438fc",
+    "b03_part03_notes.private.json": "941dbc6bab67f333fce4fc31e718f9bb6653b309505309621c9ccfc04d0faa51",
+    "b03_part04_notes.private.json": "84dff06688c3a68eeb2d6fd2d86fddad3dd68595c1fabac717c889afc1d126db",
+    "b03_part05_notes.private.json": "7c248e3a4eba070eedcfb49774ed9ddaf8b3d48866720cd2e04b3dcbf9dd6125",
+    "b03_part06_notes.private.json": "66f94ae1ae7488eddb53184bed795a449cd22f3d9182cc0c751d05b234b00198",
+    "b03_part07_notes.private.json": "be94a447614e976b1ce7cc96cec72a470b774e1c23ec8ab8cb4e4b14c6f0ba72",
+    "b03_part08_notes.private.json": "e2bcf553d7c27e497a92d96d9bf8175dfdd9e9840acd8ff0e873c46a49360e5d",
+    "b03_part09_notes.private.json": "688739208c6a89a1cd3be87ae3fc2d0faec6410913927e1f091c9312139e5086",
+    "b03_part10_notes.private.json": "fafedf2bcf5b3b809a89b26ecd78a50b2716d8fece0360448fd2171a18dfa67c"
+  },
+  "pending_total": 489,
+  "phase": "C04-B",
+  "publish_eligible": 0,
+  "q1_pending": 257,
+  "q2_pending": 232,
+  "scope": 689,
+  "single_dummy_verified": 0,
+  "solver_verified": 0,
+  "source_reviewed": 200,
+  "target_cumulative": 200,
+  "training_eligible": 0
+}

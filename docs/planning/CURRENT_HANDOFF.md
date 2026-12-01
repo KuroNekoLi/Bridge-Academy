@@ -204,3 +204,10 @@
 - 基底 master 081540412b9ada6fc41cf020ef3dcd126af71356；quota UNKNOWN。B02新增80，累計100；四個20題私人notes，未使用本機LLM。400 interpretations、1305 evidence links、100 generation hypotheses；完整覆蓋投入、交通、擠牌、忍讓，將牌15/20、飛牌2/20、建立花色3/20。
 - 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 的 b02_part01..04_notes.private.json、b02_cumulative_reviews.private.jsonl、b02_cumulative_index.csv、b02_report.json。累計JSONL SHA256 9322223a378f0af28c7ea981f05c56b74ed7617d53c1f06a97030800f01f3f40；原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 不變。49/49 tests PASS、deterministic rebuild PASS。新增增量binder驗證B01原始hash及重新綁定、拒絕重複ID/family及非專題。證據完整性不等於語意正確性或策略證明。
 - 下一B03累計200，需擴充binder之B02 cap及適用來源，先完成剩餘40專題，再選60完整情境教材。總待589（Q1 357/Q2 232）。0 DDS/SD/專家認證/已驗證反例/校準難度，CI NOT RUN，training/publish=false。禁止公開原文/逐題私有研究，權利未清勿訓練；QA HOLD/NO-GO保留。回退git revert，私人notes與原始資料不覆寫。
+
+
+## 2026-12-01 C04-B B03 — 200/689 ChatGPT 逐題研究
+
+- 基底 master 33552e285d48e27200403d39a3193528e6c7eaab。B03新增100（專題40/綜合60），累計200；140專題全部完成語意研讀，800 interpretations、2253 evidence links、200 generation hypotheses。未使用本機LLM。新增10份私人part notes及增量binder，B01/B02重新綁定及hash檢查通過。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 的 b03_part01..10_notes.private.json、b03_cumulative_reviews.private.jsonl、b03_cumulative_index.csv、b03_report.json。累計JSONL SHA256 a7b398d184df83affcb6e12c683ba87739509b1bbb27ebe94c4207abe64c81b1；原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 不變。54/54 tests PASS、200 unique id/family、deterministic rebuild PASS。兩新來源疑義待查；證據完整性不等於解讀與策略正確性。
+- B04目標累計457，剩257 Q1（13其他教學、149綜合、95附解說競技），之後232 Q2；需擴充binder上限及歷史牌例role gate，保留歷史行為非最佳打法的狀態。0 DDS/SD/專家認證/已驗證反例/難度校準，CI NOT RUN，training/publish=false。權利未清不公開逐題資料、不訓練。維持QA HOLD/NO-GO；回退git revert，私人notes與原始資料不覆寫。
