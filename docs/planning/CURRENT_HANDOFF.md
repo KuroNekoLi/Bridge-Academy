@@ -232,3 +232,10 @@
 - 基底 master 03269cd1bd7c0cc6caf4ae3460d16e0855b62cfa；quota UNKNOWN。新增60筆Baker100NT 041–100，固定系列99/99；B04累計新增160，C04-B總計360/689。1440 interpretations、3907 evidence links、360 generation hypotheses，未使用本機LLM。
 - 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 新增 b04_part11..16_notes.private.json；更新 b04_cumulative_reviews.private.jsonl、b04_cumulative_index.csv、b04_report.json。累計JSONL SHA256 aded0ca56dbfd01ce68ec09eb7f0c0a17f0b09e1ba48326123dbb621da68587f；前300筆重建 SHA256 4dcccad5309a12da62de61b31f5a2f447f53b45ce73119365538bdeb0f345023 不變；原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 不變。61/61 tests PASS、deterministic rebuild PASS、360唯一ID/family。16來源疑義待查，證據完整性不等於策略正確性。
 - 下一批B04剩97 Q1：RealBridge綜合10、精英競技68、競技參考19（含既有4待補證據）。Q2 232未開始。先完成10綜合，再按主打證據逐題處理競技牌例，無足夠證據則triage不計完成；不強求457以灌充。0 DDS/SD/專家認證/已驗證反例/難度校準，CI NOT RUN，training/publish=false。私人資料不公開不訓練；QA HOLD/NO-GO；git revert回退，私人notes及原始資料保留。
+
+
+## 2026-12-01 C04-B B04 — Q1 disposition complete; semantic target 421/457 (IN PROGRESS)
+
+- 基底 master 8b9588cc1bc87afa8ffef358a612b0c5e90fb722；quota UNKNOWN。新增61（綜合10、精英42、競技參考9），累計421/689；新增32 triage，累計36。Q1全部457筆均有處置，review 421與triage 36互斥、聯集為固定Q1，B04語意研究目標尚缺36。1684 interpretations、4195 evidence links、421 hypotheses，未使用本機LLM。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/ 新增 b04_part17..23_notes.private.json、b04_triage02..07.private.json；累計JSONL SHA256 fa0f9213bfd6b51651f368db846ec4e6973a115d1a53f1c4cb18ca8dbc6762c0；前360重建 SHA256 aded0ca56dbfd01ce68ec09eb7f0c0a17f0b09e1ba48326123dbb621da68587f；原始5000 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 保持不變。61/61 tests PASS、deterministic rebuild PASS、421唯一ID/family；22來源疑義待核。
+- 下一批B04-Evidence Recovery：核對36 triage（26 contractbridge-pbn-archive有非空recorded_tricks，其中1筆full_replay=true；10 realbridge-teacher-resources有非空play_evidence）。先檢查完整性、合法性、座位、對應合約及可歸因決策；不要將有牌序等同有最佳策略證據。若新增有效研究，需保存舊triage的歷史、移出active triage並驗不重複；不足者明確保留。Q2 232未開始，完成證據補查後進B05；不虛增457。0 DDS/SD/專家認證/已驗證反例/難度校準，CI NOT RUN，training/publish=false。私人資料不公開不訓練；QA HOLD/NO-GO；git revert回退，私人原始材料及notes保留。

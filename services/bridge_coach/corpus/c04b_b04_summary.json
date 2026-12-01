@@ -1,28 +1,29 @@
 {
   "b03_output_sha256": "a7b398d184df83affcb6e12c683ba87739509b1bbb27ebe94c4207abe64c81b1",
   "b04_by_role": {
-    "ANNOTATED_ELITE_COMPETITION": 8,
+    "ANNOTATED_COMPETITION_REFERENCE": 9,
+    "ANNOTATED_ELITE_COMPETITION": 50,
     "DECLARER_LESSON": 13,
-    "GENERAL_PRACTICE_WITH_PLAY": 139
+    "GENERAL_PRACTICE_WITH_PLAY": 149
   },
   "b04_complete": false,
-  "b04_new": 160,
-  "b04_remaining": 97,
+  "b04_new": 221,
+  "b04_remaining": 36,
   "batch": "B04",
-  "claim_count": 1440,
-  "evidence_links": 3907,
+  "claim_count": 1684,
+  "evidence_links": 4195,
   "evidence_sha256": "59dc1a42307719279681c8e6d709cbea0dc008e2e9d9494651158f951ddb3d1e",
   "expert_certified": 0,
-  "generation_hypotheses": 360,
+  "generation_hypotheses": 421,
   "input_sha256": "1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9",
   "limits": "Individual source interpretations only. Historical play is not proof of optimality. Evidence integrity does not establish strategy correctness, difficulty, independent counterexamples, or rights. Private research.",
-  "needs_play_evidence_not_reviewed": 4,
+  "needs_play_evidence_not_reviewed": 36,
   "objective_scope": {
-    "CONDITIONAL_SOURCE_CLAIM": 278,
-    "PROBABILITY_SOURCE_CLAIM": 66,
-    "SOURCE_INCONSISTENCY": 16
+    "CONDITIONAL_SOURCE_CLAIM": 326,
+    "PROBABILITY_SOURCE_CLAIM": 73,
+    "SOURCE_INCONSISTENCY": 22
   },
-  "output_sha256": "aded0ca56dbfd01ce68ec09eb7f0c0a17f0b09e1ba48326123dbb621da68587f",
+  "output_sha256": "fa0f9213bfd6b51651f368db846ec4e6973a115d1a53f1c4cb18ca8dbc6762c0",
   "part_hashes": {
     "b04_part01_notes.private.json": "6090ce3965a700b5ef4365a7f7b94e1b7a46b1484257eb72829d4d41b3c3d021",
     "b04_part02_notes.private.json": "ca07324c99474d6027c8674164d744da91dadd01031429d2059b9eaf152e7ed7",
@@ -39,25 +40,37 @@
     "b04_part13_notes.private.json": "8ce6c8504f5c45924939a95cd54227f360f229f83fd1d9d7c3b9afef63e2eb45",
     "b04_part14_notes.private.json": "2612facf8aae827fc79060e97a4b87df8e98ec9d1aec4fbbed60ee4cdd28d23d",
     "b04_part15_notes.private.json": "7819406f045ff7ec0188516cc288d0a0127c7bb7176fd3f8d8f61a6497e830c4",
-    "b04_part16_notes.private.json": "a4b7f10a149741ef99aa818c9c676f38c43437b1da5ca4e42e4c5b6465ae47bc"
+    "b04_part16_notes.private.json": "a4b7f10a149741ef99aa818c9c676f38c43437b1da5ca4e42e4c5b6465ae47bc",
+    "b04_part17_notes.private.json": "6e365bb8354d4ab1b2d15f6cf66162fa75d34a1ace6551262b77443b0f39d448",
+    "b04_part18_notes.private.json": "6e861eb24399a57a92545b81675f8e22e6806ba9e0ccdb17a5db782a479d5005",
+    "b04_part19_notes.private.json": "18f91a480ada9bac543f1045b6b80f37b14d68ccb28a69f2eae3d1bacd1141fd",
+    "b04_part20_notes.private.json": "3d84a98690103104e879a74a6ae738b9ed55b1a2badc6455b48b281f1136db60",
+    "b04_part21_notes.private.json": "6a585f4d16ed17f324986e702b14e9cce2500154df18eb30d20d4a7608c56eae",
+    "b04_part22_notes.private.json": "6e93b9bc39f4fe041d56b729fa8b2e625f90136375681c253d8245e3402714c7",
+    "b04_part23_notes.private.json": "7d31da43819ab556ea415d9640c2f210f2b161f9f16a1adf72d4491997f5b798"
   },
-  "pending_total": 329,
+  "pending_total": 268,
   "phase": "C04-B",
   "publish_eligible": 0,
-  "q1_pending": 97,
+  "q1_pending": 36,
   "q1_pending_by_role": {
-    "ANNOTATED_COMPETITION_REFERENCE": 19,
-    "ANNOTATED_ELITE_COMPETITION": 68,
-    "GENERAL_PRACTICE_WITH_PLAY": 10
+    "ANNOTATED_COMPETITION_REFERENCE": 10,
+    "ANNOTATED_ELITE_COMPETITION": 26
   },
   "q2_pending": 232,
   "scope": 689,
   "single_dummy_verified": 0,
   "solver_verified": 0,
-  "source_reviewed": 360,
+  "source_reviewed": 421,
   "target_cumulative": 457,
   "training_eligible": 0,
   "triage_hashes": {
-    "b04_triage01.private.json": "1662b0478a6cada17f86b93c1b6dab56ec8334576fa9e2ffbfbbc8d3362a0c49"
+    "b04_triage01.private.json": "1662b0478a6cada17f86b93c1b6dab56ec8334576fa9e2ffbfbbc8d3362a0c49",
+    "b04_triage02.private.json": "590a136be642a6a8bf353bb923d2c273613683a1bd0e4f04ca1438539d87b327",
+    "b04_triage03.private.json": "6602e29d44ec76af8339fbec6237a0c8603da86a88fdfaca6f4a480c9b48624e",
+    "b04_triage04.private.json": "d9471345978bf2be957b3fa63695f456df44d1f8e4b96f02652c546492b23433",
+    "b04_triage05.private.json": "9b29cfe31405cafbd487b2a6f4c2ce453b3a309660d3768daef699f0ce5a6d44",
+    "b04_triage06.private.json": "3ea2ffc821c7889417db582061f379b51cf2aed513d01c04b9c65eec89bcc7c1",
+    "b04_triage07.private.json": "677c07ea8e7e8bc12109fd8e38f29404f0804fdd91de579b43fa1764d1b18f65"
   }
 }
