@@ -30,3 +30,44 @@ Without COACH_DDS_REAL=1 the 15 native-engine tests are skipped. Remaining tests
 28/28 tests (15 real DDS, 13 non-DDS); 12 three-trick positions compared every legal candidate against test-only exhaustive Bridge Core search, 2 full synthetic known outcomes, 1 native PIMC strategy-fusion regression. Synthetic 1H: 20 compatible assignments; two selected worlds admit CK as winning first action under DDS, yet no common 7-trick guarantee (376 nodes). A common 6-trick policy has 47 public decision nodes. Bounded test cases, not competitive strength, corpus certification or full 3NT proof.
 
 Pending: pinned DDS3 arbitrary-position backend, weighted beliefs/representative sampling, full-game common-policy verification, independent policy replay and counterexample witnesses, suit combination solver, performance/CI, API/integration and production gates. No corpus or source rights changed; no device QA or release approval.
+
+## WP03-B — bounded isolated suit combination solver (research)
+
+SuitCombinationSolver.solve(SuitProblem(...)) optimizes the mass of compatible
+suit allocations where one public-observation policy meets the target against
+every legal defense. Returns exact integer weights per first card, all positive
+tied best cards, selected partial success-policy certificate, or UNKNOWN with
+empty actions/policy on budget exhaustion.
+
+North/South are declaring hands. Specify remaining ranks (unlisted ranks absent),
+initial lead, target tricks, maximum losses, optional forbidden E/W winner,
+external entry counts and E/W unknown-card vacancies. No ruffs or side-suit play;
+voids pass; regaining lead after loss or transferring lead after a win costs one
+external entry. Entries are assumed available, not derived from a complete board.
+Core remains the full-game rule authority.
+
+For e,w vacancies and m missing ranks, an assignment of k to East has integer
+weight C(e+w-m,e-k). Other unknown cards exchangeable, no auction/lead/card-choice
+likelihood. Defaults 13/13 are an unconditional allocation prior; specify actual
+vacancies for an ending. Robust success mass under isolated model, not actual
+contract success probability. Pareto frontiers of success-world masks preserve
+a common policy; defense branches intersect success sets only where legal.
+No strategy fusion. Policy keys contain public action suffixes ('-' void, N/S
+lead selection). Certificate may lack continuation on failure worlds. Only
+selected best action returns a policy. Default budgets: 64 worlds, 100000
+nodes, 128 frontier, 1000000 stored decisions, 3s. UNKNOWN worldCount counts
+only enumerated allocations. No full suit catalogue claim.
+
+38/38 suite tests on Mac arm64 Dart 3.14.0 (15 real DDS, 23 non-DDS).
+10 new tests including independent exhaustive subset AND/OR oracle and
+fixed-world adversarial policy replay on 18 deterministic synthetic problems.
+AQ/32, missing KJ, South leads, target 2, zero losses, no entries: 13/13 slots
+5408312/10400600 = 52%; at 2/2 slots perfect info 5/6 vs common policy 4/6;
+at 1/1 slots guaranteed. J82/AT6 missing K75, South leads, target 2, zero
+losses, one entry each, 13/13 slots: A 2704156/10400600 = 26%, T/6 0%;
+target 1 guaranteed. Entry/forbidden-winner, ties, invalid inputs, limits
+tested. No corpus validation, calibrated restricted-choice likelihood,
+full-board proof, CI, device QA or release approval.
+
+Next: WP03-C representative sampling/weighted full-board beliefs, pinned
+DDS3 backend, scalable full-board verification and independent witness replay.

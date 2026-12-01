@@ -315,3 +315,22 @@ New offline solver at services/bridge_coach/solver. Endplay 0.5.12 installed pri
 ## 2026-12-01 C04-B B05 — Q2來源全量稽核、首批16筆研究
 
 Q2 232筆（85專題、5綜合、142競技參考），皆RealBridge 13份本機PBN，逐一核對hash/ordinal/board/牌型family/評論/叫牌。原始PBN皆無Play/Result，32有明確合約莊家，184筆由合法叫牌還原（含32中的有效叫牌），45無叫牌，3含未完成的+占位符不推測。新增獨立context overlay，保留原始空欄、叫牌推導、作者教學情境及建議首攻（查持牌，不當歷史）。首批完成Set1及Set2各8題，16筆、64解讀、108證據連結，2來源疑義；累計437語意+36獨立歷史補查。研究重點：先計所需額外贏磴、雙重進手、短手解阻塞、首攻改變拔將/長門時序、交叉將吃、高將吃、將吃飛牌、無將投入與多重機會。79/79測試、重跑一致、原始5000/B04不變。B05剩216，先接續boot-camp-april系列，其他競技教材按實際來源證據分類，不虛增。DDS/SD/專家/難度/CI未驗，training/publish=false。
+
+## 2026-12-01 BC-WP03-B — bounded exact isolated suit combination research
+
+Added SuitProblem/SuitCombinationSolver under solver/lib/src/suit_combination.dart.
+Core Rank/Seat vocabulary; no new full-game rule authority. Abstract suit
+rounds, target/loss budget, forbidden defender winner, entries and conditional
+vacancies; no ruff/side-suit defense. Weight C(e+w-m,e-k), exchangeable other
+cards. Exact Pareto success-world sets, common public policy, adversarial
+defender moves, branch intersection; budget exhaustion UNKNOWN, no partial
+proof. All tied positive first actions; selected partial success certificate.
+10 new tests, independent exhaustive subset AND/OR and fixed-world policy
+replay on 18 seeded cases. AQ/32 missing KJ zero losses South lead no entries:
+13/13 slots 52%; 2/2 slots perfect-info 5/6 vs common 4/6; 1/1 guaranteed.
+J82/AT6 missing K75 target 2 zero losses 1 entry each 13/13 slots A 26%,
+T/6 zero; target 1 guaranteed. Executed dart format/analyze and full suite
+COACH_DDS_REAL=1: 38/38 PASS (15 genuine DDS 2.9.0, 23 non-DDS).
+Default 64-world cap and node/frontier/memo/time limits; no calibrated
+likelihood, full-board proof or full suit catalogue. No corpus modification,
+model training, CI/device QA or release approval.

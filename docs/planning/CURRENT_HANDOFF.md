@@ -260,3 +260,26 @@
 - 基底master bd648b686afc4e9e3027efe5617e09e92eb5774e；quota UNKNOWN。全部232 Q2來源核對完畢（RealBridge 13 PBN、85專題/5綜合/142競技）；0實際Play/Result，184 auction-derived（含既有欄位）、45無叫牌、3帶+未完成。原始明確合約莊家32。獨立overlay不覆寫原始欄位，教學情境非歷史，建議首攻查持牌，非歷史實際首攻。
 - 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/：b05_part01_notes.private.json、b05_context_audit.private.jsonl、b05_reviews.private.jsonl、b05_summary.json；context SHA256 37caadaeaf1ba363d49f79f63259cd31d55efa64975fc6c4fd3446be3334e30a，review SHA256 41bc9f3fb775e3d85ab3cd7e952fecaa6e6afb1df507b74a1da3dc341a30b366。首批Set1/Set2共16逐題，64解讀、108 claim evidence links（不含情境refs），2來源疑義；累計437語意+36 B04歷史補查=473已處置，B05剩216。
 - 新增 review_b05.py、test_b05.py、c04b_b05_summary.json；79/79 tests PASS、deterministic rebuild PASS、16唯一ID/family。原始5000、B04 421與36 overlay雜湊不變。下一批從boot-camp-april-2023-v2開始，逐題依已還原叫牌及來源教學首攻寫notes，必要時留null首攻；無單一合約或缺主打證據先triage，勿強行填補。全量232稽核不等於已語意研究。無本機LLM、DDS/SD/專家認證/難度/CI未驗，training/publish=false；私料留本機，QA HOLD/NO-GO；git revert回退。
+
+## 2026-12-01 BC-WP03-B — bounded suit combination solver checkpoint
+
+- Base master ceae1c4baac943b04dc120b27d1218bd522138f7; quota UNKNOWN.
+Parallel B04–B06 corpus untouched. New solver/lib/src/suit_combination.dart
+and test/suit_combination_test.dart, registered part, README/research/handoff
+updated. No UI, Core or existing DDS adapter changes.
+- Exact isolated suit model with explicit entries, target/loss budget,
+forbidden E/W winner, conditional vacancies; Pareto masks for common public
+policy robust mass, all positive tied first moves, selected partial policy.
+UNKNOWN on limits; max64 worlds; no full-deal/ruff/side-suit or behavioral
+likelihood claim.
+- Mac arm64 Dart 3.14.0, existing Python 3.13.5/endplay 0.5.12/DDS 2.9.0 venv.
+dart format lib test, dart analyze PASS, COACH_PYTHON=<venv>/bin/python
+COACH_DDS_REAL=1 dart test --reporter expanded 38/38 PASS (15 real DDS,
+23 non-DDS); 10 new tests include independent oracle and policy replay on
+18 seeded cases. AQ/32 missing KJ: 52% at 13/13 slots; 2/2 slots 5/6
+perfect info vs 4/6 common; J82/AT6 missing K75 A 26%, T/6 zero under
+specified assumptions.
+- Next WP03-C weighted full-board BeliefProvider/sampling, scalable
+full-board search, independent replay/witness, pinned DDS3, benchmark,
+CI/integration. No corpus certification, training, device QA or release.
+QA HOLD/Production NO-GO unchanged. Rollback revert this commit only.

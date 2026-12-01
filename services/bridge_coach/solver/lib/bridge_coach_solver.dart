@@ -9,6 +9,7 @@ import 'package:bridge_core/bridge_core.dart';
 import 'package:crypto/crypto.dart';
 
 part 'src/finite_world.dart';
+part 'src/suit_combination.dart';
 
 /// An explicit, independently authorized teaching fixture, replayed by Core.
 /// Not constructible from a live GameState, archive token, or client request.
