@@ -261,3 +261,8 @@ BidBox移植直接叫品、最低合法階4階窗口／高階展開、所有Call
 ## 2026-12-01 BridgeCoach BC-CURATE-0001 — 全 5,000 筆整理
 
 使用者要求先整理既有 5000 筆，不擴量。實作 corpus/curate_corpus.py、test_curation.py；基底資料 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 未變。逐筆重新 canonical deal/rotation family、首攻持牌、原始來源 SHA256（1024 個 URL，5000/5000 相符）、Python 合法重播及結果範圍；486 完整、3901 部分、613 無出牌紀錄，12 個舊標籤以新 curation 欄位修正，原始欄位保留。Q1 457、Q2 232、Q3 483、Q4 3828、Q0 0。缺 contract/declarer 各 200、lead 232；來源難度 339 筆（45 advanced、75 intermediate、20 beginner、199 mixed），4661 未標，全部教練難度未校準。527 筆有候選標籤，1022 關聯；140 原始主打課題與解說關鍵字區分，不等於已確認解法。產出本機 organized_v1/ JSONL/SQLite/CSV/report，原資料不覆寫。30/30 本機測試 PASS；兩次重跑 JSONL/CSV/report hash 一致；5000 SQLite offset 逐筆讀回 PASS，integrity_check ok。公開 Git 只提交程式、測試及統計。Core/DDS/single dummy/難度/CI/訓練 NOT RUN；全 5000 仍研究用途、training/publish false；QA HOLD/Release NO-GO 不變。下一步 Q1 深度語意整理與實際引擎驗證、Q2 補缺及逐項清權，不以詞頻冒充技術正解。
+
+
+## 2026-12-01 BridgeCoach C04-A — 全部 689 筆解說證據分段
+
+基底 organized_v1 SHA256 1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9；實作 extract_lesson_evidence.py、test_lesson_evidence.py。689/689 原文非空白字符完整覆蓋、每段 offset/hash，11,299 段（6,747 敘述、4,549 控制指令、3 圖示）；339 Baker、274 RealBridge、76 競技 archive。224 筆有腳本牌張候選；所有 script 僅來源控制資料，非合法實戰出牌序列。策略候選 676 筆、條件 652、防守 575、錯誤警示 331、替代 514、目標 346；分類可重複、否定/歷史/防守文字也會命中。237 歷史或混合報告不視為最佳打法；13 無策略文字命中；2 合約提及不一致、1 首攻提及不一致（僅待查警示，不宣稱來源錯誤）。合約與首攻提及分別 353/359 筆，未自動補缺。第一輪 escaped newline 覆蓋測試失敗後修復，腳本牌張 regex 經測試修正。37/37 unit tests PASS，兩次離線重跑 JSONL/CSV/report SHA256 一致。輸出本機 knowledge_c04_v1/；原始、curated hash 不變。此僅 C04-A 機械證據萃取與候選語意路由，沒有逐題專家精煉或 LLM 分析；C04-B 仍須人工/經授權本機模型審查、明確策略/條件/錯誤關聯及引擎驗證。權利未清，training/publish=false；Core/DDS/single dummy/CI/難度 NOT RUN。QA HOLD/NO-GO 不變。

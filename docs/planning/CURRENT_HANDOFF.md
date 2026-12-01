@@ -183,3 +183,10 @@
 - Owner 要求整理既有 5,000 筆；基底 master 8eb88c99598e2ec93c5868f9a98faef4a9468ce9；quota UNKNOWN（宿主無 get_usage_limits）。無新下載、未覆寫原始 corpus_5000.jsonl。新增 corpus/curate_corpus.py、test_curation.py、curation_summary.json。
 - 本機 ~/Downloads/BridgeCoach-Corpus/organized_v1/：corpus_5000_curated.jsonl、catalog.sqlite3、review_queue.csv、curation_report.json。5000 筆來源與結構重查、1024 原始來源 URL hash、486 full/3901 prefix/613 none、12 legacy status clarified；Q1 457/Q2 232/Q3 483/Q4 3828/Q0 0。527 筆技術候選，未經策略驗證。30/30 Python 3.15.2 tests PASS，deterministic rebuild 與 5000 SQLite offsets PASS；整理後 JSONL SHA256 1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9。
 - 全部資料 LOCAL_RESEARCH_ONLY，training/publish false，split UNASSIGNED。Core replay/DDS/single dummy/正式難度/CI/裝置 QA NOT RUN。下一步 Q1 語意/策略/反例驗證、Q2 補資料；不得上傳本機資料、不得提前訓練。保留 QA HOLD/NO-GO；回退 Git revert，私有整理檔可重建，原始保留。
+
+
+## 2026-12-01 C04-A — 689 筆來源解說第一輪萃取
+
+- 基底 master e4241bdc31932aadebfba093e59d7329b407e251；quota UNKNOWN（無 get_usage_limits）。689/689 解說完成 offset/hash 證據分段，11,299 段；224 筆腳本牌張候選，676 策略候選、331 錯誤警示候選。未改 5000 原始與 curated。新增 corpus/extract_lesson_evidence.py、test_lesson_evidence.py、c04_summary.json。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04_v1/lesson_evidence_689.jsonl、semantic_review_queue.csv、c04_report.json。輸出 SHA256 59dc1a42307719279681c8e6d709cbea0dc008e2e9d9494651158f951ddb3d1e；37/37 tests PASS，deterministic rebuild PASS。所有私有 evidence 留本機。無新下載、無 LLM、無權利變更。
+- C04-A 完成；C04-B 深度逐題語意精煉/專家審閱仍未完成（0 certified solutions），先 Q1 457 再 Q2 232，不能把正規式路由當主打解答；C05 補缺時查 source mention/牌張一致性與多合約歧義。C06 正確策略/錯誤因果、DDS/SD/難度與 CI NOT RUN；train/publish=false。回退 Git revert，本機衍生證據可重建。QA HOLD/NO-GO 保留。

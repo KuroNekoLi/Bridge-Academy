@@ -1,0 +1,82 @@
+{
+  "all_non_whitespace_covered": 689,
+  "annotated_records": 689,
+  "by_queue": {
+    "Q1_ANNOTATED_COMPLETE": 457,
+    "Q2_ANNOTATED_INCOMPLETE": 232
+  },
+  "by_source": {
+    "baker-bridge": 339,
+    "contractbridge-pbn-archive": 76,
+    "realbridge-teacher-resources": 274
+  },
+  "by_style": {
+    "HISTORICAL_OR_MIXED_REPORT": 237,
+    "SCRIPTED_LESSON": 339,
+    "TEACHER_NOTES": 113
+  },
+  "evidence_segmented": 689,
+  "expert_reviewed": 0,
+  "input_records": 5000,
+  "input_sha256": "1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9",
+  "limits": "Deterministic source-span segmentation and heuristic candidate routing only; no model/LLM, individual expert interpretation, DDS, single-dummy verification, context repair or difficulty calibration. Candidate categories can include defense, negated and historical mentions. No source prose exported to Git.",
+  "output_sha256": "59dc1a42307719279681c8e6d709cbea0dc008e2e9d9494651158f951ddb3d1e",
+  "phase": "C04",
+  "publish_eligible": 0,
+  "records_with_category": {
+    "ALTERNATIVE_CANDIDATE": 514,
+    "BIDDING_CONTEXT": 468,
+    "CONDITION_CANDIDATE": 652,
+    "DEFENSE_CANDIDATE": 575,
+    "ERROR_WARNING_CANDIDATE": 331,
+    "OBJECTIVE": 346,
+    "OUTCOME_CANDIDATE": 563,
+    "STRATEGY_CANDIDATE": 676,
+    "TEACHING_PROMPT": 379
+  },
+  "records_with_contract_mentions": 353,
+  "records_with_lead_mentions": 359,
+  "records_with_script_cards": 224,
+  "remaining_without_commentary": 4311,
+  "review_flags": {
+    "CONTRACT_MENTION_MISMATCH": 2,
+    "HISTORICAL_PLAY_NOT_OPTIMAL_LABEL": 237,
+    "LEAD_MENTION_MISMATCH": 1,
+    "MULTIPLE_CONTRACT_MENTIONS": 3,
+    "MULTIPLE_LEAD_MENTIONS": 3,
+    "NO_STRATEGY_TEXT_MATCH": 13
+  },
+  "schema_version": 1,
+  "script_command_counts": {
+    "bid": 347,
+    "choose-card": 331,
+    "clear-commentary": 741,
+    "datum": 16,
+    "next": 1123,
+    "play": 400,
+    "reset": 261,
+    "rotate": 77,
+    "show": 879,
+    "showcards": 374
+  },
+  "segment_count": 11299,
+  "segments_by_category": {
+    "ALTERNATIVE_CANDIDATE": 873,
+    "BIDDING_CONTEXT": 1114,
+    "CONDITION_CANDIDATE": 1821,
+    "DEFENSE_CANDIDATE": 1275,
+    "ERROR_WARNING_CANDIDATE": 491,
+    "OBJECTIVE": 458,
+    "OUTCOME_CANDIDATE": 1062,
+    "STRATEGY_CANDIDATE": 2856,
+    "TEACHING_PROMPT": 1488
+  },
+  "segments_by_kind": {
+    "CARD_DIAGRAM": 3,
+    "INTERACTIVE_DIRECTIVE": 4549,
+    "SOURCE_NARRATIVE": 6747
+  },
+  "training_eligible": 0,
+  "verified_counterexamples": 0,
+  "verified_solutions": 0
+}
