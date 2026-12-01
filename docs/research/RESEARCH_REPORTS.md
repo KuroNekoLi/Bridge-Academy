@@ -266,3 +266,8 @@ BidBox移植直接叫品、最低合法階4階窗口／高階展開、所有Call
 ## 2026-12-01 BridgeCoach C04-A — 全部 689 筆解說證據分段
 
 基底 organized_v1 SHA256 1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9；實作 extract_lesson_evidence.py、test_lesson_evidence.py。689/689 原文非空白字符完整覆蓋、每段 offset/hash，11,299 段（6,747 敘述、4,549 控制指令、3 圖示）；339 Baker、274 RealBridge、76 競技 archive。224 筆有腳本牌張候選；所有 script 僅來源控制資料，非合法實戰出牌序列。策略候選 676 筆、條件 652、防守 575、錯誤警示 331、替代 514、目標 346；分類可重複、否定/歷史/防守文字也會命中。237 歷史或混合報告不視為最佳打法；13 無策略文字命中；2 合約提及不一致、1 首攻提及不一致（僅待查警示，不宣稱來源錯誤）。合約與首攻提及分別 353/359 筆，未自動補缺。第一輪 escaped newline 覆蓋測試失敗後修復，腳本牌張 regex 經測試修正。37/37 unit tests PASS，兩次離線重跑 JSONL/CSV/report SHA256 一致。輸出本機 knowledge_c04_v1/；原始、curated hash 不變。此僅 C04-A 機械證據萃取與候選語意路由，沒有逐題專家精煉或 LLM 分析；C04-B 仍須人工/經授權本機模型審查、明確策略/條件/錯誤關聯及引擎驗證。權利未清，training/publish=false；Core/DDS/single dummy/CI/難度 NOT RUN。QA HOLD/NO-GO 不變。
+
+
+## 2026-12-01 C04-B B01 — ChatGPT 逐題研究基準
+
+Owner 選擇 ChatGPT-driven semantic review，不使用本機小模型作知識權威。實際讀取 20 筆 Q1 Baker 專題原文及牌型（消去投入、交通、飛牌、忍讓、擠牌、建立花色、將牌管理；來源 advanced 6/intermediate 12/beginner 2）；每題撰寫目標、策略、條件、錯誤與後果四欄，80 項解讀、243 證據連結，20 個獨立原創出題假說。三個概率型、16 個條件式、1 個來源疑義；未把來源斷言升格證明。例：一張缺失大牌與兩張缺失大牌的投入適用性不同，自動/位置擠牌、調整失磴、交通優先的拔將/超吃。Baker Entries-001 原文 CQ 座位疑義待獨立重播。未執行 DDS/SD/專家認證，所有分類/錯誤/反例屬待驗證分析。此前 3 筆本機模型試驗輸出未納入 B01；本次未使用本機模型。新增 bind_semantic_reviews.py、test_semantic_reviews.py、c04b_b01_summary.json；44/44 Python tests PASS，重綁定 JSONL/CSV/report SHA256 一致。資料/解讀僅本機 knowledge_c04b_chatgpt/，權利狀態不變，未提交教材文字或逐題解答。剩餘 669，Q1 437/Q2 232；下一批 B02 擴充至累計 100（須實際逐題研究）。QA HOLD/NO-GO 保留。

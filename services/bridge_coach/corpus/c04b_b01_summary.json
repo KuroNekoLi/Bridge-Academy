@@ -1,0 +1,42 @@
+{
+  "batch": "B01",
+  "by_source_skill": {
+    "declarer_play/elimination_plays": 3,
+    "declarer_play/entry_management": 3,
+    "declarer_play/finessing": 2,
+    "declarer_play/holdup_plays": 3,
+    "declarer_play/squeeze_plays": 3,
+    "declarer_play/suit_establishment": 3,
+    "declarer_play/trump_management": 3
+  },
+  "claim_count": 80,
+  "evidence_links": 243,
+  "evidence_sha256": "59dc1a42307719279681c8e6d709cbea0dc008e2e9d9494651158f951ddb3d1e",
+  "expert_certified": 0,
+  "generation_hypotheses": 20,
+  "input_sha256": "1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9",
+  "limits": "ChatGPT case-by-case interpretations of source commentary; evidence span integrity checked mechanically, not semantic entailment or strategy proof. One source inconsistency flagged for independent investigation. Three earlier local-model proposals excluded. No model training, rights promotion, verified solution or counterexample; private research only.",
+  "objective_scope": {
+    "CONDITIONAL_SOURCE_CLAIM": 16,
+    "PROBABILITY_SOURCE_CLAIM": 3,
+    "SOURCE_INCONSISTENCY": 1
+  },
+  "pending": 669,
+  "phase": "C04-B",
+  "private_notes_sha256": "68311c7d66caa7429626f7c8ea6c13c5266174ed7773cb8c7c49a76bfaa53ea6",
+  "private_output_sha256": "31d19260829d4a7a0d8f8acd009cded3d6248f9b6b4736c33c79c31ac186aff9",
+  "publish_eligible": 0,
+  "q1_pending": 437,
+  "q1_scope": 457,
+  "q2_pending": 232,
+  "scope": 689,
+  "single_dummy_verified": 0,
+  "solver_verified": 0,
+  "source_difficulty": {
+    "advanced": 6,
+    "beginner": 2,
+    "intermediate": 12
+  },
+  "source_reviewed": 20,
+  "training_eligible": 0
+}

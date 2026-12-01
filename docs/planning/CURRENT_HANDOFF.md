@@ -190,3 +190,10 @@
 - 基底 master e4241bdc31932aadebfba093e59d7329b407e251；quota UNKNOWN（無 get_usage_limits）。689/689 解說完成 offset/hash 證據分段，11,299 段；224 筆腳本牌張候選，676 策略候選、331 錯誤警示候選。未改 5000 原始與 curated。新增 corpus/extract_lesson_evidence.py、test_lesson_evidence.py、c04_summary.json。
 - 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04_v1/lesson_evidence_689.jsonl、semantic_review_queue.csv、c04_report.json。輸出 SHA256 59dc1a42307719279681c8e6d709cbea0dc008e2e9d9494651158f951ddb3d1e；37/37 tests PASS，deterministic rebuild PASS。所有私有 evidence 留本機。無新下載、無 LLM、無權利變更。
 - C04-A 完成；C04-B 深度逐題語意精煉/專家審閱仍未完成（0 certified solutions），先 Q1 457 再 Q2 232，不能把正規式路由當主打解答；C05 補缺時查 source mention/牌張一致性與多合約歧義。C06 正確策略/錯誤因果、DDS/SD/難度與 CI NOT RUN；train/publish=false。回退 Git revert，本機衍生證據可重建。QA HOLD/NO-GO 保留。
+
+
+## 2026-12-01 C04-B B01 — 20 筆 ChatGPT 逐題語意研究
+
+- 基底 master f969e997cc1ae7224e03e0af7a435c3a7c3e8291；quota UNKNOWN。採 Owner 明示選擇之 ChatGPT 語意分析；本機小模型 3 題試驗排除於正式研究進度。B01 20/20 Q1，七種主題、80 interpretations、243 evidence links、20 generation hypotheses。未更改 baseline 5000 或 C04-A 證據檔。
+- 本機 ~/Downloads/BridgeCoach-Corpus/knowledge_c04b_chatgpt/b01_review_notes.private.json、b01_semantic_reviews.private.jsonl、b01_review_index.csv、b01_report.json。私有輸出 SHA256 31d19260829d4a7a0d8f8acd009cded3d6248f9b6b4736c33c79c31ac186aff9。44/44 tests PASS，deterministic bind PASS；僅檢查 evidence span integrity，不是專家認證。
+- B01 binder 目前為固定20筆的批次驗收器，後續擴充增量/去重與版本化。C04-B 累計20/689，剩669；Q1 剩437、Q2 232。下一批 B02 累計100。0 DDS/SD/verified counterexample/training/publish/coach calibrated，CI NOT RUN。權利未清，私有研究資料不公開、不進模型訓練。維持 QA HOLD/NO-GO；git revert 回退程式/報告，私有原始資料保留。
