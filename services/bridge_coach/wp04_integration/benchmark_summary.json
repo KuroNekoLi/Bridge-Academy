@@ -1,0 +1,171 @@
+{
+  "base_commit": "e57c15823a54ea217062f649a6706b4f7333d7a3",
+  "contrastive": {
+    "changed_fixed_world_makeability": 0,
+    "changed_fixed_world_tricks": 0,
+    "native_evaluations": 18,
+    "pairs": 9,
+    "strategy_difference_certified": 0
+  },
+  "dds_screen": [
+    {
+      "candidates": 34,
+      "core_revision": "7387ad3ce6fc77423d66ad44431b62cbef7177bc8ef6f532405ca93cd80f9b40",
+      "dds_binary_hashes": [
+        "7f9d5e6f82b2d3f9fb442cc0b5bc00d5056414247b734fcc479b0b88deba1ddf"
+      ],
+      "decisions": {
+        "DDS_FEASIBLE_SINGLE_DUMMY_UNKNOWN": 22,
+        "REJECT_FIXED_WORLD_BELOW_TARGET": 12
+      },
+      "elapsed_seconds": 3.109866,
+      "integration_revision": "59cc4ea9cb298f32f0c878dcfdcd0c4a37ee4a8d29ed9e544ce982a854b282fe",
+      "manifest_sha256": "b26ae881542728896d0f444673f92cf9d237f581bb1fe9199fd053157d38f0f3",
+      "publish_eligible": 0,
+      "scope": "FIXED_WORLD_DDS_SCREEN_ONLY",
+      "sd_bounded_worlds": 24,
+      "sd_complete_coverage": 0,
+      "sd_evaluated": 3,
+      "sd_statuses": {
+        "UNKNOWN": 34
+      },
+      "strategy_certified": 0,
+      "technique": "ENTRY_MANAGEMENT"
+    },
+    {
+      "candidates": 34,
+      "core_revision": "7387ad3ce6fc77423d66ad44431b62cbef7177bc8ef6f532405ca93cd80f9b40",
+      "dds_binary_hashes": [
+        "7f9d5e6f82b2d3f9fb442cc0b5bc00d5056414247b734fcc479b0b88deba1ddf"
+      ],
+      "decisions": {
+        "DDS_FEASIBLE_SINGLE_DUMMY_UNKNOWN": 26,
+        "REJECT_FIXED_WORLD_BELOW_TARGET": 8
+      },
+      "elapsed_seconds": 2.686408,
+      "integration_revision": "59cc4ea9cb298f32f0c878dcfdcd0c4a37ee4a8d29ed9e544ce982a854b282fe",
+      "manifest_sha256": "b26ae881542728896d0f444673f92cf9d237f581bb1fe9199fd053157d38f0f3",
+      "publish_eligible": 0,
+      "scope": "FIXED_WORLD_DDS_SCREEN_ONLY",
+      "sd_bounded_worlds": 24,
+      "sd_complete_coverage": 0,
+      "sd_evaluated": 3,
+      "sd_statuses": {
+        "UNKNOWN": 34
+      },
+      "strategy_certified": 0,
+      "technique": "SAFETY_PLAY"
+    },
+    {
+      "candidates": 34,
+      "core_revision": "7387ad3ce6fc77423d66ad44431b62cbef7177bc8ef6f532405ca93cd80f9b40",
+      "dds_binary_hashes": [
+        "7f9d5e6f82b2d3f9fb442cc0b5bc00d5056414247b734fcc479b0b88deba1ddf"
+      ],
+      "decisions": {
+        "DDS_FEASIBLE_SINGLE_DUMMY_UNKNOWN": 31,
+        "REJECT_FIXED_WORLD_BELOW_TARGET": 3
+      },
+      "elapsed_seconds": 2.903764,
+      "integration_revision": "59cc4ea9cb298f32f0c878dcfdcd0c4a37ee4a8d29ed9e544ce982a854b282fe",
+      "manifest_sha256": "b26ae881542728896d0f444673f92cf9d237f581bb1fe9199fd053157d38f0f3",
+      "publish_eligible": 0,
+      "scope": "FIXED_WORLD_DDS_SCREEN_ONLY",
+      "sd_bounded_worlds": 24,
+      "sd_complete_coverage": 0,
+      "sd_evaluated": 3,
+      "sd_statuses": {
+        "UNKNOWN": 34
+      },
+      "strategy_certified": 0,
+      "technique": "COMBINING_CHANCES"
+    }
+  ],
+  "formal_wp04_certified": 0,
+  "formal_wp04_target": 9,
+  "generation": {
+    "corpus_screen": {
+      "family_fingerprints": 5000,
+      "near_fingerprints": 4998,
+      "records": 5000,
+      "scope": "EXACT_ROTATION_SUIT_AND_COARSE_HONOR_SHAPE_ONLY",
+      "sha256": "1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9"
+    },
+    "generator_revision": "07c65541dcfdd25d6a8d6cf6bf052630bff4890a64f6cca50ffb2906d71ee27d",
+    "platform": "Darwin arm64",
+    "publish_eligible": 0,
+    "python": "3.15.2",
+    "reports": [
+      {
+        "attempts_examined": 1040,
+        "candidate_interval_p50_seconds": 0.262834,
+        "candidate_interval_p95_seconds": 0.557618,
+        "core_revision": "7387ad3ce6fc77423d66ad44431b62cbef7177bc8ef6f532405ca93cd80f9b40",
+        "deals_sampled": 1280,
+        "elapsed_seconds": 10.501666,
+        "publish_eligible": 0,
+        "rejections": {
+          "STRUCTURAL_CONSTRAINT_MISS": 1006
+        },
+        "requested_candidates": 34,
+        "stop": "TARGET_REACHED",
+        "strategy_certified": 0,
+        "structural_candidates": 34,
+        "technique": "COMBINING_CHANCES",
+        "template_version": "1"
+      },
+      {
+        "attempts_examined": 2602,
+        "candidate_interval_p50_seconds": 0.280502,
+        "candidate_interval_p95_seconds": 0.573091,
+        "core_revision": "7387ad3ce6fc77423d66ad44431b62cbef7177bc8ef6f532405ca93cd80f9b40",
+        "deals_sampled": 2816,
+        "elapsed_seconds": 12.652774,
+        "publish_eligible": 0,
+        "rejections": {
+          "DUPLICATE_FAMILY": 1,
+          "STRUCTURAL_CONSTRAINT_MISS": 2567
+        },
+        "requested_candidates": 34,
+        "stop": "TARGET_REACHED",
+        "strategy_certified": 0,
+        "structural_candidates": 34,
+        "technique": "ENTRY_MANAGEMENT",
+        "template_version": "1"
+      },
+      {
+        "attempts_examined": 6739,
+        "candidate_interval_p50_seconds": 0.525326,
+        "candidate_interval_p95_seconds": 1.061697,
+        "core_revision": "7387ad3ce6fc77423d66ad44431b62cbef7177bc8ef6f532405ca93cd80f9b40",
+        "deals_sampled": 6912,
+        "elapsed_seconds": 16.869247,
+        "publish_eligible": 0,
+        "rejections": {
+          "DUPLICATE_FAMILY": 1,
+          "STRUCTURAL_CONSTRAINT_MISS": 6704
+        },
+        "requested_candidates": 34,
+        "stop": "TARGET_REACHED",
+        "strategy_certified": 0,
+        "structural_candidates": 34,
+        "technique": "SAFETY_PLAY",
+        "template_version": "1"
+      }
+    ],
+    "scope": "STRUCTURAL_CANDIDATES_ONLY",
+    "strategy_certified": 0
+  },
+  "initial_failed_batch": {
+    "dds_unknown": 34,
+    "resolved": "Dart synchronous single-line stdin protocol; nested worker broken pipe after stream EOF"
+  },
+  "publish_eligible": 0,
+  "rebuild_sha256": "b26ae881542728896d0f444673f92cf9d237f581bb1fe9199fd053157d38f0f3",
+  "tests": {
+    "core_pass": 58,
+    "generator_native_pass": 23,
+    "remote_ci": "NOT_RUN",
+    "targeted_dart_analyze": "PASS"
+  }
+}
