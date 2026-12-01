@@ -256,3 +256,8 @@ BidBox移植直接叫品、最低合法階4階窗口／高階展開、所有Call
 ## 2026-12-01 BC-IMPORT-0005 — 5,000 unique local research records
 
 基底 1,008，新增 3,992；總數 5,000。固定來源 ContractBridge/pbn-files revision baa1b3df9b54d071c155670a85cbb45727c5916c，官方 repository ZIP SHA256 7011b26be4c3c8f1744d4a5b9431471a37fbdf29e410578c70bcba1806e12e95。1,394 PBN，排除不明比較/單張/未選年代 63 檔，4 檔解析問題，1,327 檔成功解析、44,470 記錄，25,062 拒絕、884 基底重複、10,021 候選重複；8,503 唯一候選選 3,992。新增 73 具主打相關註解候選（heuristic）、474 完整 13 磴、3,518 部分合法重播、346 滿貫，57 賽事資料夾。不能稱 5,000 道已證明國手級主打題。23/23 Python 3.15.2 unit tests PASS；離線重跑兩次同 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f。本機 ~/Downloads/BridgeCoach-Corpus/corpus_5000.jsonl（12,605,415 bytes）、batch5_report.json。原始及整理資料留本機，公開 repo 只保存程式/測試/統計。研究用途；訓練、發布權利尚未清權；Core、DDS、single dummy、難度校準、CI NOT RUN。Bridge Training CC0 但禁止未授權批量擷取，未爬取。原 QA HOLD/NO-GO 不變。下一步優先驗證有教學解說的材料、取得授權資料及訓練權利，不再以競技牌譜數量冒充教練品質。
+
+
+## 2026-12-01 BridgeCoach BC-CURATE-0001 — 全 5,000 筆整理
+
+使用者要求先整理既有 5000 筆，不擴量。實作 corpus/curate_corpus.py、test_curation.py；基底資料 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f 未變。逐筆重新 canonical deal/rotation family、首攻持牌、原始來源 SHA256（1024 個 URL，5000/5000 相符）、Python 合法重播及結果範圍；486 完整、3901 部分、613 無出牌紀錄，12 個舊標籤以新 curation 欄位修正，原始欄位保留。Q1 457、Q2 232、Q3 483、Q4 3828、Q0 0。缺 contract/declarer 各 200、lead 232；來源難度 339 筆（45 advanced、75 intermediate、20 beginner、199 mixed），4661 未標，全部教練難度未校準。527 筆有候選標籤，1022 關聯；140 原始主打課題與解說關鍵字區分，不等於已確認解法。產出本機 organized_v1/ JSONL/SQLite/CSV/report，原資料不覆寫。30/30 本機測試 PASS；兩次重跑 JSONL/CSV/report hash 一致；5000 SQLite offset 逐筆讀回 PASS，integrity_check ok。公開 Git 只提交程式、測試及統計。Core/DDS/single dummy/難度/CI/訓練 NOT RUN；全 5000 仍研究用途、training/publish false；QA HOLD/Release NO-GO 不變。下一步 Q1 深度語意整理與實際引擎驗證、Q2 補缺及逐項清權，不以詞頻冒充技術正解。

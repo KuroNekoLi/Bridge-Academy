@@ -1,0 +1,90 @@
+{
+  "by_review_queue": {
+    "Q1_ANNOTATED_COMPLETE": 457,
+    "Q2_ANNOTATED_INCOMPLETE": 232,
+    "Q3_FULL_REPLAY": 483,
+    "Q4_OTHER_RESEARCH": 3828
+  },
+  "by_role": {
+    "ANNOTATED_COMPETITION_REFERENCE": 161,
+    "ANNOTATED_ELITE_COMPETITION": 76,
+    "DECLARER_LESSON": 238,
+    "ELITE_COMPETITION_REPLAY": 4311,
+    "GENERAL_PRACTICE_WITH_PLAY": 214
+  },
+  "by_source": {
+    "baker-bridge": 339,
+    "contractbridge-pbn-archive": 4387,
+    "realbridge-teacher-resources": 274
+  },
+  "calibrated_difficulty": 0,
+  "curation_version": 1,
+  "input_count": 5000,
+  "input_sha256": "8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f",
+  "issues": {},
+  "legacy_full_status_corrected": 12,
+  "limitations": "Offline Python checks reuse existing parser/replay, not Bridge Core or DDS. Source topics and keyword mentions are not verified methods. No new downloads, no rights changes, no difficulty inference or train/test split.",
+  "mention_counts": {
+    "AVOIDANCE_PLAY": 22,
+    "COMBINING_CHANCES": 2,
+    "COUNT_WINNERS_LOSERS": 157,
+    "CROSSRUFF": 14,
+    "DOUBLE_SQUEEZE": 4,
+    "DUMMY_REVERSAL": 2,
+    "ELIMINATION_ENDPLAY": 41,
+    "ENTRY_MANAGEMENT": 142,
+    "FALSECARD": 1,
+    "FINESSE": 280,
+    "HOLD_UP": 148,
+    "RESTRICTED_CHOICE": 2,
+    "RUFFING_FINESSE": 10,
+    "RUFF_AND_DISCARD": 1,
+    "SAFETY_PLAY": 6,
+    "SQUEEZE": 36,
+    "SUIT_ESTABLISHMENT": 17,
+    "TIMING": 5,
+    "TRUMP_CONTROL": 57,
+    "TRUMP_COUP": 2,
+    "UNBLOCKING": 29,
+    "VIENNA_COUP": 4
+  },
+  "missing_context": {
+    "contract": 200,
+    "declarer": 200,
+    "opening_lead": 232
+  },
+  "output_count": 5000,
+  "output_sha256": "1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9",
+  "publish_eligible": 0,
+  "replay_status": {
+    "FULL_REPLAY_RECHECKED": 486,
+    "NO_RECORDED_PLAY": 613,
+    "PREFIX_REPLAY_RECHECKED": 3901
+  },
+  "rows_with_technique_candidates": 527,
+  "schema_version": 1,
+  "solver_verified": 0,
+  "source_difficulty": {
+    "UNKNOWN": 4661,
+    "advanced": 45,
+    "beginner": 20,
+    "intermediate": 75,
+    "mixed": 199
+  },
+  "source_files_checked": 1024,
+  "source_hash_match_rows": 5000,
+  "source_topic_counts": {
+    "ELIMINATION_ENDPLAY": 25,
+    "ENTRY_MANAGEMENT": 20,
+    "FINESSE": 20,
+    "HOLD_UP": 15,
+    "SQUEEZE": 20,
+    "SUIT_ESTABLISHMENT": 20,
+    "TRUMP_CONTROL": 20
+  },
+  "structure_rechecked": 5000,
+  "techniques_verified": 0,
+  "training_eligible": 0,
+  "unique_families": 5000,
+  "unique_ids": 5000
+}

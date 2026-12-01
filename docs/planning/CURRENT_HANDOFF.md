@@ -176,3 +176,10 @@
 ## 2026-12-01 BC-IMPORT-0005 — 5,000 unique local research records
 
 基底 1,008，新增 3,992；總數 5,000。固定來源 ContractBridge/pbn-files revision baa1b3df9b54d071c155670a85cbb45727c5916c，官方 repository ZIP SHA256 7011b26be4c3c8f1744d4a5b9431471a37fbdf29e410578c70bcba1806e12e95。1,394 PBN，排除不明比較/單張/未選年代 63 檔，4 檔解析問題，1,327 檔成功解析、44,470 記錄，25,062 拒絕、884 基底重複、10,021 候選重複；8,503 唯一候選選 3,992。新增 73 具主打相關註解候選（heuristic）、474 完整 13 磴、3,518 部分合法重播、346 滿貫，57 賽事資料夾。不能稱 5,000 道已證明國手級主打題。23/23 Python 3.15.2 unit tests PASS；離線重跑兩次同 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f。本機 ~/Downloads/BridgeCoach-Corpus/corpus_5000.jsonl（12,605,415 bytes）、batch5_report.json。原始及整理資料留本機，公開 repo 只保存程式/測試/統計。研究用途；訓練、發布權利尚未清權；Core、DDS、single dummy、難度校準、CI NOT RUN。Bridge Training CC0 但禁止未授權批量擷取，未爬取。原 QA HOLD/NO-GO 不變。下一步優先驗證有教學解說的材料、取得授權資料及訓練權利，不再以競技牌譜數量冒充教練品質。
+
+
+## 2026-12-01 BC-CURATE-0001
+
+- Owner 要求整理既有 5,000 筆；基底 master 8eb88c99598e2ec93c5868f9a98faef4a9468ce9；quota UNKNOWN（宿主無 get_usage_limits）。無新下載、未覆寫原始 corpus_5000.jsonl。新增 corpus/curate_corpus.py、test_curation.py、curation_summary.json。
+- 本機 ~/Downloads/BridgeCoach-Corpus/organized_v1/：corpus_5000_curated.jsonl、catalog.sqlite3、review_queue.csv、curation_report.json。5000 筆來源與結構重查、1024 原始來源 URL hash、486 full/3901 prefix/613 none、12 legacy status clarified；Q1 457/Q2 232/Q3 483/Q4 3828/Q0 0。527 筆技術候選，未經策略驗證。30/30 Python 3.15.2 tests PASS，deterministic rebuild 與 5000 SQLite offsets PASS；整理後 JSONL SHA256 1d70b0256ce1614333fa7f1e92468686f660cb0f0c24a33ca356dda95ea196d9。
+- 全部資料 LOCAL_RESEARCH_ONLY，training/publish false，split UNASSIGNED。Core replay/DDS/single dummy/正式難度/CI/裝置 QA NOT RUN。下一步 Q1 語意/策略/反例驗證、Q2 補資料；不得上傳本機資料、不得提前訓練。保留 QA HOLD/NO-GO；回退 Git revert，私有整理檔可重建，原始保留。

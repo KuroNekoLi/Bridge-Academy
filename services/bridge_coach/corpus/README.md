@@ -38,3 +38,15 @@ Pinned archive source [competition_index.json](competition_index.json); [elite_r
 基底 1,008，新增 3,992；總數 5,000。固定來源 ContractBridge/pbn-files revision baa1b3df9b54d071c155670a85cbb45727c5916c，官方 repository ZIP SHA256 7011b26be4c3c8f1744d4a5b9431471a37fbdf29e410578c70bcba1806e12e95。1,394 PBN，排除不明比較/單張/未選年代 63 檔，4 檔解析問題，1,327 檔成功解析、44,470 記錄，25,062 拒絕、884 基底重複、10,021 候選重複；8,503 唯一候選選 3,992。新增 73 具主打相關註解候選（heuristic）、474 完整 13 磴、3,518 部分合法重播、346 滿貫，57 賽事資料夾。不能稱 5,000 道已證明國手級主打題。23/23 Python 3.15.2 unit tests PASS；離線重跑兩次同 SHA256 8f80ea5cf238138974b22462ded1eee9219126d6c695455e76273b174bdbd73f。本機 ~/Downloads/BridgeCoach-Corpus/corpus_5000.jsonl（12,605,415 bytes）、batch5_report.json。原始及整理資料留本機，公開 repo 只保存程式/測試/統計。研究用途；訓練、發布權利尚未清權；Core、DDS、single dummy、難度校準、CI NOT RUN。Bridge Training CC0 但禁止未授權批量擷取，未爬取。原 QA HOLD/NO-GO 不變。下一步優先驗證有教學解說的材料、取得授權資料及訓練權利，不再以競技牌譜數量冒充教練品質。
 
 Reproduction: download the pinned archive using the URL and digest in batch5_summary.json into the private corpus folder under the exact name competition_archive_baa1b3d.zip, then run `python3 import_batch5.py --out "$HOME/Downloads/BridgeCoach-Corpus" --target 5000` with the previous corpus_1000.jsonl in place. Run `python3 -m unittest discover -p 'test_*.py'`. No dataset committed. Full per-file report remains local.
+
+
+## BC-CURATE-0001 — Organize all 5,000 existing records
+
+No new downloads. Preserve corpus_5000.jsonl unchanged. From corpus scripts, run:
+
+```sh
+python3 -m unittest discover -p 'test_*.py'
+python3 curate_corpus.py --out "$HOME/Downloads/BridgeCoach-Corpus"
+```
+
+Output private organized_v1/: corpus_5000_curated.jsonl (schema v2, original row hash/line, source hash audit, normalized vulnerability, curation status, technique candidates, unchanged rights), catalog.sqlite3 (5,000 searchable records, 1,022 candidate tag associations and byte offsets), review_queue.csv, curation_report.json. See [curation_summary.json](curation_summary.json) for public aggregate only. All 5,000 unique deals rechecked, 1,024 distinct source URLs checked against exact cached bytes, 5,000 matching hashes, 486 complete recorded replays and 3,901 recorded prefixes rechecked, 613 no recorded replay, 12 legacy prefix labels clarified in curation.replay_status (original status retained). Q1 457 annotated with contract/declarer/lead; Q2 232 annotated incomplete; Q3 483 nonannotated full replays; Q4 3,828 other research; Q0 0 structural/source/replay quarantine. 527 records have candidate tags; source topics versus commentary mentions are separately labeled and unverified. Source difficulty preserved, coach level null. 30/30 Python 3.15.2 tests PASS, deterministic JSONL/CSV/report rebuild PASS, all 5,000 SQLite offsets checked; no Core/DDS/single dummy/CI/training executed. Raw data and all private outputs remain local; do not publish, train, or bundle into Flutter. No automatic train/test assignment.
